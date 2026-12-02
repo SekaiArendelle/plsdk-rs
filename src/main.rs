@@ -11,12 +11,12 @@
 use std::path::Path;
 use std::process::ExitCode;
 
+use plsdk::model::Position;
 use plsdk::model::element::catalog::{ParamsSwitchState, ParamsSwitchStatePdtSwitchState};
 use plsdk::model::element::{Element, ElementKind};
 use plsdk::model::enums::{PdtSwitchState, SwitchState, WireColor};
 use plsdk::model::experiment::CircuitExperiment;
 use plsdk::model::plsav::{SaveFile, Summary};
-use plsdk::model::Position;
 
 fn main() -> ExitCode {
     let mut args = std::env::args().skip(1);

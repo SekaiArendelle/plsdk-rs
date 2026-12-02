@@ -377,10 +377,7 @@ fn invalid_pins_colours_duplicates_and_io_failures_are_reported() {
             3
         );
         // Saving into a directory path fails with the I/O status.
-        assert_eq!(
-            plsdk_experiment_save(experiment, directory.as_ptr()),
-            4
-        );
+        assert_eq!(plsdk_experiment_save(experiment, directory.as_ptr()), 4);
     }
 
     // SAFETY: This is a live handle returned above and is freed exactly once.
@@ -411,10 +408,7 @@ fn success_clears_the_previous_error() {
         3
     );
     // A successful call clears the error.
-    assert_eq!(
-        unsafe { plsdk_experiment_element_count(experiment) },
-        0
-    );
+    assert_eq!(unsafe { plsdk_experiment_element_count(experiment) }, 0);
     assert!(last_error_text().is_empty());
     // SAFETY: This is a live handle returned above and is freed exactly once.
     unsafe { plsdk_experiment_free(experiment) };
@@ -448,4 +442,3 @@ fn subject_outlives_its_experiment_until_freed() {
     // SAFETY: The pointer came from `plsdk_experiment_subject` and is freed once.
     unsafe { plsdk_string_free(subject) };
 }
-

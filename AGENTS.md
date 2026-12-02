@@ -11,12 +11,15 @@ Agent workflow and shared Rust conventions. Contribution and commit policy: [CON
 ## Project layout
 
 Rust 2024 library plus a small binary. `Cargo.toml` defines one package with a `lib`
-target (`plsdk`) and a `bin` target (`plsdk`, the end-to-end smoke tool):
+target (`plsdk`, also built as `cdylib` and `staticlib`) and a `bin` target (`plsdk`, the
+end-to-end smoke tool):
 
 - `src/graph.rs` — generic ordered undirected graph container;
 - `src/model/` — coordinates, enums, the element catalog, the experiment container, and
   `.plsav` (de)serialisation;
 - `src/net/` — blocking HTTP client for the game API;
+- `src/capi.rs` — C ABI over the library; `include/plsdk.h` is its hand-written header;
+- `python/` — `ctypes` bindings over the C ABI, with generated element factories;
 - `src/main.rs` — CLI entry point;
 - `tools/` — Python generators that derive fixtures from the reference library;
 - `tests/fixtures/` — generated reference data (element catalog, float and JSON corpora);
@@ -28,9 +31,12 @@ serialisation is explicit rather than dict-driven. `docs/DESIGN.md` holds the ty
 contracts; `docs/ROADMAP.md` tracks the port; `docs/survey/` holds the fact-finding notes
 about the Python original.
 
-Dependencies are deliberate: `serde`/`serde_json` for parsing, `indexmap` for ordered
-adjacency, `thiserror` for error boilerplate, `uuid` for identifiers, `ureq` for HTTP.
-Adding a dependency requires justification in the pull request.
+Dependencies are deliberate: `serde_json` for parsing, `indexmap` for ordered adjacency,
+`thiserror` for error boilerplate, `uuid` for identifiers, `ureq` for HTTP. Adding a
+dependency requires justification in the pull request.
+
+Python binding tests are separate: `uv run --with pytest pytest python/tests -q` after
+`cargo build --release` (the wrapper loads the shared library at import).
 
 ## Development and checks
 
