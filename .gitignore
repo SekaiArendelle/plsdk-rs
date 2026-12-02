@@ -1,4 +1,4 @@
-// Build artifacts
+# Build artifacts
 /target
 **/*.rs.bk
 Cargo.lock.bak
@@ -9,3 +9,8 @@ secrets.toml
 # Scratch space for probes and generated reference files
 /tmp/
 /tests/out/
+
+# Python caches produced by the binding tests
+__pycache__/
+*.pyc
+.pytest_cache/
