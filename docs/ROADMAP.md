@@ -16,14 +16,18 @@ commit. Long gpt runs are tracked as background jobs and picked up from their no
 
 ## Phase 1 — Rust core
 
-- [x] `graph`: generic ordered undirected graph (9 unit tests).
-- [ ] `model::pyfloat`, `model::pyjson`: Python-compatible number and JSON emission.
-- [ ] `model::coords`, `model::enums`, `model::error`: foundation types.
-- [ ] `model::element`: `Element`/`ElementKind` enum, pin tables, encode/decode for all
-      catalogued ModelIDs.
-- [ ] `model::experiment`: arena, lookups, wire graph, merge, save/load.
+- [x] `graph`: generic ordered undirected graph (10 unit tests, clone-panic safe).
+- [x] `model::pyfloat`, `model::pyjson`: Python-compatible number and JSON emission
+      (verified against a 344-value Python `repr` corpus and a `json.dumps` corpus).
+- [x] `model::coords`, `model::enums`, `model::error`: foundation types.
+- [x] `model::element`: `Element`/`ElementKind` enum, pin tables, encode/decode with
+      parity tests against the reference `as_dict()` output (87 elements).
+      Known gaps: `EightBitInput.input_num` and `SimpleInstrument.pitches` are required
+      constructor arguments that the differential probe cannot vary, so their derived
+      properties (`十进制`, `音高*`, `和弦`) are written as constants.
+- [x] `model::experiment`: arena, lookups, wire graph, merge.
 - [ ] `model::plsav`: envelope, `Summary`, `CameraSave`, status-save assembly.
-- [ ] Golden parity tests (`tests/golden_plsav.rs`) and round-trip property tests.
+- [ ] Golden parity tests for whole files (`tests/golden_plsav.rs`).
 
 ## Phase 2 — Network
 

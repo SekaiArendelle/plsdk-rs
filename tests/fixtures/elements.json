@@ -56,7 +56,7 @@
       }
     ],
     "as_dict": null,
-    "instantiate_error": "required parameter not synthesised: rotation"
+    "instantiate_error": "required parameter not synthesised: high_level"
   },
   {
     "class": "_3PinGate",
@@ -115,7 +115,7 @@
       }
     ],
     "as_dict": null,
-    "instantiate_error": "required parameter not synthesised: rotation"
+    "instantiate_error": "required parameter not synthesised: high_level"
   },
   {
     "class": "_BigElement",
@@ -174,7 +174,7 @@
       }
     ],
     "as_dict": null,
-    "instantiate_error": "required parameter not synthesised: rotation"
+    "instantiate_error": "required parameter not synthesised: high_level"
   },
   {
     "class": "_MemsBase",
@@ -239,7 +239,7 @@
       }
     ],
     "as_dict": null,
-    "instantiate_error": "required parameter not synthesised: rotation"
+    "instantiate_error": "required parameter not synthesised: ranges"
   },
   {
     "class": "_SourceElectricity",
@@ -286,7 +286,7 @@
       }
     ],
     "as_dict": null,
-    "instantiate_error": "required parameter not synthesised: rotation"
+    "instantiate_error": "required parameter not synthesised: lock_status"
   },
   {
     "class": "_SwitchBase",
@@ -415,7 +415,7 @@
     ],
     "as_dict": {
       "ModelID": "Accelerometer",
-      "Identifier": "cecbd176-a619-4ca8-a509-5ceb09a1002d",
+      "Identifier": "8960ad6a-5786-4a0a-8279-922f456958fb",
       "IsBroken": false,
       "IsLocked": false,
       "Properties": {
@@ -427,7 +427,7 @@
       },
       "Statistics": {},
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -502,7 +502,7 @@
     ],
     "as_dict": {
       "ModelID": "Air Switch",
-      "Identifier": "5d0ec983-8125-4c72-afc6-31c6c100e587",
+      "Identifier": "1daaad14-11f7-4dfd-8532-8c2c72dbad07",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -513,7 +513,7 @@
       },
       "Statistics": {},
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -601,7 +601,7 @@
     ],
     "as_dict": {
       "ModelID": "Analog Joystick",
-      "Identifier": "8c2fe293-6754-4e66-9329-0d6e116eb4ab",
+      "Identifier": "1e4f8575-10ed-459e-a7f7-503e0d3fa480",
       "IsBroken": false,
       "IsLocked": false,
       "Properties": {
@@ -610,7 +610,7 @@
       },
       "Statistics": {},
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -696,7 +696,7 @@
     ],
     "as_dict": {
       "ModelID": "And Gate",
-      "Identifier": "f7940ad3-39c1-4c0f-aad4-3b061f9d899f",
+      "Identifier": "4b9a9ccb-d5ca-4024-8a87-a116d596e276",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -708,7 +708,7 @@
       },
       "Statistics": {},
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -799,7 +799,7 @@
     ],
     "as_dict": {
       "ModelID": "Attitude Sensor",
-      "Identifier": "0ab9d7f7-a5fc-46bd-88aa-06d5ce54bdd0",
+      "Identifier": "162185e3-a28b-4687-ad07-64f703599d8e",
       "IsBroken": false,
       "IsLocked": false,
       "Properties": {
@@ -811,7 +811,7 @@
       },
       "Statistics": {},
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -904,7 +904,7 @@
     ],
     "as_dict": {
       "ModelID": "Basic Capacitor",
-      "Identifier": "a49cdeba-e37c-4656-8130-beb5025f1a59",
+      "Identifier": "f4f0c4a5-d240-4622-9b3c-a351c12af78d",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -917,7 +917,7 @@
       },
       "Statistics": {},
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -985,7 +985,7 @@
     ],
     "as_dict": {
       "ModelID": "Basic Diode",
-      "Identifier": "ef31f567-bee2-40a1-a705-9406781a4a76",
+      "Identifier": "93a3d15d-b499-4748-8901-37924b0af47d",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -1002,7 +1002,7 @@
         "功率": 0.0
       },
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -1094,7 +1094,7 @@
     ],
     "as_dict": {
       "ModelID": "Basic Inductor",
-      "Identifier": "53cb6fe3-6d4f-4859-a7fa-57677b3f0a44",
+      "Identifier": "064b2d2e-9a3d-49ac-bc31-0ce0f29505d9",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -1111,7 +1111,7 @@
         "电压": 0.0
       },
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -1191,7 +1191,7 @@
     ],
     "as_dict": {
       "ModelID": "Battery Source",
-      "Identifier": "ae48bf19-4d65-4ff5-a6e7-c44af743e54b",
+      "Identifier": "bbd926be-b6e9-4909-ac81-a8323c1eb118",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -1207,7 +1207,7 @@
         "电压": 0
       },
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -1275,7 +1275,7 @@
     ],
     "as_dict": {
       "ModelID": "Buzzer",
-      "Identifier": "8a2c4a9e-1666-490c-859d-661c295ea771",
+      "Identifier": "9071bc25-9a0e-423e-8ca6-36d48660fc16",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -1293,7 +1293,7 @@
         "电流": 0.0
       },
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -1371,7 +1371,7 @@
     ],
     "as_dict": {
       "ModelID": "Color Light-Emitting Diode",
-      "Identifier": "9df4f0c7-982a-4807-a6bd-d3702bf9a3c7",
+      "Identifier": "4aca797e-9a85-48a4-b8dc-013a702863e3",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -1398,7 +1398,7 @@
         "亮度3": 0.0
       },
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -1471,7 +1471,7 @@
     ],
     "as_dict": {
       "ModelID": "Comparator",
-      "Identifier": "857c3e1e-17d7-43fe-9c08-ac2fffc82292",
+      "Identifier": "d15137c8-2f7d-43a7-bd08-950c5d5f1123",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -1482,7 +1482,7 @@
       },
       "Statistics": {},
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -1582,7 +1582,7 @@
     ],
     "as_dict": {
       "ModelID": "Counter",
-      "Identifier": "4bc4f73d-777e-46dc-be83-900c32d7d85f",
+      "Identifier": "bcfd4074-6839-4378-b4d6-901374d28a39",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -1593,7 +1593,7 @@
       },
       "Statistics": {},
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -1661,7 +1661,7 @@
     ],
     "as_dict": {
       "ModelID": "Current Source",
-      "Identifier": "50fe0e25-24dd-4082-b90a-f24595cf794d",
+      "Identifier": "a50feea6-7e4a-4f03-b5c3-0067b64a73bb",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -1672,7 +1672,7 @@
       },
       "Statistics": {},
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -1762,7 +1762,7 @@
     ],
     "as_dict": {
       "ModelID": "D Flipflop",
-      "Identifier": "aa0af5e5-1b77-4533-a7d1-e04f6ac4e11f",
+      "Identifier": "1bfc6911-8855-4c6c-9f89-6cab70e807d6",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -1773,7 +1773,7 @@
       },
       "Statistics": {},
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -1867,7 +1867,7 @@
     ],
     "as_dict": {
       "ModelID": "DPDT Switch",
-      "Identifier": "f44789d1-66ba-4ab7-b9c6-937a6b8ba0d3",
+      "Identifier": "6b8c5dc4-9bc6-4437-8bdd-66d902323715",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -1877,7 +1877,7 @@
       },
       "Statistics": {},
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -1945,7 +1945,7 @@
     ],
     "as_dict": {
       "ModelID": "Dual Light-Emitting Diode",
-      "Identifier": "7b10249c-d3e1-45e1-9ccb-14a7578fc11a",
+      "Identifier": "f1ee4f63-4056-4256-b688-1ece9f3d4e0a",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -1968,7 +1968,7 @@
         "亮度2": 0.0
       },
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -2078,7 +2078,7 @@
     ],
     "as_dict": {
       "ModelID": "Eight Bit Display",
-      "Identifier": "d5d788f5-a22a-436f-a668-652f8823c7a2",
+      "Identifier": "c7212a60-6c88-4533-9a0c-d5d63dcea6ed",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -2089,7 +2089,7 @@
       },
       "Statistics": {},
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -2111,7 +2111,48 @@
     "model_id": "8bit Input",
     "zh_name": "八位输入器",
     "count_all_pins": 8,
-    "pins": null,
+    "pins": [
+      {
+        "name": "i_up",
+        "label": 0,
+        "pin_name": "i_up"
+      },
+      {
+        "name": "i_upmid",
+        "label": 1,
+        "pin_name": "i_upmid"
+      },
+      {
+        "name": "i_lowmid",
+        "label": 2,
+        "pin_name": "i_lowmid"
+      },
+      {
+        "name": "i_low",
+        "label": 3,
+        "pin_name": "i_low"
+      },
+      {
+        "name": "o_up",
+        "label": 4,
+        "pin_name": "o_up"
+      },
+      {
+        "name": "o_upmid",
+        "label": 5,
+        "pin_name": "o_upmid"
+      },
+      {
+        "name": "o_lowmid",
+        "label": 6,
+        "pin_name": "o_lowmid"
+      },
+      {
+        "name": "o_low",
+        "label": 7,
+        "pin_name": "o_low"
+      }
+    ],
     "params": [
       {
         "name": "position",
@@ -2162,8 +2203,30 @@
         "default": "True"
       }
     ],
-    "as_dict": null,
-    "instantiate_error": "required parameter not synthesised: rotation"
+    "as_dict": {
+      "ModelID": "8bit Input",
+      "Identifier": "121a8eb3-4ad1-4efe-adb8-e52b9eda0a93",
+      "Label": null,
+      "IsBroken": false,
+      "IsLocked": false,
+      "Properties": {
+        "十进制": 8,
+        "高电平": 3,
+        "低电平": 0,
+        "锁定": 1
+      },
+      "Statistics": {},
+      "Position": "0.0,0.0,0.0",
+      "Rotation": "0.0,180.0,0.0",
+      "DiagramCached": false,
+      "DiagramPosition": {
+        "X": 0,
+        "Y": 0,
+        "Magnitude": 0.0
+      },
+      "DiagramRotation": 0
+    },
+    "instantiate_error": null
   },
   {
     "class": "ElectricBell",
@@ -2222,7 +2285,7 @@
     ],
     "as_dict": {
       "ModelID": "Electric Bell",
-      "Identifier": "0512cf14-7a32-4259-9803-3e12a6413d51",
+      "Identifier": "821903fd-7774-452c-a148-ae8d1381468b",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -2240,7 +2303,7 @@
         "电流": 0.0
       },
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -2308,7 +2371,7 @@
     ],
     "as_dict": {
       "ModelID": "Electric Fan",
-      "Identifier": "aebec8d3-2d31-4fb0-81aa-4b1e03bb50df",
+      "Identifier": "6473ca46-be2d-4827-ae93-ee942fef88f7",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -2338,7 +2401,7 @@
         "输出功率": 0
       },
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -2416,7 +2479,7 @@
     ],
     "as_dict": {
       "ModelID": "Electricity Meter",
-      "Identifier": "ae2e9dd5-5b15-4a1a-825a-c477ba09e9bd",
+      "Identifier": "aafea32c-9f2b-4360-8cd4-f28ad5b7ea30",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -2431,7 +2494,7 @@
         "功率": 0.0
       },
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -2526,7 +2589,7 @@
     ],
     "as_dict": {
       "ModelID": "Full Adder",
-      "Identifier": "94e83664-ab25-42f1-8c3f-36860ac6c512",
+      "Identifier": "006a7bae-1189-4a6e-acc2-b9eedfead079",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -2537,7 +2600,7 @@
       },
       "Statistics": {},
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -2632,7 +2695,7 @@
     ],
     "as_dict": {
       "ModelID": "Full Subtractor",
-      "Identifier": "27b39252-75f6-4cd0-b95d-eb4336411ea7",
+      "Identifier": "b59f29e9-eb07-4e9f-a00b-0dbf388343bf",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -2643,7 +2706,7 @@
       },
       "Statistics": {},
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -2711,7 +2774,7 @@
     ],
     "as_dict": {
       "ModelID": "Fuse Component",
-      "Identifier": "1bdc4564-c2ac-4dec-a576-8a64533a66ef",
+      "Identifier": "e2700d0d-b700-45e7-a2fd-048d5a50a2b9",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -2730,7 +2793,7 @@
         "电流": 0.0
       },
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -2803,7 +2866,7 @@
     ],
     "as_dict": {
       "ModelID": "Galvanometer",
-      "Identifier": "ade4b90b-807d-435c-a414-b18575e67fc9",
+      "Identifier": "73706e28-08b6-4bf1-9592-3987ad16da65",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -2818,7 +2881,7 @@
         "刻度": 0.0
       },
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -2909,7 +2972,7 @@
     ],
     "as_dict": {
       "ModelID": "Gravity Sensor",
-      "Identifier": "2e713438-8b76-4e2c-8521-8aaee3a6a1fa",
+      "Identifier": "61097c66-c18a-42ff-aab9-bc19f775c5e2",
       "IsBroken": false,
       "IsLocked": false,
       "Properties": {
@@ -2921,7 +2984,7 @@
       },
       "Statistics": {},
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -2985,7 +3048,7 @@
     ],
     "as_dict": {
       "ModelID": "Ground Component",
-      "Identifier": "bb43dbbe-37a0-48a6-bfd4-9ebb4fed83bb",
+      "Identifier": "19491cdc-9f16-407b-9852-6242ff0be59a",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -2996,7 +3059,7 @@
         "电流": 0
       },
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -3087,7 +3150,7 @@
     ],
     "as_dict": {
       "ModelID": "Gyroscope",
-      "Identifier": "8db6b668-b504-450f-940c-5be26f235abc",
+      "Identifier": "076aeeeb-8277-483d-8822-4f708c8bb93b",
       "IsBroken": false,
       "IsLocked": false,
       "Properties": {
@@ -3099,7 +3162,7 @@
       },
       "Statistics": {},
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -3190,7 +3253,7 @@
     ],
     "as_dict": {
       "ModelID": "Half Adder",
-      "Identifier": "820c2785-5bac-4199-82dc-027e5e1910ec",
+      "Identifier": "4deaf745-47fe-4f28-b299-aea8ec02fff5",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -3201,7 +3264,7 @@
       },
       "Statistics": {},
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -3291,7 +3354,7 @@
     ],
     "as_dict": {
       "ModelID": "Half Subtractor",
-      "Identifier": "7bbb371e-fa91-40ae-9ebd-bb004d037203",
+      "Identifier": "6f2051e1-1fe1-403a-9141-8961fb292d22",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -3302,7 +3365,7 @@
       },
       "Statistics": {},
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -3387,7 +3450,7 @@
     ],
     "as_dict": {
       "ModelID": "Imp Gate",
-      "Identifier": "f1180bda-f48c-4e3d-b771-5982f693a34e",
+      "Identifier": "ea77429f-d6d5-469a-868f-85bdb7ce26a4",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -3399,7 +3462,7 @@
       },
       "Statistics": {},
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -3467,7 +3530,7 @@
     ],
     "as_dict": {
       "ModelID": "Incandescent Lamp",
-      "Identifier": "45677dc9-de47-4d38-aaf7-b1ffa39a2fce",
+      "Identifier": "aa58e1e1-37a0-4b8c-a86f-68aad1d5d04b",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -3487,7 +3550,7 @@
         "电阻": 0.5
       },
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -3582,7 +3645,7 @@
     ],
     "as_dict": {
       "ModelID": "JK Flipflop",
-      "Identifier": "f484f4d3-b0c8-416b-8815-7c720538dfa9",
+      "Identifier": "b5449123-ab8c-42be-9dbf-0baedb988703",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -3593,7 +3656,7 @@
       },
       "Statistics": {},
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -3661,7 +3724,7 @@
     ],
     "as_dict": {
       "ModelID": "Light-Emitting Diode",
-      "Identifier": "1b3ebca2-6284-4d82-ac3b-e21324565207",
+      "Identifier": "fff516c9-5abc-498e-9a86-4d7f1623ca91",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -3680,7 +3743,7 @@
         "亮度1": 0.0
       },
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -3771,7 +3834,7 @@
     ],
     "as_dict": {
       "ModelID": "Linear Accelerometer",
-      "Identifier": "80fafb9e-aecb-433c-af28-c2377b93b3bb",
+      "Identifier": "c943a7ca-55ce-407d-b6da-b7c5f881fe36",
       "IsBroken": false,
       "IsLocked": false,
       "Properties": {
@@ -3783,7 +3846,7 @@
       },
       "Statistics": {},
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -3865,7 +3928,7 @@
     ],
     "as_dict": {
       "ModelID": "Logic Input",
-      "Identifier": "aad12ce4-c290-4fb1-a5be-1270b19f1ca0",
+      "Identifier": "ecc7f59f-a0ea-4a3c-9278-aaf1903dc5ee",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -3881,7 +3944,7 @@
         "功率": 0.0
       },
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -3956,7 +4019,7 @@
     ],
     "as_dict": {
       "ModelID": "Logic Output",
-      "Identifier": "7bff62b2-55c1-4cfc-9e12-bba6ff99ee7e",
+      "Identifier": "aad92e60-bda3-4011-9420-ef17471cb82d",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -4059,7 +4122,7 @@
     ],
     "as_dict": {
       "ModelID": "Magnetic Field Sensor",
-      "Identifier": "67ddac90-25dd-4556-87c1-898903b9cd6c",
+      "Identifier": "4bf377f4-b9d0-4666-87be-ce88a220f67b",
       "IsBroken": false,
       "IsLocked": false,
       "Properties": {
@@ -4071,7 +4134,7 @@
       },
       "Statistics": {},
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -4145,7 +4208,7 @@
     ],
     "as_dict": {
       "ModelID": "Microammeter",
-      "Identifier": "d53799b7-5377-4bad-a082-c72f7e84877a",
+      "Identifier": "25772ee2-b328-49d3-87a0-14cecaaf0c22",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -4160,7 +4223,7 @@
         "刻度": 0.0
       },
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -4228,7 +4291,7 @@
     ],
     "as_dict": {
       "ModelID": "Multimeter",
-      "Identifier": "e1d77ae9-514b-44d2-85d6-19d33a34c9ca",
+      "Identifier": "f1d8f180-ca7b-450f-8f0d-37b3fc3ce2dc",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -4245,7 +4308,7 @@
         "电流": 0.0
       },
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -4355,7 +4418,7 @@
     ],
     "as_dict": {
       "ModelID": "Multiplier",
-      "Identifier": "e9b9c668-07c1-47b8-9138-ef8b8c253b9c",
+      "Identifier": "67cb9702-9810-4602-8eb6-dabb77308348",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -4366,7 +4429,7 @@
       },
       "Statistics": {},
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -4434,7 +4497,7 @@
     ],
     "as_dict": {
       "ModelID": "Musical Box",
-      "Identifier": "e732f640-a74b-475f-90dc-1621d2effae5",
+      "Identifier": "b0874f75-001e-47ba-8011-549860d71308",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -4452,7 +4515,7 @@
         "电流": 0.0
       },
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -4530,7 +4593,7 @@
     ],
     "as_dict": {
       "ModelID": "Mutual Inductor",
-      "Identifier": "26a2e2c9-9844-4c3d-ba6c-41c3dad32239",
+      "Identifier": "3bd880dc-3d0a-442b-ba64-55bf91b1307f",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -4549,7 +4612,7 @@
         "功率2": 0.0
       },
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -4640,7 +4703,7 @@
     ],
     "as_dict": {
       "ModelID": "N-MOSFET",
-      "Identifier": "147c43c8-aeb5-424b-9387-20fb9a859e23",
+      "Identifier": "815a83f8-517f-4052-8140-147c08ffdeb0",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -4659,7 +4722,7 @@
         "状态": 0.0
       },
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -4744,7 +4807,7 @@
     ],
     "as_dict": {
       "ModelID": "Nand Gate",
-      "Identifier": "b0009c0a-7eb6-4ec1-8afa-a3ee221f9219",
+      "Identifier": "cc58e1c7-1854-453d-aae3-4b731d6d3025",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -4756,7 +4819,7 @@
       },
       "Statistics": {},
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -4854,7 +4917,7 @@
     ],
     "as_dict": {
       "ModelID": "555 Timer",
-      "Identifier": "61c92397-4a30-4cad-8729-ba69bcafdf5b",
+      "Identifier": "ab646c51-c912-42bf-ba85-968ed7f20ebe",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -4874,7 +4937,7 @@
         "接地": 0
       },
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -4959,7 +5022,7 @@
     ],
     "as_dict": {
       "ModelID": "Nimp Gate",
-      "Identifier": "d687effb-9c30-413d-abb0-1d80c1abacf0",
+      "Identifier": "b30d7cae-19fa-474d-966a-a9c34c25027c",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -4971,7 +5034,7 @@
       },
       "Statistics": {},
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -5051,7 +5114,7 @@
     ],
     "as_dict": {
       "ModelID": "No Gate",
-      "Identifier": "fb2f456f-1e0f-44ee-87a3-e26f31bb54ee",
+      "Identifier": "b3be39f3-207e-46f7-921a-e03735eaab90",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -5063,7 +5126,7 @@
       },
       "Statistics": {},
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -5148,7 +5211,7 @@
     ],
     "as_dict": {
       "ModelID": "Nor Gate",
-      "Identifier": "050b8c65-068b-4658-b8b6-bf6aed2a993d",
+      "Identifier": "442279af-f49a-4599-9190-107bcc4b6a02",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -5160,7 +5223,7 @@
       },
       "Statistics": {},
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -5251,7 +5314,7 @@
     ],
     "as_dict": {
       "ModelID": "Operational Amplifier",
-      "Identifier": "6da00d59-ac1a-40fd-9ab9-495aa6449cac",
+      "Identifier": "22458b95-5601-4af2-b75d-965f3c65ab4d",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -5269,7 +5332,7 @@
         "输出功率": 0
       },
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -5354,7 +5417,7 @@
     ],
     "as_dict": {
       "ModelID": "Or Gate",
-      "Identifier": "8f63a011-cc95-497c-a17f-2e2414e309ee",
+      "Identifier": "8ffcbaad-f61b-4065-a4ff-7e4c2a8d1a24",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -5366,7 +5429,7 @@
       },
       "Statistics": {},
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -5439,7 +5502,7 @@
     ],
     "as_dict": {
       "ModelID": "P-MOSFET",
-      "Identifier": "25a67046-d725-4af1-9a64-59c3ae03efd9",
+      "Identifier": "6e6633b8-166d-4536-b686-1a106b55f782",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -5458,7 +5521,7 @@
         "状态": 1.0
       },
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -5526,7 +5589,7 @@
     ],
     "as_dict": {
       "ModelID": "Photodiode",
-      "Identifier": "c14bd0d0-0034-4aea-999e-4c3db438439c",
+      "Identifier": "b42f6ecd-59f8-4b01-ba4a-5b0d63ab088b",
       "IsBroken": false,
       "IsLocked": false,
       "Properties": {
@@ -5539,7 +5602,7 @@
       },
       "Statistics": {},
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -5608,7 +5671,7 @@
     ],
     "as_dict": {
       "ModelID": "Photoresistor",
-      "Identifier": "b971bde3-145d-4822-8ce9-410d3e982a66",
+      "Identifier": "67c96c25-e9d5-4e9b-bec1-6c5bda3da8c0",
       "IsBroken": false,
       "IsLocked": false,
       "Properties": {
@@ -5621,7 +5684,7 @@
       },
       "Statistics": {},
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -5685,7 +5748,7 @@
     ],
     "as_dict": {
       "ModelID": "Proximity Sensor",
-      "Identifier": "1747c7ab-055b-47ef-b5ca-bd7dfb2d3579",
+      "Identifier": "0a5fc781-e1b8-4a14-9c47-e1053dcedce6",
       "IsBroken": false,
       "IsLocked": false,
       "Properties": {
@@ -5696,7 +5759,7 @@
       },
       "Statistics": {},
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -5765,7 +5828,7 @@
     ],
     "as_dict": {
       "ModelID": "Pulse Source",
-      "Identifier": "61217f53-497c-48a9-ad60-83facd89c37f",
+      "Identifier": "c7ba6de6-9486-4993-807d-dadd7cc15c20",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -5783,7 +5846,7 @@
         "电压": -3.0
       },
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -5851,7 +5914,7 @@
     ],
     "as_dict": {
       "ModelID": "Push Switch",
-      "Identifier": "00493a1c-8ef1-4c19-a3d9-49cf7f035f28",
+      "Identifier": "5801b467-73d0-45ce-835d-1bf7deed8c16",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -5864,7 +5927,7 @@
         "电流": 0.0
       },
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -5964,7 +6027,7 @@
     ],
     "as_dict": {
       "ModelID": "Random Generator",
-      "Identifier": "0a8d0d00-34d8-4761-b26f-6ca3fa7efedb",
+      "Identifier": "d9cf5874-fcb2-4b21-989a-abfb7b78d9a9",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -5975,7 +6038,7 @@
       },
       "Statistics": {},
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -6065,7 +6128,7 @@
     ],
     "as_dict": {
       "ModelID": "Real-T Flipflop",
-      "Identifier": "e6532aef-00ab-41bf-ad8b-731afb7b0d47",
+      "Identifier": "cf4d8598-f2ed-4a8d-bd04-3001e9f437bc",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -6076,7 +6139,7 @@
       },
       "Statistics": {},
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -6154,7 +6217,7 @@
     ],
     "as_dict": {
       "ModelID": "Rectifier",
-      "Identifier": "758c79f4-8751-4a66-bdf6-265f9fc4009e",
+      "Identifier": "e4c3d6de-9a68-4ff6-80ac-1f3eb51cf636",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -6167,7 +6230,7 @@
         "电流": 0.0
       },
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -6274,7 +6337,7 @@
     ],
     "as_dict": {
       "ModelID": "Relay Component",
-      "Identifier": "711e205d-706f-4d92-b2f7-8957bfb4345a",
+      "Identifier": "207e9512-6edc-45a6-902e-8346da39779e",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -6288,7 +6351,7 @@
       },
       "Statistics": {},
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -6362,7 +6425,7 @@
     ],
     "as_dict": {
       "ModelID": "Resistance Box",
-      "Identifier": "59621b61-1211-4858-9f76-358e55889f59",
+      "Identifier": "a8a95384-cb55-4eaa-9ac0-63d1fb2ff48a",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -6381,7 +6444,7 @@
         "电流": 0.0
       },
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -6479,7 +6542,7 @@
     ],
     "as_dict": {
       "ModelID": "Resistance Law",
-      "Identifier": "5dcb6a47-8aff-44ad-8fbd-9752f3a987ac",
+      "Identifier": "ef2aa263-70e8-4f8a-b98a-001c98caa2a2",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -6525,7 +6588,7 @@
         "电流3": 0.0
       },
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -6599,7 +6662,7 @@
     ],
     "as_dict": {
       "ModelID": "Resistor",
-      "Identifier": "1b5f6b84-22d3-4dec-9b39-a48689d35918",
+      "Identifier": "59840fd8-fff7-4592-9b37-f691b5c5d3e4",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -6618,7 +6681,7 @@
         "电流": 0
       },
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -6686,7 +6749,7 @@
     ],
     "as_dict": {
       "ModelID": "Sawtooth Source",
-      "Identifier": "03270f52-82af-4247-9467-a0bd610b2040",
+      "Identifier": "6c6ec0a3-b233-4715-aa08-dc533cd9d959",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -6704,7 +6767,7 @@
         "电压": -3.0
       },
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -6790,7 +6853,7 @@
     ],
     "as_dict": {
       "ModelID": "Schmitt Trigger",
-      "Identifier": "4048ccc7-5137-4262-a938-20714272651d",
+      "Identifier": "4f856e0d-59e0-40e5-a5ab-83e56a5b9325",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -6802,7 +6865,7 @@
       },
       "Statistics": {},
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -6875,7 +6938,7 @@
     ],
     "as_dict": {
       "ModelID": "Simple Ammeter",
-      "Identifier": "efddc18c-a3c4-40a6-adac-fe12075d5a11",
+      "Identifier": "2290337e-ee18-40ef-abc6-943bd04e4cce",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -6892,7 +6955,7 @@
         "刻度": 0.0
       },
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -6914,7 +6977,18 @@
     "model_id": "Simple Instrument",
     "zh_name": "简单乐器",
     "count_all_pins": 2,
-    "pins": null,
+    "pins": [
+      {
+        "name": "i",
+        "label": 0,
+        "pin_name": "i"
+      },
+      {
+        "name": "o",
+        "label": 1,
+        "pin_name": "o"
+      }
+    ],
     "params": [
       {
         "name": "position",
@@ -6989,8 +7063,47 @@
         "default": "True"
       }
     ],
-    "as_dict": null,
-    "instantiate_error": "required parameter not synthesised: rotation"
+    "as_dict": {
+      "ModelID": "Simple Instrument",
+      "Identifier": "12bda2cc-e44f-47ee-b18b-204708c7f0c2",
+      "Label": null,
+      "IsBroken": false,
+      "IsLocked": false,
+      "Properties": {
+        "额定电压": 3.0,
+        "额定功率": 0.3,
+        "音量": 1,
+        "节拍": 100,
+        "锁定": 1,
+        "乐器": 0,
+        "理想模式": 0,
+        "脉冲": 1,
+        "电平": 0.0,
+        "音高": 0,
+        "音高1": 1,
+        "音高2": 2,
+        "音高3": 3,
+        "和弦": 4
+      },
+      "Statistics": {
+        "瞬间功率": 0,
+        "瞬间电流": 0,
+        "瞬间电压": 0,
+        "功率": 0,
+        "电压": 0,
+        "电流": 0
+      },
+      "Position": "0.0,0.0,0.0",
+      "Rotation": "0.0,180.0,0.0",
+      "DiagramCached": false,
+      "DiagramPosition": {
+        "X": 0,
+        "Y": 0,
+        "Magnitude": 0.0
+      },
+      "DiagramRotation": 0
+    },
+    "instantiate_error": null
   },
   {
     "class": "SimpleSwitch",
@@ -7055,7 +7168,7 @@
     ],
     "as_dict": {
       "ModelID": "Simple Switch",
-      "Identifier": "235e9dad-9fa1-46b3-827b-357a335f173d",
+      "Identifier": "aa819934-1edb-42e4-a136-c2cb4b07a178",
       "IsBroken": false,
       "IsLocked": false,
       "Properties": {
@@ -7064,7 +7177,7 @@
       },
       "Statistics": {},
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -7139,7 +7252,7 @@
     ],
     "as_dict": {
       "ModelID": "Simple Voltmeter",
-      "Identifier": "5fdebd0f-fbba-44ce-94da-512fdaf76527",
+      "Identifier": "ffc453a0-faa1-4581-a46e-7a77f7d4a44d",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -7155,7 +7268,7 @@
         "刻度": 0.0
       },
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -7223,7 +7336,7 @@
     ],
     "as_dict": {
       "ModelID": "Sinewave Source",
-      "Identifier": "cfc484fe-6309-4d27-a8a8-334d2b816cff",
+      "Identifier": "f26b6e1a-ef1b-454d-8caa-4b01518b20d0",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -7241,7 +7354,7 @@
         "电压": -3.0
       },
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -7319,7 +7432,7 @@
     ],
     "as_dict": {
       "ModelID": "Slide Rheostat",
-      "Identifier": "012c6f00-2fe9-4af7-8947-40428f0369ef",
+      "Identifier": "b1888385-ecb1-47d2-88e6-bea4bf2e9e50",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -7345,7 +7458,7 @@
         "电流1": 0.0
       },
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -7423,7 +7536,7 @@
     ],
     "as_dict": {
       "ModelID": "Solenoid",
-      "Identifier": "73d8e185-9e68-4cd3-9f6b-df0c68cb449e",
+      "Identifier": "1538b882-1d8f-4e18-89b4-5fa308151d23",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -7446,7 +7559,7 @@
         "电压-外线圈": 0.0
       },
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -7514,7 +7627,7 @@
     ],
     "as_dict": {
       "ModelID": "Spark Gap",
-      "Identifier": "54c6cdca-4f2f-41ac-bc8d-26c755981e75",
+      "Identifier": "70342e92-f901-4c9e-ad6d-5a29cc5982de",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -7530,7 +7643,7 @@
         "瞬间电压": 0.0
       },
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -7609,7 +7722,7 @@
     ],
     "as_dict": {
       "ModelID": "SPDT Switch",
-      "Identifier": "17543b6f-fb7e-4771-a8e8-0c55afb002cd",
+      "Identifier": "fbd4b1ec-4e99-4f35-b74b-d023cb525188",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -7619,7 +7732,7 @@
       },
       "Statistics": {},
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -7688,7 +7801,7 @@
     ],
     "as_dict": {
       "ModelID": "Square Source",
-      "Identifier": "6e3057f5-28df-4670-acea-9e6827725e43",
+      "Identifier": "11bbf15b-664b-4088-9670-2fa1455956e7",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -7706,7 +7819,7 @@
         "电压": -3.0
       },
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -7784,7 +7897,7 @@
     ],
     "as_dict": {
       "ModelID": "Student Source",
-      "Identifier": "02cc84dd-e19f-49bf-994a-3b674cecb33c",
+      "Identifier": "857106f5-efb2-4f68-8fa7-68818b230526",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -7812,7 +7925,7 @@
         "电流1": 0.0
       },
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -7895,7 +8008,7 @@
     ],
     "as_dict": {
       "ModelID": "Tapped Transformer",
-      "Identifier": "76328e31-e479-4290-bc5f-b4431c94774c",
+      "Identifier": "5d2b5283-7414-42d2-a59c-c975a74c798b",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -7914,7 +8027,7 @@
         "电压2": 0.0
       },
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -7982,7 +8095,7 @@
     ],
     "as_dict": {
       "ModelID": "Tesla Coil",
-      "Identifier": "b50e6cff-d05d-42ad-a0f4-515f16252e49",
+      "Identifier": "d8599f7a-a9ec-4f94-8092-21fa48951eb8",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -8000,7 +8113,7 @@
         "瞬间电压": 0.0
       },
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -8090,7 +8203,7 @@
     ],
     "as_dict": {
       "ModelID": "T Flipflop",
-      "Identifier": "6e01bb7b-a9ce-4527-8ad3-ee2a6933d588",
+      "Identifier": "f564f7d2-f7e8-4802-81e9-751ada9c9679",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -8101,7 +8214,7 @@
       },
       "Statistics": {},
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -8179,7 +8292,7 @@
     ],
     "as_dict": {
       "ModelID": "Transformer",
-      "Identifier": "c2392644-042a-4701-9b80-acd540388902",
+      "Identifier": "cfb92ce2-ca8f-4b1f-888d-545c9d418019",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -8199,7 +8312,7 @@
         "功率2": 0.0
       },
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -8290,7 +8403,7 @@
     ],
     "as_dict": {
       "ModelID": "Transistor",
-      "Identifier": "7ee474b3-0903-4880-935d-ca300f032b75",
+      "Identifier": "9dbad4d7-d983-4ad7-ac2f-03b1c2fa776b",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -8307,7 +8420,7 @@
         "功率": 0.0
       },
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -8375,7 +8488,7 @@
     ],
     "as_dict": {
       "ModelID": "Triangle Source",
-      "Identifier": "e2eebcef-6b38-46ce-8e68-b13b54508f53",
+      "Identifier": "ed236432-b988-4fed-9d45-0f531381fc5e",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -8393,7 +8506,7 @@
         "电压": -3.0
       },
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -8478,7 +8591,7 @@
     ],
     "as_dict": {
       "ModelID": "Xnor Gate",
-      "Identifier": "4507e3fb-89ed-49a7-836d-7001923b1813",
+      "Identifier": "ce01bef9-c988-4f93-8dcc-2d8a0bdc80e7",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -8490,7 +8603,7 @@
       },
       "Statistics": {},
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -8575,7 +8688,7 @@
     ],
     "as_dict": {
       "ModelID": "Xor Gate",
-      "Identifier": "0b0168c0-f95e-47ba-b384-19da93231720",
+      "Identifier": "294d179e-b7f7-4d48-9f52-b0667d8238ba",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -8587,7 +8700,7 @@
       },
       "Statistics": {},
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,
@@ -8667,7 +8780,7 @@
     ],
     "as_dict": {
       "ModelID": "Yes Gate",
-      "Identifier": "104ddd8b-c1d5-4ffe-8278-23d13928221d",
+      "Identifier": "d88c6b62-8f55-46bb-bdbf-59c0ae28bd9d",
       "Label": null,
       "IsBroken": false,
       "IsLocked": false,
@@ -8679,7 +8792,7 @@
       },
       "Statistics": {},
       "Position": "0.0,0.0,0.0",
-      "Rotation": "0,180,0",
+      "Rotation": "0.0,180.0,0.0",
       "DiagramCached": false,
       "DiagramPosition": {
         "X": 0,

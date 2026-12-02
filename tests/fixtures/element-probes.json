@@ -4,7 +4,7 @@
       "model_id": "Accelerometer",
       "baseline": {
         "ModelID": "Accelerometer",
-        "Identifier": "485c2974-80d1-4911-bf70-af20c9e1413e",
+        "Identifier": "bd4b4dce-19af-41f5-b13e-a3ece9544048",
         "IsBroken": false,
         "IsLocked": false,
         "Properties": {
@@ -73,7 +73,7 @@
       "model_id": "Air Switch",
       "baseline": {
         "ModelID": "Air Switch",
-        "Identifier": "66bde4fc-e4b2-41be-94ab-97d7c30a0b98",
+        "Identifier": "383df2a0-8681-4a42-b697-80c893cece73",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -120,7 +120,7 @@
       "model_id": "Analog Joystick",
       "baseline": {
         "ModelID": "Analog Joystick",
-        "Identifier": "66517202-48de-4ea7-b577-3726af8b03b0",
+        "Identifier": "35eeeb44-8522-431d-9936-e36b38539ef8",
         "IsBroken": false,
         "IsLocked": false,
         "Properties": {
@@ -156,7 +156,7 @@
       "model_id": "And Gate",
       "baseline": {
         "ModelID": "And Gate",
-        "Identifier": "150a62fa-f70c-451c-8aab-55fe20e405ac",
+        "Identifier": "28d10f04-ef4b-4d0e-ad7e-2439c0885489",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -214,7 +214,7 @@
       "model_id": "Attitude Sensor",
       "baseline": {
         "ModelID": "Attitude Sensor",
-        "Identifier": "254b88c4-d0cc-4cd6-b193-9ca494131f4b",
+        "Identifier": "584adf89-864a-4891-82f0-272209bab8b2",
         "IsBroken": false,
         "IsLocked": false,
         "Properties": {
@@ -283,7 +283,7 @@
       "model_id": "Basic Capacitor",
       "baseline": {
         "ModelID": "Basic Capacitor",
-        "Identifier": "a0d18c4d-7226-462b-a500-b639e6019ee0",
+        "Identifier": "a732b58c-accc-45cd-82e0-383020beb575",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -362,7 +362,7 @@
       "model_id": "Basic Diode",
       "baseline": {
         "ModelID": "Basic Diode",
-        "Identifier": "eb45922d-e176-437a-8bf1-7febf2c89732",
+        "Identifier": "f5f582a4-59f8-49af-b92b-adb4e3ad2623",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -405,7 +405,7 @@
       "model_id": "Basic Inductor",
       "baseline": {
         "ModelID": "Basic Inductor",
-        "Identifier": "c3794907-dd6b-4987-95bd-a2bb2f3a9f47",
+        "Identifier": "328fd4ed-cb70-45ed-8fb1-d487a5253e38",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -488,7 +488,7 @@
       "model_id": "Battery Source",
       "baseline": {
         "ModelID": "Battery Source",
-        "Identifier": "cd3f69aa-0657-4a6e-bf80-b6052f02a726",
+        "Identifier": "37ecb79a-c3f1-4214-a962-e364ab6e2b9a",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -550,7 +550,7 @@
       "model_id": "Buzzer",
       "baseline": {
         "ModelID": "Buzzer",
-        "Identifier": "5b2ff770-4cc1-4d2e-8394-1113c61a7d0e",
+        "Identifier": "efd0c1d2-8630-437f-a4f3-fa347c770195",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -594,7 +594,7 @@
       "model_id": "Color Light-Emitting Diode",
       "baseline": {
         "ModelID": "Color Light-Emitting Diode",
-        "Identifier": "d1774ced-4916-4440-b739-780ed5ec0cc4",
+        "Identifier": "617ba952-fd7e-4867-9983-929e0d665397",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -647,7 +647,7 @@
       "model_id": "Comparator",
       "baseline": {
         "ModelID": "Comparator",
-        "Identifier": "d7531ae9-fb75-463e-9103-eccce45cce78",
+        "Identifier": "d77d2b98-7cbf-4ab8-8308-05ba914ee4d2",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -684,7 +684,7 @@
       "model_id": "Counter",
       "baseline": {
         "ModelID": "Counter",
-        "Identifier": "e8a3af72-5d6c-4448-af9b-794d3acc200d",
+        "Identifier": "70fc39c4-4b22-47f8-919f-dc33385c7306",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -741,7 +741,7 @@
       "model_id": "Current Source",
       "baseline": {
         "ModelID": "Current Source",
-        "Identifier": "90a75eef-0b9a-4334-884a-40c63206b845",
+        "Identifier": "e36da448-0df6-4158-93c2-402e57d02b59",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -778,7 +778,7 @@
       "model_id": "D Flipflop",
       "baseline": {
         "ModelID": "D Flipflop",
-        "Identifier": "69e6c1c1-123f-43ed-b641-fece3886f6d5",
+        "Identifier": "320aca44-3fe5-4f63-bbb9-56b1c38ef812",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -835,7 +835,7 @@
       "model_id": "DPDT Switch",
       "baseline": {
         "ModelID": "DPDT Switch",
-        "Identifier": "ecb2fe20-185d-4e07-a74f-21c0390f79a7",
+        "Identifier": "8cd28fa3-fb4f-434b-956b-ea32f3eddcbd",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -881,7 +881,7 @@
       "model_id": "Dual Light-Emitting Diode",
       "baseline": {
         "ModelID": "Dual Light-Emitting Diode",
-        "Identifier": "5352b560-6507-4cd7-9d38-3cb95cd8169c",
+        "Identifier": "29c8829c-8c2f-43a2-a428-75361faed0eb",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -930,7 +930,7 @@
       "model_id": "Eight Bit Display",
       "baseline": {
         "ModelID": "Eight Bit Display",
-        "Identifier": "0967ed01-279a-4234-960a-d68414abde7c",
+        "Identifier": "77f14c37-dd17-447c-a59c-fdc6ed8968da",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -983,11 +983,69 @@
         }
       }
     },
+    "EightBitInput": {
+      "model_id": "8bit Input",
+      "baseline": {
+        "ModelID": "8bit Input",
+        "Identifier": "1f1c93d5-b232-41ea-bb6d-c347900d3cae",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "十进制": 8,
+          "高电平": 3,
+          "低电平": 0,
+          "锁定": 1
+        },
+        "Statistics": {},
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0.0,180.0,0.0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "high_level": {
+          "default": "3",
+          "perturbed": "6",
+          "changes": {
+            "Properties.高电平": [
+              "3",
+              "6"
+            ]
+          }
+        },
+        "low_level": {
+          "default": "0",
+          "perturbed": "3",
+          "changes": {
+            "Properties.低电平": [
+              "0",
+              "3"
+            ]
+          }
+        },
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
     "ElectricBell": {
       "model_id": "Electric Bell",
       "baseline": {
         "ModelID": "Electric Bell",
-        "Identifier": "ba549dc1-0dde-47e4-b654-5351a21ff558",
+        "Identifier": "68086814-6ccc-4a39-92a9-bfae6f3cfa10",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -1031,7 +1089,7 @@
       "model_id": "Electric Fan",
       "baseline": {
         "ModelID": "Electric Fan",
-        "Identifier": "8d109f94-c9d0-4d1b-8459-67502f648a22",
+        "Identifier": "ac9f6417-f267-4616-9cc0-7941a4926c8c",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -1087,7 +1145,7 @@
       "model_id": "Electricity Meter",
       "baseline": {
         "ModelID": "Electricity Meter",
-        "Identifier": "78cdd1e6-002f-4232-811e-fba15d3fedbf",
+        "Identifier": "eb90190e-c3f3-4a9e-9708-2373b26e5a85",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -1128,7 +1186,7 @@
       "model_id": "Full Adder",
       "baseline": {
         "ModelID": "Full Adder",
-        "Identifier": "b65b9bfd-b354-462b-b5a9-a0730b99cce2",
+        "Identifier": "0e1c285c-f2fc-41d6-a27b-36fb84730de4",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -1185,7 +1243,7 @@
       "model_id": "Full Subtractor",
       "baseline": {
         "ModelID": "Full Subtractor",
-        "Identifier": "6f58b8c1-94ae-4e01-99d8-e6f19020de97",
+        "Identifier": "ec3c3866-72b2-4b38-809a-534d43237049",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -1242,7 +1300,7 @@
       "model_id": "Fuse Component",
       "baseline": {
         "ModelID": "Fuse Component",
-        "Identifier": "dd23901e-4db9-456f-a02e-7a9d647d881d",
+        "Identifier": "b6cb3be8-6399-40e2-aca1-8d8582afbad3",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -1287,7 +1345,7 @@
       "model_id": "Galvanometer",
       "baseline": {
         "ModelID": "Galvanometer",
-        "Identifier": "0948c892-3026-4eb1-b001-d21878903fb8",
+        "Identifier": "1554d7f8-79da-4677-8b2f-58a0ef343520",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -1328,7 +1386,7 @@
       "model_id": "Gravity Sensor",
       "baseline": {
         "ModelID": "Gravity Sensor",
-        "Identifier": "9bec67b2-1086-413a-9dcd-58abbb72a594",
+        "Identifier": "6db23c84-9a06-45ce-ad4b-8e6d378272dc",
         "IsBroken": false,
         "IsLocked": false,
         "Properties": {
@@ -1397,7 +1455,7 @@
       "model_id": "Ground Component",
       "baseline": {
         "ModelID": "Ground Component",
-        "Identifier": "4219d309-57d0-4929-8bdd-da72e5e2fe13",
+        "Identifier": "0018f727-b7f7-4c3b-af5d-bf02764c3330",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -1434,7 +1492,7 @@
       "model_id": "Gyroscope",
       "baseline": {
         "ModelID": "Gyroscope",
-        "Identifier": "43ad74a1-18a2-410c-ad9f-ae74d9e0d179",
+        "Identifier": "6e9b6a5c-76f1-4cd8-b467-b27d2880770b",
         "IsBroken": false,
         "IsLocked": false,
         "Properties": {
@@ -1503,7 +1561,7 @@
       "model_id": "Half Adder",
       "baseline": {
         "ModelID": "Half Adder",
-        "Identifier": "58cc2c98-78bf-434e-87f9-785b5e5b2653",
+        "Identifier": "7d308bc7-a5d3-49b9-affa-38a03187d9e0",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -1560,7 +1618,7 @@
       "model_id": "Half Subtractor",
       "baseline": {
         "ModelID": "Half Subtractor",
-        "Identifier": "d0834d17-fcbf-43d8-8690-b7a22533c337",
+        "Identifier": "1ff13d64-f616-4030-951c-ea6a4cfac3ea",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -1617,7 +1675,7 @@
       "model_id": "Imp Gate",
       "baseline": {
         "ModelID": "Imp Gate",
-        "Identifier": "d99485bd-50c8-4bba-919f-8286457c5335",
+        "Identifier": "c676a2b4-becf-43e2-baec-b7b689c3d7d1",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -1675,7 +1733,7 @@
       "model_id": "Incandescent Lamp",
       "baseline": {
         "ModelID": "Incandescent Lamp",
-        "Identifier": "7b4a8754-13f5-4dcc-967a-359929ca9066",
+        "Identifier": "9e802c1b-96ef-48e1-a710-35553ea0cbaf",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -1721,7 +1779,7 @@
       "model_id": "JK Flipflop",
       "baseline": {
         "ModelID": "JK Flipflop",
-        "Identifier": "d407e618-1669-4057-adc8-07e6880cfcea",
+        "Identifier": "a4f151d1-4074-4316-b533-0fbd81201951",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -1778,7 +1836,7 @@
       "model_id": "Light-Emitting Diode",
       "baseline": {
         "ModelID": "Light-Emitting Diode",
-        "Identifier": "a800848b-c979-4fea-9e01-ca13516a195b",
+        "Identifier": "5656d889-9b3b-4cee-a530-ea4e0459d38c",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -1823,7 +1881,7 @@
       "model_id": "Linear Accelerometer",
       "baseline": {
         "ModelID": "Linear Accelerometer",
-        "Identifier": "c2a23690-cfbb-461d-8ecf-b8976b5c756c",
+        "Identifier": "aad609f8-2e31-4d3e-afd6-31819a922f44",
         "IsBroken": false,
         "IsLocked": false,
         "Properties": {
@@ -1892,7 +1950,7 @@
       "model_id": "Logic Input",
       "baseline": {
         "ModelID": "Logic Input",
-        "Identifier": "0d15c0cc-155d-44d5-a524-ae24791ee1f4",
+        "Identifier": "de432e6e-79a7-4e42-bc08-3a71fbbdf49e",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -1964,7 +2022,7 @@
       "model_id": "Logic Output",
       "baseline": {
         "ModelID": "Logic Output",
-        "Identifier": "e0d5465c-2332-4868-9241-f840fb478691",
+        "Identifier": "90345dab-9431-4458-a2b4-7a45d63e0063",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -2022,7 +2080,7 @@
       "model_id": "Magnetic Field Sensor",
       "baseline": {
         "ModelID": "Magnetic Field Sensor",
-        "Identifier": "1d1660dd-f295-4e93-a3f2-66bfe01de494",
+        "Identifier": "e6c4930f-f6f1-4a25-b995-71dd6dc896f0",
         "IsBroken": false,
         "IsLocked": false,
         "Properties": {
@@ -2091,7 +2149,7 @@
       "model_id": "Microammeter",
       "baseline": {
         "ModelID": "Microammeter",
-        "Identifier": "7af53796-e057-4173-ad4e-c331918ffa0a",
+        "Identifier": "b10e043e-8c26-4424-847c-48018de82452",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -2132,7 +2190,7 @@
       "model_id": "Multimeter",
       "baseline": {
         "ModelID": "Multimeter",
-        "Identifier": "54ddb62d-edb5-426c-89f5-46f822f30369",
+        "Identifier": "45f8116f-0052-44d7-80ad-741f74b05613",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -2175,7 +2233,7 @@
       "model_id": "Multiplier",
       "baseline": {
         "ModelID": "Multiplier",
-        "Identifier": "34776c50-a0cb-401e-b2ae-1c8915076211",
+        "Identifier": "04a6898a-1edd-4cff-9aec-037dd3dcfc70",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -2232,7 +2290,7 @@
       "model_id": "Musical Box",
       "baseline": {
         "ModelID": "Musical Box",
-        "Identifier": "fdfadb96-1bdb-4d77-bad5-7b0b9c1b06c9",
+        "Identifier": "6a77ad4c-7e9c-4a86-8f20-65dd5fc47b8c",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -2276,7 +2334,7 @@
       "model_id": "Mutual Inductor",
       "baseline": {
         "ModelID": "Mutual Inductor",
-        "Identifier": "3fad133c-57c6-4128-937b-87a53d0d8d1a",
+        "Identifier": "f1d97c3c-827d-48f0-abb1-91dcc68a46d3",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -2321,7 +2379,7 @@
       "model_id": "N-MOSFET",
       "baseline": {
         "ModelID": "N-MOSFET",
-        "Identifier": "562ffc5b-259b-4856-903c-80b9265030b5",
+        "Identifier": "7bddb6d2-fccb-4c6d-a93d-2e0df93e712a",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -2396,7 +2454,7 @@
       "model_id": "Nand Gate",
       "baseline": {
         "ModelID": "Nand Gate",
-        "Identifier": "13cd9573-ce59-463d-b5ea-6e6a1ba4f606",
+        "Identifier": "68d3fc96-465e-4b49-9a41-0c256ce26956",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -2454,7 +2512,7 @@
       "model_id": "555 Timer",
       "baseline": {
         "ModelID": "555 Timer",
-        "Identifier": "db5e8638-6a0e-4b4e-ad43-5f68a7a7d968",
+        "Identifier": "bae1f413-a046-4322-93c6-33a60d2dd3b0",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -2500,7 +2558,7 @@
       "model_id": "Nimp Gate",
       "baseline": {
         "ModelID": "Nimp Gate",
-        "Identifier": "ccdafd9c-f36b-4226-bdc2-3a66780c02f0",
+        "Identifier": "bc2c17e2-098b-4080-b6e1-ac143c5bb658",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -2558,7 +2616,7 @@
       "model_id": "No Gate",
       "baseline": {
         "ModelID": "No Gate",
-        "Identifier": "e790b854-2bf1-4751-9df5-91f40f471eb0",
+        "Identifier": "25f230a3-9e19-4635-b132-de5e23e50ea0",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -2616,7 +2674,7 @@
       "model_id": "Nor Gate",
       "baseline": {
         "ModelID": "Nor Gate",
-        "Identifier": "c6e1124b-966d-44ba-8ab6-f64152c31b10",
+        "Identifier": "16354f3f-67ca-46ca-b612-6b5cb6540001",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -2674,7 +2732,7 @@
       "model_id": "Operational Amplifier",
       "baseline": {
         "ModelID": "Operational Amplifier",
-        "Identifier": "05f3af29-1250-4482-b306-34cd2cfcc5d7",
+        "Identifier": "1076d81e-a17f-41e9-9f5a-958b087d21bc",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -2748,7 +2806,7 @@
       "model_id": "Or Gate",
       "baseline": {
         "ModelID": "Or Gate",
-        "Identifier": "fa429e17-5763-4292-88ae-ee9f2298bf95",
+        "Identifier": "2ded9614-aa45-43b1-99f8-eb4c59545e86",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -2806,7 +2864,7 @@
       "model_id": "P-MOSFET",
       "baseline": {
         "ModelID": "P-MOSFET",
-        "Identifier": "1004d67c-ac57-4ebd-9d87-10ff2c5e98cb",
+        "Identifier": "6e29c8ee-34d5-4661-9187-8097ee1fe013",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -2851,7 +2909,7 @@
       "model_id": "Photodiode",
       "baseline": {
         "ModelID": "Photodiode",
-        "Identifier": "571da869-ea17-41d1-b4c8-024ae7311097",
+        "Identifier": "65bf6625-67c3-4f5b-a83b-7e45bbb934ab",
         "IsBroken": false,
         "IsLocked": false,
         "Properties": {
@@ -2891,7 +2949,7 @@
       "model_id": "Photoresistor",
       "baseline": {
         "ModelID": "Photoresistor",
-        "Identifier": "3b03b82b-ecb5-49db-9527-c16be28a9ed5",
+        "Identifier": "ac30bbae-7146-47c3-b3ca-1cef19ececa1",
         "IsBroken": false,
         "IsLocked": false,
         "Properties": {
@@ -2931,7 +2989,7 @@
       "model_id": "Proximity Sensor",
       "baseline": {
         "ModelID": "Proximity Sensor",
-        "Identifier": "2bcaf374-5efb-4ff2-b915-d8e3d4bb32c1",
+        "Identifier": "8e3941f7-48ae-46e6-8141-09e2a9176681",
         "IsBroken": false,
         "IsLocked": false,
         "Properties": {
@@ -2969,7 +3027,7 @@
       "model_id": "Pulse Source",
       "baseline": {
         "ModelID": "Pulse Source",
-        "Identifier": "86761e2d-d91b-4bc2-9117-172586404572",
+        "Identifier": "c7679b66-9475-4fc5-a4ef-c09ae85948c7",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -3013,7 +3071,7 @@
       "model_id": "Push Switch",
       "baseline": {
         "ModelID": "Push Switch",
-        "Identifier": "f68b8a9d-9126-413c-8ca5-cde372a8b8c8",
+        "Identifier": "7a9599f3-82a7-47d2-8ac6-6a4d13ea0ad3",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -3052,7 +3110,7 @@
       "model_id": "Random Generator",
       "baseline": {
         "ModelID": "Random Generator",
-        "Identifier": "4ab0e24f-3c7a-4645-bb40-29a7ac165b07",
+        "Identifier": "c91e45b2-c390-4afd-9eaf-d59ea9380cb1",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -3109,7 +3167,7 @@
       "model_id": "Real-T Flipflop",
       "baseline": {
         "ModelID": "Real-T Flipflop",
-        "Identifier": "447e0525-c122-4e73-b610-fc4f0b27caf0",
+        "Identifier": "598d6dca-eda9-4c40-96d1-f2da4c0f8fe5",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -3166,7 +3224,7 @@
       "model_id": "Rectifier",
       "baseline": {
         "ModelID": "Rectifier",
-        "Identifier": "a251989e-e247-4540-97e7-d9c9ec3a90c7",
+        "Identifier": "155c83c6-4fee-4756-aaa5-65469edfa046",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -3205,7 +3263,7 @@
       "model_id": "Relay Component",
       "baseline": {
         "ModelID": "Relay Component",
-        "Identifier": "23cb969d-cf1b-48d1-8346-0fbdf8dd0ec2",
+        "Identifier": "ee808cb0-4eaf-4190-ba60-584fb9d4dc53",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -3285,7 +3343,7 @@
       "model_id": "Resistance Box",
       "baseline": {
         "ModelID": "Resistance Box",
-        "Identifier": "6243be3e-3772-4aa0-a6cd-0bd470915a94",
+        "Identifier": "36c7706b-9642-45fa-87f8-fd12432a5de5",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -3340,7 +3398,7 @@
       "model_id": "Resistance Law",
       "baseline": {
         "ModelID": "Resistance Law",
-        "Identifier": "cdf2595a-e150-45ef-b9eb-d8b622894a47",
+        "Identifier": "d39c8624-bb61-47e9-bd45-429078f9264b",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -3412,7 +3470,7 @@
       "model_id": "Resistor",
       "baseline": {
         "ModelID": "Resistor",
-        "Identifier": "d515b557-0563-40f2-ad2d-d6205ef36f0c",
+        "Identifier": "72dd9d2e-8c10-4dc7-a941-c09ea95153b8",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -3467,7 +3525,7 @@
       "model_id": "Sawtooth Source",
       "baseline": {
         "ModelID": "Sawtooth Source",
-        "Identifier": "e231a61c-34eb-4245-a26f-f7781c4c97d6",
+        "Identifier": "03047203-012d-41c5-94a7-71a8332a657b",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -3511,7 +3569,7 @@
       "model_id": "Schmitt Trigger",
       "baseline": {
         "ModelID": "Schmitt Trigger",
-        "Identifier": "f11ca49f-8df5-48f3-b7b9-1c1d34424b5e",
+        "Identifier": "590e84a7-6b9e-4d1c-865e-1ccae1ede70c",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -3573,7 +3631,7 @@
       "model_id": "Simple Ammeter",
       "baseline": {
         "ModelID": "Simple Ammeter",
-        "Identifier": "6781a27b-0c20-4ded-bf14-d6fa51baa833",
+        "Identifier": "1a5f21b6-32b9-452f-b40a-76dabdfbdbef",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -3612,11 +3670,120 @@
         }
       }
     },
+    "SimpleInstrument": {
+      "model_id": "Simple Instrument",
+      "baseline": {
+        "ModelID": "Simple Instrument",
+        "Identifier": "5971d881-05cb-4c3a-9ea3-8bb70107741a",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "额定电压": 3.0,
+          "额定功率": 0.3,
+          "音量": 1,
+          "节拍": 100,
+          "锁定": 1,
+          "乐器": 0,
+          "理想模式": 0,
+          "脉冲": 1,
+          "电平": 0.0,
+          "音高": 0,
+          "音高1": 1,
+          "音高2": 2,
+          "音高3": 3,
+          "和弦": 4
+        },
+        "Statistics": {
+          "瞬间功率": 0,
+          "瞬间电流": 0,
+          "瞬间电压": 0,
+          "功率": 0,
+          "电压": 0,
+          "电流": 0
+        },
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0.0,180.0,0.0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "rated_oltage": {
+          "default": "3.0",
+          "perturbed": "5.35",
+          "changes": {
+            "Properties.额定电压": [
+              "3.0",
+              "5.35"
+            ]
+          }
+        },
+        "volume": {
+          "perturbed": "4",
+          "error": "ValueError: volume must be in range [0, 1], but got 4"
+        },
+        "bpm": {
+          "default": "100",
+          "perturbed": "103",
+          "changes": {
+            "Properties.节拍": [
+              "100",
+              "103"
+            ]
+          }
+        },
+        "instrument": {
+          "default": "0",
+          "perturbed": "3",
+          "changes": {
+            "Properties.乐器": [
+              "0",
+              "3"
+            ]
+          }
+        },
+        "is_ideal": {
+          "default": "False",
+          "perturbed": "True",
+          "changes": {
+            "Properties.理想模式": [
+              "0",
+              "1"
+            ]
+          }
+        },
+        "is_pulse": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.脉冲": [
+              "1",
+              "0"
+            ]
+          }
+        },
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
     "SimpleSwitch": {
       "model_id": "Simple Switch",
       "baseline": {
         "ModelID": "Simple Switch",
-        "Identifier": "fcf552cb-be60-4a92-9127-c645e38facb3",
+        "Identifier": "e129bde2-62d7-4859-9675-b98db7a0f667",
         "IsBroken": false,
         "IsLocked": false,
         "Properties": {
@@ -3663,7 +3830,7 @@
       "model_id": "Simple Voltmeter",
       "baseline": {
         "ModelID": "Simple Voltmeter",
-        "Identifier": "4849b5e2-e6ae-490c-bf70-877e885a3331",
+        "Identifier": "82a0de21-9902-4a33-8ec2-afadf1462779",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -3705,7 +3872,7 @@
       "model_id": "Sinewave Source",
       "baseline": {
         "ModelID": "Sinewave Source",
-        "Identifier": "da984323-4db1-4018-b7ef-0056087ed3d9",
+        "Identifier": "8573ac1b-e345-4774-b0fe-e484198c926c",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -3749,7 +3916,7 @@
       "model_id": "Slide Rheostat",
       "baseline": {
         "ModelID": "Slide Rheostat",
-        "Identifier": "49d2301c-1d48-485e-aa98-5b174e61b68b",
+        "Identifier": "2ce9c0ed-8b2b-4582-a8fb-7a74668ad55f",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -3801,7 +3968,7 @@
       "model_id": "Solenoid",
       "baseline": {
         "ModelID": "Solenoid",
-        "Identifier": "60a3de91-9810-4cfe-bb70-d71d9784721d",
+        "Identifier": "dbc31ef6-6d1a-4693-9527-ee5e1ceb4aa0",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -3850,7 +4017,7 @@
       "model_id": "Spark Gap",
       "baseline": {
         "ModelID": "Spark Gap",
-        "Identifier": "adf89cde-1ae5-41a1-9e2f-567fee4d72a9",
+        "Identifier": "7fef4f46-3cc1-4ed1-833b-73289c4c965b",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -3892,7 +4059,7 @@
       "model_id": "SPDT Switch",
       "baseline": {
         "ModelID": "SPDT Switch",
-        "Identifier": "951d518f-2d22-4abb-b1d5-fb49797779b4",
+        "Identifier": "dea8c190-28df-4c4a-8041-96de5ef2c840",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -3939,7 +4106,7 @@
       "model_id": "Square Source",
       "baseline": {
         "ModelID": "Square Source",
-        "Identifier": "cc662b4a-12c9-4867-8a63-02fc55a8c97f",
+        "Identifier": "fc7e1247-6aed-4b33-8db2-e294cedf7b62",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -3983,7 +4150,7 @@
       "model_id": "Student Source",
       "baseline": {
         "ModelID": "Student Source",
-        "Identifier": "2dae4ca2-02cd-47a0-965c-6d1985079823",
+        "Identifier": "720ccb8f-ff93-452d-ba69-3844919a56fa",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -4037,7 +4204,7 @@
       "model_id": "Tapped Transformer",
       "baseline": {
         "ModelID": "Tapped Transformer",
-        "Identifier": "c7af2e8f-104c-46b1-9bac-fe8eac8189d3",
+        "Identifier": "164503c6-5f38-4a85-a59e-6840865e1b0b",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -4082,7 +4249,7 @@
       "model_id": "Tesla Coil",
       "baseline": {
         "ModelID": "Tesla Coil",
-        "Identifier": "aeed9687-e084-4bd9-97e3-a413041fb834",
+        "Identifier": "2bcecb74-8349-4409-9c89-66fbf150da4a",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -4126,7 +4293,7 @@
       "model_id": "T Flipflop",
       "baseline": {
         "ModelID": "T Flipflop",
-        "Identifier": "29882107-0005-43b7-b30f-9493bdd47285",
+        "Identifier": "844fb8ba-9bb3-4590-b346-95e840c1979f",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -4183,7 +4350,7 @@
       "model_id": "Transformer",
       "baseline": {
         "ModelID": "Transformer",
-        "Identifier": "3a9c6208-dfe5-4845-a1c8-4dedca7a3123",
+        "Identifier": "4bc9be77-3506-4f84-b1f4-18f006e5b742",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -4229,7 +4396,7 @@
       "model_id": "Transistor",
       "baseline": {
         "ModelID": "Transistor",
-        "Identifier": "41e0df35-3ba4-4a25-849c-3780da5a3968",
+        "Identifier": "6d443d6f-b933-427d-8510-2c59e1ccbd92",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -4302,7 +4469,7 @@
       "model_id": "Triangle Source",
       "baseline": {
         "ModelID": "Triangle Source",
-        "Identifier": "0daf126f-6b83-44d3-b080-81f9ebbd6d37",
+        "Identifier": "56512b1e-f7a5-4771-9f06-dea0f693cf81",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -4346,7 +4513,7 @@
       "model_id": "Xnor Gate",
       "baseline": {
         "ModelID": "Xnor Gate",
-        "Identifier": "7fae6ea9-d4c8-4ba8-be54-d5ac4c08c5c8",
+        "Identifier": "f53fa6a5-d8a0-458b-9610-225597576caf",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -4404,7 +4571,7 @@
       "model_id": "Xor Gate",
       "baseline": {
         "ModelID": "Xor Gate",
-        "Identifier": "f236bbb5-6efa-48ca-9b47-a1bce6ead7ee",
+        "Identifier": "b093a71b-4a56-4669-aa4a-7bc5740db145",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -4462,7 +4629,7 @@
       "model_id": "Yes Gate",
       "baseline": {
         "ModelID": "Yes Gate",
-        "Identifier": "7f808fb8-7061-484a-b2a2-4f4acd75159a",
+        "Identifier": "7daad465-f4b0-4df3-90da-425c3d5adcc7",
         "Label": null,
         "IsBroken": false,
         "IsLocked": false,
@@ -4523,8 +4690,6 @@
     "_BigElement: unspecified required parameter high_level",
     "_MemsBase: unspecified required parameter ranges",
     "_SourceElectricity: unspecified required parameter lock_status",
-    "_SwitchBase: baseline NotImplementedError: Subclasses of CircuitBase must implement the as_dict method",
-    "EightBitInput: unspecified required parameter input_num",
-    "SimpleInstrument: unspecified required parameter pitches"
+    "_SwitchBase: baseline NotImplementedError: Subclasses of CircuitBase must implement the as_dict method"
   ]
 }

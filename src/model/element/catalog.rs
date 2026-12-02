@@ -53,6 +53,16 @@ pub struct OpAmpSpec {
 
 /// Payload shared by elements with the same mutable parameter set.
 #[derive(Debug, Clone, Copy, PartialEq)]
+pub struct ParamsBpmInstrumentIsIdealIsPulseRatedOltage {
+    pub rated_oltage: f64,
+    pub bpm: f64,
+    pub instrument: f64,
+    pub is_ideal: bool,
+    pub is_pulse: bool,
+}
+
+/// Payload shared by elements with the same mutable parameter set.
+#[derive(Debug, Clone, Copy, PartialEq)]
 pub struct ParamsGainIsPnpMaxPower {
     pub is_pnp: bool,
     pub gain: f64,
@@ -117,346 +127,92 @@ pub struct VoltageSourceSpec {
     pub internal_resistance: f64,
 }
 
-const PINS_ACCELEROMETER: [PinSpec; 3] = [
-    PinSpec::new("x", 0),
-    PinSpec::new("y", 1),
-    PinSpec::new("z", 2),
-];
+const PINS_ACCELEROMETER: [PinSpec; 3] = [PinSpec::new("x", 0), PinSpec::new("y", 1), PinSpec::new("z", 2)];
 const PINS_AIRSWITCH: [PinSpec; 2] = [PinSpec::new("red", 0), PinSpec::new("black", 1)];
-const PINS_ANALOGJOYSTICK: [PinSpec; 6] = [
-    PinSpec::new("x1", 0),
-    PinSpec::new("x2", 1),
-    PinSpec::new("x3", 2),
-    PinSpec::new("y1", 3),
-    PinSpec::new("y2", 4),
-    PinSpec::new("y3", 5),
-];
-const PINS_ANDGATE: [PinSpec; 3] = [
-    PinSpec::new("i_up", 0),
-    PinSpec::new("i_low", 1),
-    PinSpec::new("o", 2),
-];
-const PINS_ATTITUDESENSOR: [PinSpec; 3] = [
-    PinSpec::new("x", 0),
-    PinSpec::new("y", 1),
-    PinSpec::new("z", 2),
-];
+const PINS_ANALOGJOYSTICK: [PinSpec; 6] = [PinSpec::new("x1", 0), PinSpec::new("x2", 1), PinSpec::new("x3", 2), PinSpec::new("y1", 3), PinSpec::new("y2", 4), PinSpec::new("y3", 5)];
+const PINS_ANDGATE: [PinSpec; 3] = [PinSpec::new("i_up", 0), PinSpec::new("i_low", 1), PinSpec::new("o", 2)];
+const PINS_ATTITUDESENSOR: [PinSpec; 3] = [PinSpec::new("x", 0), PinSpec::new("y", 1), PinSpec::new("z", 2)];
 const PINS_BASICCAPACITOR: [PinSpec; 2] = [PinSpec::new("red", 0), PinSpec::new("black", 1)];
 const PINS_BASICDIODE: [PinSpec; 2] = [PinSpec::new("red", 0), PinSpec::new("black", 1)];
 const PINS_BASICINDUCTOR: [PinSpec; 2] = [PinSpec::new("red", 0), PinSpec::new("black", 1)];
 const PINS_BATTERYSOURCE: [PinSpec; 2] = [PinSpec::new("red", 0), PinSpec::new("black", 1)];
 const PINS_BUZZER: [PinSpec; 2] = [PinSpec::new("red", 0), PinSpec::new("black", 1)];
-const PINS_COLORLIGHTEMITTINGDIODE: [PinSpec; 4] = [
-    PinSpec::new("l_up", 0),
-    PinSpec::new("l_mid", 1),
-    PinSpec::new("l_low", 2),
-    PinSpec::new("r", 3),
-];
-const PINS_COMPARATOR: [PinSpec; 3] = [
-    PinSpec::new("o", 0),
-    PinSpec::new("i_up", 1),
-    PinSpec::new("i_low", 2),
-];
-const PINS_COUNTER: [PinSpec; 6] = [
-    PinSpec::new("i_up", 4),
-    PinSpec::new("i_low", 5),
-    PinSpec::new("o_up", 0),
-    PinSpec::new("o_upmid", 1),
-    PinSpec::new("o_lowmid", 2),
-    PinSpec::new("o_low", 3),
-];
+const PINS_COLORLIGHTEMITTINGDIODE: [PinSpec; 4] = [PinSpec::new("l_up", 0), PinSpec::new("l_mid", 1), PinSpec::new("l_low", 2), PinSpec::new("r", 3)];
+const PINS_COMPARATOR: [PinSpec; 3] = [PinSpec::new("o", 0), PinSpec::new("i_up", 1), PinSpec::new("i_low", 2)];
+const PINS_COUNTER: [PinSpec; 6] = [PinSpec::new("i_up", 4), PinSpec::new("i_low", 5), PinSpec::new("o_up", 0), PinSpec::new("o_upmid", 1), PinSpec::new("o_lowmid", 2), PinSpec::new("o_low", 3)];
 const PINS_CURRENTSOURCE: [PinSpec; 2] = [PinSpec::new("red", 0), PinSpec::new("black", 1)];
-const PINS_DFLIPFLOP: [PinSpec; 4] = [
-    PinSpec::new("i_up", 2),
-    PinSpec::new("i_low", 3),
-    PinSpec::new("o_up", 0),
-    PinSpec::new("o_low", 1),
-];
-const PINS_DPDTSWITCH: [PinSpec; 6] = [
-    PinSpec::new("l_low", 0),
-    PinSpec::new("mid_low", 1),
-    PinSpec::new("r_low", 2),
-    PinSpec::new("l_up", 3),
-    PinSpec::new("mid_up", 4),
-    PinSpec::new("r_up", 5),
-];
-const PINS_DUALLIGHTEMITTINGDIODE: [PinSpec; 2] =
-    [PinSpec::new("red", 0), PinSpec::new("black", 1)];
-const PINS_EIGHTBITDISPLAY: [PinSpec; 8] = [
-    PinSpec::new("i_up", 0),
-    PinSpec::new("i_upmid", 1),
-    PinSpec::new("i_lowmid", 2),
-    PinSpec::new("i_low", 3),
-    PinSpec::new("o_up", 4),
-    PinSpec::new("o_upmid", 5),
-    PinSpec::new("o_lowmid", 6),
-    PinSpec::new("o_low", 7),
-];
+const PINS_DFLIPFLOP: [PinSpec; 4] = [PinSpec::new("i_up", 2), PinSpec::new("i_low", 3), PinSpec::new("o_up", 0), PinSpec::new("o_low", 1)];
+const PINS_DPDTSWITCH: [PinSpec; 6] = [PinSpec::new("l_low", 0), PinSpec::new("mid_low", 1), PinSpec::new("r_low", 2), PinSpec::new("l_up", 3), PinSpec::new("mid_up", 4), PinSpec::new("r_up", 5)];
+const PINS_DUALLIGHTEMITTINGDIODE: [PinSpec; 2] = [PinSpec::new("red", 0), PinSpec::new("black", 1)];
+const PINS_EIGHTBITDISPLAY: [PinSpec; 8] = [PinSpec::new("i_up", 0), PinSpec::new("i_upmid", 1), PinSpec::new("i_lowmid", 2), PinSpec::new("i_low", 3), PinSpec::new("o_up", 4), PinSpec::new("o_upmid", 5), PinSpec::new("o_lowmid", 6), PinSpec::new("o_low", 7)];
+const PINS_EIGHTBITINPUT: [PinSpec; 8] = [PinSpec::new("i_up", 0), PinSpec::new("i_upmid", 1), PinSpec::new("i_lowmid", 2), PinSpec::new("i_low", 3), PinSpec::new("o_up", 4), PinSpec::new("o_upmid", 5), PinSpec::new("o_lowmid", 6), PinSpec::new("o_low", 7)];
 const PINS_ELECTRICBELL: [PinSpec; 2] = [PinSpec::new("red", 0), PinSpec::new("black", 1)];
 const PINS_ELECTRICFAN: [PinSpec; 2] = [PinSpec::new("red", 0), PinSpec::new("black", 1)];
-const PINS_ELECTRICITYMETER: [PinSpec; 4] = [
-    PinSpec::new("l", 0),
-    PinSpec::new("l_mid", 2),
-    PinSpec::new("r_mid", 1),
-    PinSpec::new("r", 3),
-];
-const PINS_FULLADDER: [PinSpec; 5] = [
-    PinSpec::new("i_up", 2),
-    PinSpec::new("i_mid", 3),
-    PinSpec::new("i_low", 4),
-    PinSpec::new("o_up", 0),
-    PinSpec::new("o_low", 1),
-];
-const PINS_FULLSUBTRACTOR: [PinSpec; 5] = [
-    PinSpec::new("i_up", 2),
-    PinSpec::new("i_mid", 3),
-    PinSpec::new("i_low", 4),
-    PinSpec::new("o_up", 0),
-    PinSpec::new("o_low", 1),
-];
+const PINS_ELECTRICITYMETER: [PinSpec; 4] = [PinSpec::new("l", 0), PinSpec::new("l_mid", 2), PinSpec::new("r_mid", 1), PinSpec::new("r", 3)];
+const PINS_FULLADDER: [PinSpec; 5] = [PinSpec::new("i_up", 2), PinSpec::new("i_mid", 3), PinSpec::new("i_low", 4), PinSpec::new("o_up", 0), PinSpec::new("o_low", 1)];
+const PINS_FULLSUBTRACTOR: [PinSpec; 5] = [PinSpec::new("i_up", 2), PinSpec::new("i_mid", 3), PinSpec::new("i_low", 4), PinSpec::new("o_up", 0), PinSpec::new("o_low", 1)];
 const PINS_FUSECOMPONENT: [PinSpec; 2] = [PinSpec::new("red", 0), PinSpec::new("black", 1)];
-const PINS_GALVANOMETER: [PinSpec; 3] = [
-    PinSpec::new("l", 0),
-    PinSpec::new("mid", 1),
-    PinSpec::new("r", 2),
-];
-const PINS_GRAVITYSENSOR: [PinSpec; 3] = [
-    PinSpec::new("x", 0),
-    PinSpec::new("y", 1),
-    PinSpec::new("z", 2),
-];
+const PINS_GALVANOMETER: [PinSpec; 3] = [PinSpec::new("l", 0), PinSpec::new("mid", 1), PinSpec::new("r", 2)];
+const PINS_GRAVITYSENSOR: [PinSpec; 3] = [PinSpec::new("x", 0), PinSpec::new("y", 1), PinSpec::new("z", 2)];
 const PINS_GROUNDCOMPONENT: [PinSpec; 1] = [PinSpec::new("i", 0)];
-const PINS_GYROSCOPE: [PinSpec; 3] = [
-    PinSpec::new("x", 0),
-    PinSpec::new("y", 1),
-    PinSpec::new("z", 2),
-];
-const PINS_HALFADDER: [PinSpec; 4] = [
-    PinSpec::new("i_up", 2),
-    PinSpec::new("i_low", 3),
-    PinSpec::new("o_up", 0),
-    PinSpec::new("o_low", 1),
-];
-const PINS_HALFSUBTRACTOR: [PinSpec; 4] = [
-    PinSpec::new("i_up", 2),
-    PinSpec::new("i_low", 3),
-    PinSpec::new("o_up", 0),
-    PinSpec::new("o_low", 1),
-];
-const PINS_IMPGATE: [PinSpec; 3] = [
-    PinSpec::new("i_up", 0),
-    PinSpec::new("i_low", 1),
-    PinSpec::new("o", 2),
-];
+const PINS_GYROSCOPE: [PinSpec; 3] = [PinSpec::new("x", 0), PinSpec::new("y", 1), PinSpec::new("z", 2)];
+const PINS_HALFADDER: [PinSpec; 4] = [PinSpec::new("i_up", 2), PinSpec::new("i_low", 3), PinSpec::new("o_up", 0), PinSpec::new("o_low", 1)];
+const PINS_HALFSUBTRACTOR: [PinSpec; 4] = [PinSpec::new("i_up", 2), PinSpec::new("i_low", 3), PinSpec::new("o_up", 0), PinSpec::new("o_low", 1)];
+const PINS_IMPGATE: [PinSpec; 3] = [PinSpec::new("i_up", 0), PinSpec::new("i_low", 1), PinSpec::new("o", 2)];
 const PINS_INCANDESCENTLAMP: [PinSpec; 2] = [PinSpec::new("red", 0), PinSpec::new("black", 1)];
-const PINS_JKFLIPFLOP: [PinSpec; 5] = [
-    PinSpec::new("i_up", 2),
-    PinSpec::new("i_mid", 3),
-    PinSpec::new("i_low", 4),
-    PinSpec::new("o_up", 0),
-    PinSpec::new("o_low", 1),
-];
+const PINS_JKFLIPFLOP: [PinSpec; 5] = [PinSpec::new("i_up", 2), PinSpec::new("i_mid", 3), PinSpec::new("i_low", 4), PinSpec::new("o_up", 0), PinSpec::new("o_low", 1)];
 const PINS_LIGHTEMITTINGDIODE: [PinSpec; 2] = [PinSpec::new("red", 0), PinSpec::new("black", 1)];
-const PINS_LINEARACCELEROMETER: [PinSpec; 3] = [
-    PinSpec::new("x", 0),
-    PinSpec::new("y", 1),
-    PinSpec::new("z", 2),
-];
+const PINS_LINEARACCELEROMETER: [PinSpec; 3] = [PinSpec::new("x", 0), PinSpec::new("y", 1), PinSpec::new("z", 2)];
 const PINS_LOGICINPUT: [PinSpec; 1] = [PinSpec::new("o", 0)];
 const PINS_LOGICOUTPUT: [PinSpec; 1] = [PinSpec::new("i", 0)];
-const PINS_MAGNETICFIELDSENSOR: [PinSpec; 3] = [
-    PinSpec::new("x", 0),
-    PinSpec::new("y", 1),
-    PinSpec::new("z", 2),
-];
-const PINS_MICROAMMETER: [PinSpec; 3] = [
-    PinSpec::new("l", 0),
-    PinSpec::new("mid", 1),
-    PinSpec::new("r", 2),
-];
+const PINS_MAGNETICFIELDSENSOR: [PinSpec; 3] = [PinSpec::new("x", 0), PinSpec::new("y", 1), PinSpec::new("z", 2)];
+const PINS_MICROAMMETER: [PinSpec; 3] = [PinSpec::new("l", 0), PinSpec::new("mid", 1), PinSpec::new("r", 2)];
 const PINS_MULTIMETER: [PinSpec; 2] = [PinSpec::new("red", 0), PinSpec::new("black", 1)];
-const PINS_MULTIPLIER: [PinSpec; 8] = [
-    PinSpec::new("i_up", 4),
-    PinSpec::new("i_upmid", 5),
-    PinSpec::new("i_lowmid", 6),
-    PinSpec::new("i_low", 7),
-    PinSpec::new("o_up", 0),
-    PinSpec::new("o_upmid", 1),
-    PinSpec::new("o_lowmid", 2),
-    PinSpec::new("o_low", 3),
-];
+const PINS_MULTIPLIER: [PinSpec; 8] = [PinSpec::new("i_up", 4), PinSpec::new("i_upmid", 5), PinSpec::new("i_lowmid", 6), PinSpec::new("i_low", 7), PinSpec::new("o_up", 0), PinSpec::new("o_upmid", 1), PinSpec::new("o_lowmid", 2), PinSpec::new("o_low", 3)];
 const PINS_MUSICALBOX: [PinSpec; 2] = [PinSpec::new("red", 0), PinSpec::new("black", 1)];
-const PINS_MUTUALINDUCTOR: [PinSpec; 4] = [
-    PinSpec::new("l_up", 0),
-    PinSpec::new("r_up", 1),
-    PinSpec::new("l_low", 2),
-    PinSpec::new("r_low", 3),
-];
-const PINS_NE555: [PinSpec; 8] = [
-    PinSpec::new("vcc", 0),
-    PinSpec::new("dis", 1),
-    PinSpec::new("thr", 2),
-    PinSpec::new("ctrl", 3),
-    PinSpec::new("trig", 4),
-    PinSpec::new("out", 5),
-    PinSpec::new("reset", 6),
-    PinSpec::new("ground", 7),
-];
-const PINS_N_MOSFET: [PinSpec; 3] = [
-    PinSpec::new("d", 2),
-    PinSpec::new("s", 1),
-    PinSpec::new("g", 0),
-];
-const PINS_NANDGATE: [PinSpec; 3] = [
-    PinSpec::new("i_up", 0),
-    PinSpec::new("i_low", 1),
-    PinSpec::new("o", 2),
-];
-const PINS_NIMPGATE: [PinSpec; 3] = [
-    PinSpec::new("i_up", 0),
-    PinSpec::new("i_low", 1),
-    PinSpec::new("o", 2),
-];
+const PINS_MUTUALINDUCTOR: [PinSpec; 4] = [PinSpec::new("l_up", 0), PinSpec::new("r_up", 1), PinSpec::new("l_low", 2), PinSpec::new("r_low", 3)];
+const PINS_NE555: [PinSpec; 8] = [PinSpec::new("vcc", 0), PinSpec::new("dis", 1), PinSpec::new("thr", 2), PinSpec::new("ctrl", 3), PinSpec::new("trig", 4), PinSpec::new("out", 5), PinSpec::new("reset", 6), PinSpec::new("ground", 7)];
+const PINS_N_MOSFET: [PinSpec; 3] = [PinSpec::new("d", 2), PinSpec::new("s", 1), PinSpec::new("g", 0)];
+const PINS_NANDGATE: [PinSpec; 3] = [PinSpec::new("i_up", 0), PinSpec::new("i_low", 1), PinSpec::new("o", 2)];
+const PINS_NIMPGATE: [PinSpec; 3] = [PinSpec::new("i_up", 0), PinSpec::new("i_low", 1), PinSpec::new("o", 2)];
 const PINS_NOGATE: [PinSpec; 2] = [PinSpec::new("i", 0), PinSpec::new("o", 1)];
-const PINS_NORGATE: [PinSpec; 3] = [
-    PinSpec::new("i_up", 0),
-    PinSpec::new("i_low", 1),
-    PinSpec::new("o", 2),
-];
-const PINS_OPERATIONALAMPLIFIER: [PinSpec; 3] = [
-    PinSpec::new("i_neg", 0),
-    PinSpec::new("i_pos", 1),
-    PinSpec::new("o", 2),
-];
-const PINS_ORGATE: [PinSpec; 3] = [
-    PinSpec::new("i_up", 0),
-    PinSpec::new("i_low", 1),
-    PinSpec::new("o", 2),
-];
-const PINS_P_MOSFET: [PinSpec; 3] = [
-    PinSpec::new("g", 0),
-    PinSpec::new("d", 1),
-    PinSpec::new("s", 2),
-];
+const PINS_NORGATE: [PinSpec; 3] = [PinSpec::new("i_up", 0), PinSpec::new("i_low", 1), PinSpec::new("o", 2)];
+const PINS_OPERATIONALAMPLIFIER: [PinSpec; 3] = [PinSpec::new("i_neg", 0), PinSpec::new("i_pos", 1), PinSpec::new("o", 2)];
+const PINS_ORGATE: [PinSpec; 3] = [PinSpec::new("i_up", 0), PinSpec::new("i_low", 1), PinSpec::new("o", 2)];
+const PINS_P_MOSFET: [PinSpec; 3] = [PinSpec::new("g", 0), PinSpec::new("d", 1), PinSpec::new("s", 2)];
 const PINS_PHOTODIODE: [PinSpec; 2] = [PinSpec::new("red", 0), PinSpec::new("black", 1)];
 const PINS_PHOTORESISTOR: [PinSpec; 2] = [PinSpec::new("red", 0), PinSpec::new("black", 1)];
 const PINS_PROXIMITYSENSOR: [PinSpec; 1] = [PinSpec::new("o", 0)];
 const PINS_PULSESOURCE: [PinSpec; 2] = [PinSpec::new("red", 0), PinSpec::new("black", 1)];
 const PINS_PUSHSWITCH: [PinSpec; 2] = [PinSpec::new("red", 0), PinSpec::new("black", 1)];
-const PINS_RANDOMGENERATOR: [PinSpec; 6] = [
-    PinSpec::new("i_up", 4),
-    PinSpec::new("i_low", 5),
-    PinSpec::new("o_up", 0),
-    PinSpec::new("o_upmid", 1),
-    PinSpec::new("o_lowmid", 2),
-    PinSpec::new("o_low", 3),
-];
-const PINS_REALTFLIPFLOP: [PinSpec; 4] = [
-    PinSpec::new("i_up", 2),
-    PinSpec::new("i_low", 3),
-    PinSpec::new("o_up", 0),
-    PinSpec::new("o_low", 1),
-];
-const PINS_RECTIFIER: [PinSpec; 4] = [
-    PinSpec::new("l_up", 0),
-    PinSpec::new("r_up", 1),
-    PinSpec::new("l_low", 2),
-    PinSpec::new("r_low", 3),
-];
-const PINS_RELAYCOMPONENT: [PinSpec; 5] = [
-    PinSpec::new("l_up", 0),
-    PinSpec::new("l_low", 2),
-    PinSpec::new("mid", 1),
-    PinSpec::new("r_up", 3),
-    PinSpec::new("r_low", 4),
-];
+const PINS_RANDOMGENERATOR: [PinSpec; 6] = [PinSpec::new("i_up", 4), PinSpec::new("i_low", 5), PinSpec::new("o_up", 0), PinSpec::new("o_upmid", 1), PinSpec::new("o_lowmid", 2), PinSpec::new("o_low", 3)];
+const PINS_REALTFLIPFLOP: [PinSpec; 4] = [PinSpec::new("i_up", 2), PinSpec::new("i_low", 3), PinSpec::new("o_up", 0), PinSpec::new("o_low", 1)];
+const PINS_RECTIFIER: [PinSpec; 4] = [PinSpec::new("l_up", 0), PinSpec::new("r_up", 1), PinSpec::new("l_low", 2), PinSpec::new("r_low", 3)];
+const PINS_RELAYCOMPONENT: [PinSpec; 5] = [PinSpec::new("l_up", 0), PinSpec::new("l_low", 2), PinSpec::new("mid", 1), PinSpec::new("r_up", 3), PinSpec::new("r_low", 4)];
 const PINS_RESISTANCEBOX: [PinSpec; 2] = [PinSpec::new("l", 0), PinSpec::new("r", 1)];
-const PINS_RESISTANCELAW: [PinSpec; 8] = [
-    PinSpec::new("l_low", 0),
-    PinSpec::new("l_lowmid", 1),
-    PinSpec::new("l_upmid", 2),
-    PinSpec::new("l_up", 3),
-    PinSpec::new("r_low", 4),
-    PinSpec::new("r_lowmid", 5),
-    PinSpec::new("r_upmid", 6),
-    PinSpec::new("r_up", 7),
-];
+const PINS_RESISTANCELAW: [PinSpec; 8] = [PinSpec::new("l_low", 0), PinSpec::new("l_lowmid", 1), PinSpec::new("l_upmid", 2), PinSpec::new("l_up", 3), PinSpec::new("r_low", 4), PinSpec::new("r_lowmid", 5), PinSpec::new("r_upmid", 6), PinSpec::new("r_up", 7)];
 const PINS_RESISTOR: [PinSpec; 2] = [PinSpec::new("red", 0), PinSpec::new("black", 1)];
-const PINS_SPDTSWITCH: [PinSpec; 3] = [
-    PinSpec::new("l", 0),
-    PinSpec::new("mid", 1),
-    PinSpec::new("r", 2),
-];
+const PINS_SPDTSWITCH: [PinSpec; 3] = [PinSpec::new("l", 0), PinSpec::new("mid", 1), PinSpec::new("r", 2)];
 const PINS_SAWTOOTHSOURCE: [PinSpec; 2] = [PinSpec::new("red", 0), PinSpec::new("black", 1)];
 const PINS_SCHMITTTRIGGER: [PinSpec; 2] = [PinSpec::new("i", 0), PinSpec::new("o", 1)];
-const PINS_SIMPLEAMMETER: [PinSpec; 3] = [
-    PinSpec::new("l", 0),
-    PinSpec::new("mid", 1),
-    PinSpec::new("r", 2),
-];
+const PINS_SIMPLEAMMETER: [PinSpec; 3] = [PinSpec::new("l", 0), PinSpec::new("mid", 1), PinSpec::new("r", 2)];
+const PINS_SIMPLEINSTRUMENT: [PinSpec; 2] = [PinSpec::new("i", 0), PinSpec::new("o", 1)];
 const PINS_SIMPLESWITCH: [PinSpec; 2] = [PinSpec::new("red", 0), PinSpec::new("black", 1)];
-const PINS_SIMPLEVOLTMETER: [PinSpec; 3] = [
-    PinSpec::new("l", 0),
-    PinSpec::new("mid", 1),
-    PinSpec::new("r", 2),
-];
+const PINS_SIMPLEVOLTMETER: [PinSpec; 3] = [PinSpec::new("l", 0), PinSpec::new("mid", 1), PinSpec::new("r", 2)];
 const PINS_SINEWAVESOURCE: [PinSpec; 2] = [PinSpec::new("red", 0), PinSpec::new("black", 1)];
-const PINS_SLIDERHEOSTAT: [PinSpec; 4] = [
-    PinSpec::new("l_low", 0),
-    PinSpec::new("r_low", 1),
-    PinSpec::new("l_up", 2),
-    PinSpec::new("r_up", 3),
-];
-const PINS_SOLENOID: [PinSpec; 4] = [
-    PinSpec::new("subred", 0),
-    PinSpec::new("subblack", 1),
-    PinSpec::new("red", 2),
-    PinSpec::new("black", 3),
-];
+const PINS_SLIDERHEOSTAT: [PinSpec; 4] = [PinSpec::new("l_low", 0), PinSpec::new("r_low", 1), PinSpec::new("l_up", 2), PinSpec::new("r_up", 3)];
+const PINS_SOLENOID: [PinSpec; 4] = [PinSpec::new("subred", 0), PinSpec::new("subblack", 1), PinSpec::new("red", 2), PinSpec::new("black", 3)];
 const PINS_SPARKGAP: [PinSpec; 2] = [PinSpec::new("red", 0), PinSpec::new("black", 1)];
 const PINS_SQUARESOURCE: [PinSpec; 2] = [PinSpec::new("red", 0), PinSpec::new("black", 1)];
-const PINS_STUDENTSOURCE: [PinSpec; 4] = [
-    PinSpec::new("l", 0),
-    PinSpec::new("l_mid", 1),
-    PinSpec::new("r_mid", 2),
-    PinSpec::new("r", 3),
-];
-const PINS_TFLIPFLOP: [PinSpec; 4] = [
-    PinSpec::new("i_up", 2),
-    PinSpec::new("i_low", 3),
-    PinSpec::new("o_up", 0),
-    PinSpec::new("o_low", 1),
-];
-const PINS_TAPPEDTRANSFORMER: [PinSpec; 5] = [
-    PinSpec::new("l_up", 0),
-    PinSpec::new("r_up", 1),
-    PinSpec::new("l_low", 2),
-    PinSpec::new("r_low", 3),
-    PinSpec::new("mid", 4),
-];
+const PINS_STUDENTSOURCE: [PinSpec; 4] = [PinSpec::new("l", 0), PinSpec::new("l_mid", 1), PinSpec::new("r_mid", 2), PinSpec::new("r", 3)];
+const PINS_TFLIPFLOP: [PinSpec; 4] = [PinSpec::new("i_up", 2), PinSpec::new("i_low", 3), PinSpec::new("o_up", 0), PinSpec::new("o_low", 1)];
+const PINS_TAPPEDTRANSFORMER: [PinSpec; 5] = [PinSpec::new("l_up", 0), PinSpec::new("r_up", 1), PinSpec::new("l_low", 2), PinSpec::new("r_low", 3), PinSpec::new("mid", 4)];
 const PINS_TESLACOIL: [PinSpec; 2] = [PinSpec::new("red", 0), PinSpec::new("black", 1)];
-const PINS_TRANSFORMER: [PinSpec; 4] = [
-    PinSpec::new("l_up", 0),
-    PinSpec::new("r_up", 1),
-    PinSpec::new("l_low", 2),
-    PinSpec::new("r_low", 3),
-];
-const PINS_TRANSISTOR: [PinSpec; 3] = [
-    PinSpec::new("b", 0),
-    PinSpec::new("c", 1),
-    PinSpec::new("e", 2),
-];
+const PINS_TRANSFORMER: [PinSpec; 4] = [PinSpec::new("l_up", 0), PinSpec::new("r_up", 1), PinSpec::new("l_low", 2), PinSpec::new("r_low", 3)];
+const PINS_TRANSISTOR: [PinSpec; 3] = [PinSpec::new("b", 0), PinSpec::new("c", 1), PinSpec::new("e", 2)];
 const PINS_TRIANGLESOURCE: [PinSpec; 2] = [PinSpec::new("red", 0), PinSpec::new("black", 1)];
-const PINS_XNORGATE: [PinSpec; 3] = [
-    PinSpec::new("i_up", 0),
-    PinSpec::new("i_low", 1),
-    PinSpec::new("o", 2),
-];
-const PINS_XORGATE: [PinSpec; 3] = [
-    PinSpec::new("i_up", 0),
-    PinSpec::new("i_low", 1),
-    PinSpec::new("o", 2),
-];
+const PINS_XNORGATE: [PinSpec; 3] = [PinSpec::new("i_up", 0), PinSpec::new("i_low", 1), PinSpec::new("o", 2)];
+const PINS_XORGATE: [PinSpec; 3] = [PinSpec::new("i_up", 0), PinSpec::new("i_low", 1), PinSpec::new("o", 2)];
 const PINS_YESGATE: [PinSpec; 2] = [PinSpec::new("i", 0), PinSpec::new("o", 1)];
 
 /// The kind of a circuit element, one variant per ModelID.
@@ -502,6 +258,8 @@ pub enum ElementKind {
     DualLightEmittingDiode,
     /// Eight Bit Display
     EightBitDisplay(Levels),
+    /// 8bit Input
+    EightBitInput(Levels),
     /// Electric Bell
     ElectricBell,
     /// Electric Fan
@@ -602,6 +360,8 @@ pub enum ElementKind {
     SchmittTrigger(ParamsHighLevelInvertedLowLevel),
     /// Simple Ammeter
     SimpleAmmeter,
+    /// Simple Instrument
+    SimpleInstrument(ParamsBpmInstrumentIsIdealIsPulseRatedOltage),
     /// Simple Switch
     SimpleSwitch(ParamsSwitchState),
     /// Simple Voltmeter
@@ -660,6 +420,7 @@ impl ElementKind {
             Self::DPDTSwitch(_) => "DPDT Switch",
             Self::DualLightEmittingDiode => "Dual Light-Emitting Diode",
             Self::EightBitDisplay(_) => "Eight Bit Display",
+            Self::EightBitInput(_) => "8bit Input",
             Self::ElectricBell => "Electric Bell",
             Self::ElectricFan => "Electric Fan",
             Self::ElectricityMeter => "Electricity Meter",
@@ -710,6 +471,7 @@ impl ElementKind {
             Self::SawtoothSource => "Sawtooth Source",
             Self::SchmittTrigger(_) => "Schmitt Trigger",
             Self::SimpleAmmeter => "Simple Ammeter",
+            Self::SimpleInstrument(_) => "Simple Instrument",
             Self::SimpleSwitch(_) => "Simple Switch",
             Self::SimpleVoltmeter => "Simple Voltmeter",
             Self::SinewaveSource => "Sinewave Source",
@@ -751,6 +513,7 @@ impl ElementKind {
             Self::DPDTSwitch(_) => "双刀双掷开关",
             Self::DualLightEmittingDiode => "演示发光二极管",
             Self::EightBitDisplay(_) => "八位显示器",
+            Self::EightBitInput(_) => "八位输入器",
             Self::ElectricBell => "电铃",
             Self::ElectricFan => "小电扇",
             Self::ElectricityMeter => "电能表",
@@ -801,6 +564,7 @@ impl ElementKind {
             Self::SawtoothSource => "锯齿波发生器",
             Self::SchmittTrigger(_) => "施密特触发器",
             Self::SimpleAmmeter => "直流安培表",
+            Self::SimpleInstrument(_) => "简单乐器",
             Self::SimpleSwitch(_) => "简单开关",
             Self::SimpleVoltmeter => "直流电压表",
             Self::SinewaveSource => "正弦波发生器",
@@ -842,6 +606,7 @@ impl ElementKind {
             Self::DPDTSwitch(_) => &PINS_DPDTSWITCH,
             Self::DualLightEmittingDiode => &PINS_DUALLIGHTEMITTINGDIODE,
             Self::EightBitDisplay(_) => &PINS_EIGHTBITDISPLAY,
+            Self::EightBitInput(_) => &PINS_EIGHTBITINPUT,
             Self::ElectricBell => &PINS_ELECTRICBELL,
             Self::ElectricFan => &PINS_ELECTRICFAN,
             Self::ElectricityMeter => &PINS_ELECTRICITYMETER,
@@ -892,6 +657,7 @@ impl ElementKind {
             Self::SawtoothSource => &PINS_SAWTOOTHSOURCE,
             Self::SchmittTrigger(_) => &PINS_SCHMITTTRIGGER,
             Self::SimpleAmmeter => &PINS_SIMPLEAMMETER,
+            Self::SimpleInstrument(_) => &PINS_SIMPLEINSTRUMENT,
             Self::SimpleSwitch(_) => &PINS_SIMPLESWITCH,
             Self::SimpleVoltmeter => &PINS_SIMPLEVOLTMETER,
             Self::SinewaveSource => &PINS_SINEWAVESOURCE,
@@ -919,11 +685,7 @@ impl ElementKind {
     pub fn properties(&self, locked: bool) -> Vec<(&'static str, PropValue)> {
         let mut out = Vec::new();
         match self {
-            Self::Accelerometer(SensorSpec {
-                ranges,
-                shifting,
-                response_factor,
-            }) => {
+            Self::Accelerometer(SensorSpec { ranges, shifting, response_factor }) => {
                 out.push(("量程", PropValue::Num(*ranges)));
                 out.push(("输出阻抗", PropValue::Num(10000.0)));
                 out.push(("偏移", PropValue::Num(*shifting)));
@@ -931,13 +693,7 @@ impl ElementKind {
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
             }
             Self::AirSwitch(ParamsSwitchState { switch_state }) => {
-                out.push((
-                    "开关",
-                    PropValue::Int(match switch_state {
-                        SwitchState::Off => 0,
-                        SwitchState::On => 1,
-                    }),
-                ));
+                out.push(("开关", PropValue::Int(match switch_state { SwitchState::Off => 0, SwitchState::On => 1 })));
                 out.push(("额定电流", PropValue::Num(10.0)));
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
             }
@@ -945,32 +701,20 @@ impl ElementKind {
                 out.push(("额定电阻", PropValue::Num(10000.0)));
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
             }
-            Self::AndGate(Levels {
-                high_level,
-                low_level,
-            }) => {
+            Self::AndGate(Levels { high_level, low_level }) => {
                 out.push(("高电平", PropValue::Num(*high_level)));
                 out.push(("低电平", PropValue::Num(*low_level)));
                 out.push(("最大电流", PropValue::Num(0.1)));
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
             }
-            Self::AttitudeSensor(SensorSpec {
-                ranges,
-                shifting,
-                response_factor,
-            }) => {
+            Self::AttitudeSensor(SensorSpec { ranges, shifting, response_factor }) => {
                 out.push(("量程", PropValue::Num(*ranges)));
                 out.push(("输出阻抗", PropValue::Num(10000.0)));
                 out.push(("偏移", PropValue::Num(*shifting)));
                 out.push(("响应系数", PropValue::Num(*response_factor)));
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
             }
-            Self::BasicCapacitor(CapacitorSpec {
-                peak_voltage,
-                capacitance,
-                internal_resistance,
-                is_ideal,
-            }) => {
+            Self::BasicCapacitor(CapacitorSpec { peak_voltage, capacitance, internal_resistance, is_ideal }) => {
                 out.push(("耐压", PropValue::Num(*peak_voltage)));
                 out.push(("电容", PropValue::Num(*capacitance)));
                 out.push(("内阻", PropValue::Num(*internal_resistance)));
@@ -984,22 +728,14 @@ impl ElementKind {
                 out.push(("工作电压", PropValue::Num(3.0)));
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
             }
-            Self::BasicInductor(InductorSpec {
-                rated_current,
-                inductance,
-                internal_resistance,
-                is_ideal,
-            }) => {
+            Self::BasicInductor(InductorSpec { rated_current, inductance, internal_resistance, is_ideal }) => {
                 out.push(("额定电流", PropValue::Num(*rated_current)));
                 out.push(("电感", PropValue::Num(*inductance)));
                 out.push(("内阻", PropValue::Num(*internal_resistance)));
                 out.push(("理想模式", PropValue::Int(i64::from(*is_ideal))));
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
             }
-            Self::BatterySource(VoltageSourceSpec {
-                voltage,
-                internal_resistance,
-            }) => {
+            Self::BatterySource(VoltageSourceSpec { voltage, internal_resistance }) => {
                 out.push(("最大功率", PropValue::Num(16.2)));
                 out.push(("电压", PropValue::Num(*voltage)));
                 out.push(("内阻", PropValue::Num(*internal_resistance)));
@@ -1023,10 +759,7 @@ impl ElementKind {
                 out.push(("低电平", PropValue::Num(0.0)));
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
             }
-            Self::Counter(Levels {
-                high_level,
-                low_level,
-            }) => {
+            Self::Counter(Levels { high_level, low_level }) => {
                 out.push(("高电平", PropValue::Num(*high_level)));
                 out.push(("低电平", PropValue::Num(*low_level)));
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
@@ -1036,23 +769,13 @@ impl ElementKind {
                 out.push(("内阻", PropValue::Num(1000000000.0)));
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
             }
-            Self::DFlipflop(Levels {
-                high_level,
-                low_level,
-            }) => {
+            Self::DFlipflop(Levels { high_level, low_level }) => {
                 out.push(("高电平", PropValue::Num(*high_level)));
                 out.push(("低电平", PropValue::Num(*low_level)));
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
             }
             Self::DPDTSwitch(ParamsSwitchStatePdtSwitchState { switch_state }) => {
-                out.push((
-                    "开关",
-                    PropValue::Int(match switch_state {
-                        PdtSwitchState::Off => 0,
-                        PdtSwitchState::Left => 1,
-                        PdtSwitchState::Right => 2,
-                    }),
-                ));
+                out.push(("开关", PropValue::Int(match switch_state { PdtSwitchState::Off => 0, PdtSwitchState::Left => 1, PdtSwitchState::Right => 2 })));
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
             }
             Self::DualLightEmittingDiode => {
@@ -1063,10 +786,13 @@ impl ElementKind {
                 out.push(("工作电压", PropValue::Num(3.0)));
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
             }
-            Self::EightBitDisplay(Levels {
-                high_level,
-                low_level,
-            }) => {
+            Self::EightBitDisplay(Levels { high_level, low_level }) => {
+                out.push(("高电平", PropValue::Num(*high_level)));
+                out.push(("低电平", PropValue::Num(*low_level)));
+                out.push(("锁定", PropValue::Int(i64::from(locked))));
+            }
+            Self::EightBitInput(Levels { high_level, low_level }) => {
+                out.push(("十进制", PropValue::Num(8.0)));
                 out.push(("高电平", PropValue::Num(*high_level)));
                 out.push(("低电平", PropValue::Num(*low_level)));
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
@@ -1092,18 +818,12 @@ impl ElementKind {
                 out.push(("额定电流", PropValue::Num(6.0)));
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
             }
-            Self::FullAdder(Levels {
-                high_level,
-                low_level,
-            }) => {
+            Self::FullAdder(Levels { high_level, low_level }) => {
                 out.push(("高电平", PropValue::Num(*high_level)));
                 out.push(("低电平", PropValue::Num(*low_level)));
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
             }
-            Self::FullSubtractor(Levels {
-                high_level,
-                low_level,
-            }) => {
+            Self::FullSubtractor(Levels { high_level, low_level }) => {
                 out.push(("高电平", PropValue::Num(*high_level)));
                 out.push(("低电平", PropValue::Num(*low_level)));
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
@@ -1118,11 +838,7 @@ impl ElementKind {
                 out.push(("量程", PropValue::Num(3.0)));
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
             }
-            Self::GravitySensor(SensorSpec {
-                ranges,
-                shifting,
-                response_factor,
-            }) => {
+            Self::GravitySensor(SensorSpec { ranges, shifting, response_factor }) => {
                 out.push(("量程", PropValue::Num(*ranges)));
                 out.push(("输出阻抗", PropValue::Num(10000.0)));
                 out.push(("偏移", PropValue::Num(*shifting)));
@@ -1132,37 +848,24 @@ impl ElementKind {
             Self::GroundComponent => {
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
             }
-            Self::Gyroscope(SensorSpec {
-                ranges,
-                shifting,
-                response_factor,
-            }) => {
+            Self::Gyroscope(SensorSpec { ranges, shifting, response_factor }) => {
                 out.push(("量程", PropValue::Num(*ranges)));
                 out.push(("输出阻抗", PropValue::Num(10000.0)));
                 out.push(("偏移", PropValue::Num(*shifting)));
                 out.push(("响应系数", PropValue::Num(*response_factor)));
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
             }
-            Self::HalfAdder(Levels {
-                high_level,
-                low_level,
-            }) => {
+            Self::HalfAdder(Levels { high_level, low_level }) => {
                 out.push(("高电平", PropValue::Num(*high_level)));
                 out.push(("低电平", PropValue::Num(*low_level)));
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
             }
-            Self::HalfSubtractor(Levels {
-                high_level,
-                low_level,
-            }) => {
+            Self::HalfSubtractor(Levels { high_level, low_level }) => {
                 out.push(("高电平", PropValue::Num(*high_level)));
                 out.push(("低电平", PropValue::Num(*low_level)));
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
             }
-            Self::ImpGate(Levels {
-                high_level,
-                low_level,
-            }) => {
+            Self::ImpGate(Levels { high_level, low_level }) => {
                 out.push(("高电平", PropValue::Num(*high_level)));
                 out.push(("低电平", PropValue::Num(*low_level)));
                 out.push(("最大电流", PropValue::Num(0.1)));
@@ -1173,10 +876,7 @@ impl ElementKind {
                 out.push(("额定功率", PropValue::Num(0.85)));
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
             }
-            Self::JKFlipflop(Levels {
-                high_level,
-                low_level,
-            }) => {
+            Self::JKFlipflop(Levels { high_level, low_level }) => {
                 out.push(("高电平", PropValue::Num(*high_level)));
                 out.push(("低电平", PropValue::Num(*low_level)));
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
@@ -1189,41 +889,26 @@ impl ElementKind {
                 out.push(("工作电压", PropValue::Num(3.0)));
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
             }
-            Self::LinearAccelerometer(SensorSpec {
-                ranges,
-                shifting,
-                response_factor,
-            }) => {
+            Self::LinearAccelerometer(SensorSpec { ranges, shifting, response_factor }) => {
                 out.push(("量程", PropValue::Num(*ranges)));
                 out.push(("输出阻抗", PropValue::Num(10000.0)));
                 out.push(("偏移", PropValue::Num(*shifting)));
                 out.push(("响应系数", PropValue::Num(*response_factor)));
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
             }
-            Self::LogicInput(ParamsHighLevelLowLevelOutputStatus {
-                output_status,
-                high_level,
-                low_level,
-            }) => {
+            Self::LogicInput(ParamsHighLevelLowLevelOutputStatus { output_status, high_level, low_level }) => {
                 out.push(("高电平", PropValue::Num(*high_level)));
                 out.push(("低电平", PropValue::Num(*low_level)));
                 out.push(("开关", PropValue::Int(i64::from(*output_status))));
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
             }
-            Self::LogicOutput(Levels {
-                high_level,
-                low_level,
-            }) => {
+            Self::LogicOutput(Levels { high_level, low_level }) => {
                 out.push(("状态", PropValue::Num(0.0)));
                 out.push(("高电平", PropValue::Num(*high_level)));
                 out.push(("低电平", PropValue::Num(*low_level)));
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
             }
-            Self::MagneticFieldSensor(SensorSpec {
-                ranges,
-                shifting,
-                response_factor,
-            }) => {
+            Self::MagneticFieldSensor(SensorSpec { ranges, shifting, response_factor }) => {
                 out.push(("量程", PropValue::Num(*ranges)));
                 out.push(("输出阻抗", PropValue::Num(10000.0)));
                 out.push(("偏移", PropValue::Num(*shifting)));
@@ -1238,10 +923,7 @@ impl ElementKind {
                 out.push(("状态", PropValue::Num(0.0)));
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
             }
-            Self::Multiplier(Levels {
-                high_level,
-                low_level,
-            }) => {
+            Self::Multiplier(Levels { high_level, low_level }) => {
                 out.push(("高电平", PropValue::Num(*high_level)));
                 out.push(("低电平", PropValue::Num(*low_level)));
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
@@ -1262,67 +944,44 @@ impl ElementKind {
                 out.push(("低电平", PropValue::Num(0.0)));
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
             }
-            Self::N_MOSFET(MosfetSpec {
-                beta,
-                threshold,
-                max_power,
-            }) => {
+            Self::N_MOSFET(MosfetSpec { beta, threshold, max_power }) => {
                 out.push(("PNP", PropValue::Num(1.0)));
                 out.push(("放大系数", PropValue::Num(*beta)));
                 out.push(("阈值电压", PropValue::Num(*threshold)));
                 out.push(("最大功率", PropValue::Num(*max_power)));
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
             }
-            Self::NandGate(Levels {
-                high_level,
-                low_level,
-            }) => {
+            Self::NandGate(Levels { high_level, low_level }) => {
                 out.push(("高电平", PropValue::Num(*high_level)));
                 out.push(("低电平", PropValue::Num(*low_level)));
                 out.push(("最大电流", PropValue::Num(0.1)));
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
             }
-            Self::NimpGate(Levels {
-                high_level,
-                low_level,
-            }) => {
+            Self::NimpGate(Levels { high_level, low_level }) => {
                 out.push(("高电平", PropValue::Num(*high_level)));
                 out.push(("低电平", PropValue::Num(*low_level)));
                 out.push(("最大电流", PropValue::Num(0.1)));
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
             }
-            Self::NoGate(Levels {
-                high_level,
-                low_level,
-            }) => {
+            Self::NoGate(Levels { high_level, low_level }) => {
                 out.push(("高电平", PropValue::Num(*high_level)));
                 out.push(("低电平", PropValue::Num(*low_level)));
                 out.push(("最大电流", PropValue::Num(0.1)));
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
             }
-            Self::NorGate(Levels {
-                high_level,
-                low_level,
-            }) => {
+            Self::NorGate(Levels { high_level, low_level }) => {
                 out.push(("高电平", PropValue::Num(*high_level)));
                 out.push(("低电平", PropValue::Num(*low_level)));
                 out.push(("最大电流", PropValue::Num(0.1)));
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
             }
-            Self::OperationalAmplifier(OpAmpSpec {
-                gain,
-                max_voltage,
-                min_voltage,
-            }) => {
+            Self::OperationalAmplifier(OpAmpSpec { gain, max_voltage, min_voltage }) => {
                 out.push(("增益系数", PropValue::Num(*gain)));
                 out.push(("最大电压", PropValue::Num(*max_voltage)));
                 out.push(("最小电压", PropValue::Num(*min_voltage)));
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
             }
-            Self::OrGate(Levels {
-                high_level,
-                low_level,
-            }) => {
+            Self::OrGate(Levels { high_level, low_level }) => {
                 out.push(("高电平", PropValue::Num(*high_level)));
                 out.push(("低电平", PropValue::Num(*low_level)));
                 out.push(("最大电流", PropValue::Num(0.1)));
@@ -1370,18 +1029,12 @@ impl ElementKind {
                 out.push(("默认开关", PropValue::Num(0.0)));
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
             }
-            Self::RandomGenerator(Levels {
-                high_level,
-                low_level,
-            }) => {
+            Self::RandomGenerator(Levels { high_level, low_level }) => {
                 out.push(("高电平", PropValue::Num(*high_level)));
                 out.push(("低电平", PropValue::Num(*low_level)));
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
             }
-            Self::RealTFlipflop(Levels {
-                high_level,
-                low_level,
-            }) => {
+            Self::RealTFlipflop(Levels { high_level, low_level }) => {
                 out.push(("高电平", PropValue::Num(*high_level)));
                 out.push(("低电平", PropValue::Num(*low_level)));
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
@@ -1391,12 +1044,7 @@ impl ElementKind {
                 out.push(("额定电流", PropValue::Num(1.0)));
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
             }
-            Self::RelayComponent(RelaySpec {
-                pull_in_current,
-                rated_current,
-                coil_inductance,
-                coil_resistance,
-            }) => {
+            Self::RelayComponent(RelaySpec { pull_in_current, rated_current, coil_inductance, coil_resistance }) => {
                 out.push(("开关", PropValue::Num(0.0)));
                 out.push(("线圈电感", PropValue::Num(*coil_inductance)));
                 out.push(("线圈电阻", PropValue::Num(*coil_resistance)));
@@ -1432,14 +1080,7 @@ impl ElementKind {
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
             }
             Self::SPDTSwitch(ParamsSwitchStatePdtSwitchState { switch_state }) => {
-                out.push((
-                    "开关",
-                    PropValue::Int(match switch_state {
-                        PdtSwitchState::Off => 0,
-                        PdtSwitchState::Left => 1,
-                        PdtSwitchState::Right => 2,
-                    }),
-                ));
+                out.push(("开关", PropValue::Int(match switch_state { PdtSwitchState::Off => 0, PdtSwitchState::Left => 1, PdtSwitchState::Right => 2 })));
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
             }
             Self::SawtoothSource => {
@@ -1450,11 +1091,7 @@ impl ElementKind {
                 out.push(("占空比", PropValue::Num(0.5)));
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
             }
-            Self::SchmittTrigger(ParamsHighLevelInvertedLowLevel {
-                high_level,
-                inverted,
-                low_level,
-            }) => {
+            Self::SchmittTrigger(ParamsHighLevelInvertedLowLevel { high_level, inverted, low_level }) => {
                 out.push(("高电平", PropValue::Num(*high_level)));
                 out.push(("低电平", PropValue::Num(*low_level)));
                 out.push(("反相", PropValue::Int(i64::from(*inverted))));
@@ -1466,14 +1103,24 @@ impl ElementKind {
                 out.push(("名义量程", PropValue::Num(3.0)));
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
             }
+            Self::SimpleInstrument(ParamsBpmInstrumentIsIdealIsPulseRatedOltage { rated_oltage, bpm, instrument, is_ideal, is_pulse }) => {
+                out.push(("额定电压", PropValue::Num(*rated_oltage)));
+                out.push(("额定功率", PropValue::Num(0.3)));
+                out.push(("音量", PropValue::Num(1.0)));
+                out.push(("节拍", PropValue::Num(*bpm)));
+                out.push(("乐器", PropValue::Num(*instrument)));
+                out.push(("理想模式", PropValue::Int(i64::from(*is_ideal))));
+                out.push(("脉冲", PropValue::Int(i64::from(*is_pulse))));
+                out.push(("电平", PropValue::Num(0.0)));
+                out.push(("音高", PropValue::Num(0.0)));
+                out.push(("音高1", PropValue::Num(1.0)));
+                out.push(("音高2", PropValue::Num(2.0)));
+                out.push(("音高3", PropValue::Num(3.0)));
+                out.push(("和弦", PropValue::Num(4.0)));
+                out.push(("锁定", PropValue::Int(i64::from(locked))));
+            }
             Self::SimpleSwitch(ParamsSwitchState { switch_state }) => {
-                out.push((
-                    "开关",
-                    PropValue::Int(match switch_state {
-                        SwitchState::Off => 0,
-                        SwitchState::On => 1,
-                    }),
-                ));
+                out.push(("开关", PropValue::Int(match switch_state { SwitchState::Off => 0, SwitchState::On => 1 })));
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
             }
             Self::SimpleVoltmeter => {
@@ -1527,10 +1174,7 @@ impl ElementKind {
                 out.push(("频率", PropValue::Num(50.0)));
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
             }
-            Self::TFlipflop(Levels {
-                high_level,
-                low_level,
-            }) => {
+            Self::TFlipflop(Levels { high_level, low_level }) => {
                 out.push(("高电平", PropValue::Num(*high_level)));
                 out.push(("低电平", PropValue::Num(*low_level)));
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
@@ -1557,11 +1201,7 @@ impl ElementKind {
                 out.push(("耦合系数", PropValue::Num(1.0)));
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
             }
-            Self::Transistor(ParamsGainIsPnpMaxPower {
-                is_pnp,
-                gain,
-                max_power,
-            }) => {
+            Self::Transistor(ParamsGainIsPnpMaxPower { is_pnp, gain, max_power }) => {
                 out.push(("PNP", PropValue::Int(i64::from(*is_pnp))));
                 out.push(("放大系数", PropValue::Num(*gain)));
                 out.push(("最大功率", PropValue::Num(*max_power)));
@@ -1575,28 +1215,19 @@ impl ElementKind {
                 out.push(("占空比", PropValue::Num(0.5)));
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
             }
-            Self::XnorGate(Levels {
-                high_level,
-                low_level,
-            }) => {
+            Self::XnorGate(Levels { high_level, low_level }) => {
                 out.push(("高电平", PropValue::Num(*high_level)));
                 out.push(("低电平", PropValue::Num(*low_level)));
                 out.push(("最大电流", PropValue::Num(0.1)));
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
             }
-            Self::XorGate(Levels {
-                high_level,
-                low_level,
-            }) => {
+            Self::XorGate(Levels { high_level, low_level }) => {
                 out.push(("高电平", PropValue::Num(*high_level)));
                 out.push(("低电平", PropValue::Num(*low_level)));
                 out.push(("最大电流", PropValue::Num(0.1)));
                 out.push(("锁定", PropValue::Int(i64::from(locked))));
             }
-            Self::YesGate(Levels {
-                high_level,
-                low_level,
-            }) => {
+            Self::YesGate(Levels { high_level, low_level }) => {
                 out.push(("高电平", PropValue::Num(*high_level)));
                 out.push(("低电平", PropValue::Num(*low_level)));
                 out.push(("最大电流", PropValue::Num(0.1)));
@@ -1610,12 +1241,18 @@ impl ElementKind {
     pub fn statistics(&self) -> Vec<(&'static str, PropValue)> {
         let mut out = Vec::new();
         match self {
-            Self::Accelerometer(_) => {}
-            Self::AirSwitch(_) => {}
-            Self::AnalogJoystick => {}
-            Self::AndGate(_) => {}
-            Self::AttitudeSensor(_) => {}
-            Self::BasicCapacitor(_) => {}
+            Self::Accelerometer(_) => {
+            }
+            Self::AirSwitch(_) => {
+            }
+            Self::AnalogJoystick => {
+            }
+            Self::AndGate(_) => {
+            }
+            Self::AttitudeSensor(_) => {
+            }
+            Self::BasicCapacitor(_) => {
+            }
             Self::BasicDiode => {
                 out.push(("电流", PropValue::Num(0.0)));
                 out.push(("电压", PropValue::Num(0.0)));
@@ -1653,11 +1290,16 @@ impl ElementKind {
                 out.push(("功率3", PropValue::Num(0.0)));
                 out.push(("亮度3", PropValue::Num(0.0)));
             }
-            Self::Comparator => {}
-            Self::Counter(_) => {}
-            Self::CurrentSource => {}
-            Self::DFlipflop(_) => {}
-            Self::DPDTSwitch(_) => {}
+            Self::Comparator => {
+            }
+            Self::Counter(_) => {
+            }
+            Self::CurrentSource => {
+            }
+            Self::DFlipflop(_) => {
+            }
+            Self::DPDTSwitch(_) => {
+            }
             Self::DualLightEmittingDiode => {
                 out.push(("电流1", PropValue::Num(0.0)));
                 out.push(("电压1", PropValue::Num(0.0)));
@@ -1668,7 +1310,10 @@ impl ElementKind {
                 out.push(("功率2", PropValue::Num(0.0)));
                 out.push(("亮度2", PropValue::Num(0.0)));
             }
-            Self::EightBitDisplay(_) => {}
+            Self::EightBitDisplay(_) => {
+            }
+            Self::EightBitInput(_) => {
+            }
             Self::ElectricBell => {
                 out.push(("瞬间功率", PropValue::Num(0.0)));
                 out.push(("瞬间电流", PropValue::Num(0.0)));
@@ -1696,8 +1341,10 @@ impl ElementKind {
                 out.push(("电压", PropValue::Num(0.0)));
                 out.push(("功率", PropValue::Num(0.0)));
             }
-            Self::FullAdder(_) => {}
-            Self::FullSubtractor(_) => {}
+            Self::FullAdder(_) => {
+            }
+            Self::FullSubtractor(_) => {
+            }
             Self::FuseComponent => {
                 out.push(("瞬间功率", PropValue::Num(0.0)));
                 out.push(("瞬间电流", PropValue::Num(0.0)));
@@ -1712,14 +1359,19 @@ impl ElementKind {
                 out.push(("电压", PropValue::Num(0.0)));
                 out.push(("刻度", PropValue::Num(0.0)));
             }
-            Self::GravitySensor(_) => {}
+            Self::GravitySensor(_) => {
+            }
             Self::GroundComponent => {
                 out.push(("电流", PropValue::Num(0.0)));
             }
-            Self::Gyroscope(_) => {}
-            Self::HalfAdder(_) => {}
-            Self::HalfSubtractor(_) => {}
-            Self::ImpGate(_) => {}
+            Self::Gyroscope(_) => {
+            }
+            Self::HalfAdder(_) => {
+            }
+            Self::HalfSubtractor(_) => {
+            }
+            Self::ImpGate(_) => {
+            }
             Self::IncandescentLamp => {
                 out.push(("瞬间功率", PropValue::Num(0.0)));
                 out.push(("瞬间电流", PropValue::Num(0.0)));
@@ -1730,21 +1382,25 @@ impl ElementKind {
                 out.push(("灯泡温度", PropValue::Num(300.0)));
                 out.push(("电阻", PropValue::Num(0.5)));
             }
-            Self::JKFlipflop(_) => {}
+            Self::JKFlipflop(_) => {
+            }
             Self::LightEmittingDiode => {
                 out.push(("电流1", PropValue::Num(0.0)));
                 out.push(("电压1", PropValue::Num(0.0)));
                 out.push(("功率1", PropValue::Num(0.0)));
                 out.push(("亮度1", PropValue::Num(0.0)));
             }
-            Self::LinearAccelerometer(_) => {}
+            Self::LinearAccelerometer(_) => {
+            }
             Self::LogicInput(_) => {
                 out.push(("电流", PropValue::Num(0.0)));
                 out.push(("电压", PropValue::Num(0.0)));
                 out.push(("功率", PropValue::Num(0.0)));
             }
-            Self::LogicOutput(_) => {}
-            Self::MagneticFieldSensor(_) => {}
+            Self::LogicOutput(_) => {
+            }
+            Self::MagneticFieldSensor(_) => {
+            }
             Self::Microammeter => {
                 out.push(("电流", PropValue::Num(0.0)));
                 out.push(("功率", PropValue::Num(0.0)));
@@ -1759,7 +1415,8 @@ impl ElementKind {
                 out.push(("电压", PropValue::Num(0.0)));
                 out.push(("电流", PropValue::Num(0.0)));
             }
-            Self::Multiplier(_) => {}
+            Self::Multiplier(_) => {
+            }
             Self::MusicalBox => {
                 out.push(("瞬间功率", PropValue::Num(0.0)));
                 out.push(("瞬间电流", PropValue::Num(0.0)));
@@ -1793,10 +1450,14 @@ impl ElementKind {
                 out.push(("功率", PropValue::Num(0.0)));
                 out.push(("状态", PropValue::Num(0.0)));
             }
-            Self::NandGate(_) => {}
-            Self::NimpGate(_) => {}
-            Self::NoGate(_) => {}
-            Self::NorGate(_) => {}
+            Self::NandGate(_) => {
+            }
+            Self::NimpGate(_) => {
+            }
+            Self::NoGate(_) => {
+            }
+            Self::NorGate(_) => {
+            }
             Self::OperationalAmplifier(_) => {
                 out.push(("电压-", PropValue::Num(0.0)));
                 out.push(("电压+", PropValue::Num(0.0)));
@@ -1804,7 +1465,8 @@ impl ElementKind {
                 out.push(("输出电流", PropValue::Num(0.0)));
                 out.push(("输出功率", PropValue::Num(0.0)));
             }
-            Self::OrGate(_) => {}
+            Self::OrGate(_) => {
+            }
             Self::P_MOSFET => {
                 out.push(("电压GS", PropValue::Num(0.0)));
                 out.push(("电压", PropValue::Num(0.0)));
@@ -1812,9 +1474,12 @@ impl ElementKind {
                 out.push(("功率", PropValue::Num(0.0)));
                 out.push(("状态", PropValue::Num(1.0)));
             }
-            Self::Photodiode => {}
-            Self::Photoresistor => {}
-            Self::ProximitySensor => {}
+            Self::Photodiode => {
+            }
+            Self::Photoresistor => {
+            }
+            Self::ProximitySensor => {
+            }
             Self::PulseSource => {
                 out.push(("电流", PropValue::Num(0.0)));
                 out.push(("功率", PropValue::Num(0.0)));
@@ -1823,12 +1488,15 @@ impl ElementKind {
             Self::PushSwitch => {
                 out.push(("电流", PropValue::Num(0.0)));
             }
-            Self::RandomGenerator(_) => {}
-            Self::RealTFlipflop(_) => {}
+            Self::RandomGenerator(_) => {
+            }
+            Self::RealTFlipflop(_) => {
+            }
             Self::Rectifier => {
                 out.push(("电流", PropValue::Num(0.0)));
             }
-            Self::RelayComponent(_) => {}
+            Self::RelayComponent(_) => {
+            }
             Self::ResistanceBox(_) => {
                 out.push(("瞬间功率", PropValue::Num(0.0)));
                 out.push(("瞬间电流", PropValue::Num(0.0)));
@@ -1871,20 +1539,31 @@ impl ElementKind {
                 out.push(("电压", PropValue::Num(0.0)));
                 out.push(("电流", PropValue::Num(0.0)));
             }
-            Self::SPDTSwitch(_) => {}
+            Self::SPDTSwitch(_) => {
+            }
             Self::SawtoothSource => {
                 out.push(("电流", PropValue::Num(0.0)));
                 out.push(("功率", PropValue::Num(0.0)));
                 out.push(("电压", PropValue::Num(-3.0)));
             }
-            Self::SchmittTrigger(_) => {}
+            Self::SchmittTrigger(_) => {
+            }
             Self::SimpleAmmeter => {
                 out.push(("电流", PropValue::Num(0.0)));
                 out.push(("功率", PropValue::Num(0.0)));
                 out.push(("电压", PropValue::Num(0.0)));
                 out.push(("刻度", PropValue::Num(0.0)));
             }
-            Self::SimpleSwitch(_) => {}
+            Self::SimpleInstrument(_) => {
+                out.push(("瞬间功率", PropValue::Num(0.0)));
+                out.push(("瞬间电流", PropValue::Num(0.0)));
+                out.push(("瞬间电压", PropValue::Num(0.0)));
+                out.push(("功率", PropValue::Num(0.0)));
+                out.push(("电压", PropValue::Num(0.0)));
+                out.push(("电流", PropValue::Num(0.0)));
+            }
+            Self::SimpleSwitch(_) => {
+            }
             Self::SimpleVoltmeter => {
                 out.push(("电流", PropValue::Num(0.0)));
                 out.push(("功率", PropValue::Num(0.0)));
@@ -1944,7 +1623,8 @@ impl ElementKind {
                 out.push(("电阻1", PropValue::Num(0.0)));
                 out.push(("电流1", PropValue::Num(0.0)));
             }
-            Self::TFlipflop(_) => {}
+            Self::TFlipflop(_) => {
+            }
             Self::TappedTransformer => {
                 out.push(("电流1", PropValue::Num(0.0)));
                 out.push(("电压1", PropValue::Num(0.0)));
@@ -1976,9 +1656,12 @@ impl ElementKind {
                 out.push(("功率", PropValue::Num(0.0)));
                 out.push(("电压", PropValue::Num(-3.0)));
             }
-            Self::XnorGate(_) => {}
-            Self::XorGate(_) => {}
-            Self::YesGate(_) => {}
+            Self::XnorGate(_) => {
+            }
+            Self::XorGate(_) => {
+            }
+            Self::YesGate(_) => {
+            }
         }
         out
     }
@@ -1986,198 +1669,77 @@ impl ElementKind {
     /// The reference library's default construction for a ModelID.
     pub fn default_for(model_id: &str) -> Option<Self> {
         Some(match model_id {
-            "Accelerometer" => Self::Accelerometer(SensorSpec {
-                ranges: 2.0,
-                shifting: 0.75,
-                response_factor: 0.2290000021457672,
-            }),
-            "Air Switch" => Self::AirSwitch(ParamsSwitchState {
-                switch_state: SwitchState::Off,
-            }),
+            "Accelerometer" => Self::Accelerometer(SensorSpec { ranges: 2.0, shifting: 0.75, response_factor: 0.2290000021457672, }),
+            "Air Switch" => Self::AirSwitch(ParamsSwitchState { switch_state: SwitchState::Off, }),
             "Analog Joystick" => Self::AnalogJoystick,
-            "And Gate" => Self::AndGate(Levels {
-                high_level: 3.0,
-                low_level: 0.0,
-            }),
-            "Attitude Sensor" => Self::AttitudeSensor(SensorSpec {
-                ranges: 180.0,
-                shifting: 2.5,
-                response_factor: 0.0125,
-            }),
-            "Basic Capacitor" => Self::BasicCapacitor(CapacitorSpec {
-                peak_voltage: 16.0,
-                capacitance: 1e-06,
-                internal_resistance: 5.0,
-                is_ideal: false,
-            }),
+            "And Gate" => Self::AndGate(Levels { high_level: 3.0, low_level: 0.0, }),
+            "Attitude Sensor" => Self::AttitudeSensor(SensorSpec { ranges: 180.0, shifting: 2.5, response_factor: 0.0125, }),
+            "Basic Capacitor" => Self::BasicCapacitor(CapacitorSpec { peak_voltage: 16.0, capacitance: 1e-06, internal_resistance: 5.0, is_ideal: false, }),
             "Basic Diode" => Self::BasicDiode,
-            "Basic Inductor" => Self::BasicInductor(InductorSpec {
-                rated_current: 1.0,
-                inductance: 0.05,
-                internal_resistance: 1.0,
-                is_ideal: false,
-            }),
-            "Battery Source" => Self::BatterySource(VoltageSourceSpec {
-                voltage: 1.5,
-                internal_resistance: 0.0,
-            }),
+            "Basic Inductor" => Self::BasicInductor(InductorSpec { rated_current: 1.0, inductance: 0.05, internal_resistance: 1.0, is_ideal: false, }),
+            "Battery Source" => Self::BatterySource(VoltageSourceSpec { voltage: 1.5, internal_resistance: 0.0, }),
             "Buzzer" => Self::Buzzer,
             "Color Light-Emitting Diode" => Self::ColorLightEmittingDiode,
             "Comparator" => Self::Comparator,
-            "Counter" => Self::Counter(Levels {
-                high_level: 3.0,
-                low_level: 0.0,
-            }),
+            "Counter" => Self::Counter(Levels { high_level: 3.0, low_level: 0.0, }),
             "Current Source" => Self::CurrentSource,
-            "D Flipflop" => Self::DFlipflop(Levels {
-                high_level: 3.0,
-                low_level: 0.0,
-            }),
-            "DPDT Switch" => Self::DPDTSwitch(ParamsSwitchStatePdtSwitchState {
-                switch_state: PdtSwitchState::Off,
-            }),
+            "D Flipflop" => Self::DFlipflop(Levels { high_level: 3.0, low_level: 0.0, }),
+            "DPDT Switch" => Self::DPDTSwitch(ParamsSwitchStatePdtSwitchState { switch_state: PdtSwitchState::Off, }),
             "Dual Light-Emitting Diode" => Self::DualLightEmittingDiode,
-            "Eight Bit Display" => Self::EightBitDisplay(Levels {
-                high_level: 3.0,
-                low_level: 0.0,
-            }),
+            "Eight Bit Display" => Self::EightBitDisplay(Levels { high_level: 3.0, low_level: 0.0, }),
+            "8bit Input" => Self::EightBitInput(Levels { high_level: 3.0, low_level: 0.0, }),
             "Electric Bell" => Self::ElectricBell,
             "Electric Fan" => Self::ElectricFan,
             "Electricity Meter" => Self::ElectricityMeter,
-            "Full Adder" => Self::FullAdder(Levels {
-                high_level: 3.0,
-                low_level: 0.0,
-            }),
-            "Full Subtractor" => Self::FullSubtractor(Levels {
-                high_level: 3.0,
-                low_level: 0.0,
-            }),
+            "Full Adder" => Self::FullAdder(Levels { high_level: 3.0, low_level: 0.0, }),
+            "Full Subtractor" => Self::FullSubtractor(Levels { high_level: 3.0, low_level: 0.0, }),
             "Fuse Component" => Self::FuseComponent,
             "Galvanometer" => Self::Galvanometer,
-            "Gravity Sensor" => Self::GravitySensor(SensorSpec {
-                ranges: 2.0,
-                shifting: 0.75,
-                response_factor: 0.229,
-            }),
+            "Gravity Sensor" => Self::GravitySensor(SensorSpec { ranges: 2.0, shifting: 0.75, response_factor: 0.229, }),
             "Ground Component" => Self::GroundComponent,
-            "Gyroscope" => Self::Gyroscope(SensorSpec {
-                ranges: 150.0,
-                shifting: 2.5,
-                response_factor: 0.0125,
-            }),
-            "Half Adder" => Self::HalfAdder(Levels {
-                high_level: 3.0,
-                low_level: 0.0,
-            }),
-            "Half Subtractor" => Self::HalfSubtractor(Levels {
-                high_level: 3.0,
-                low_level: 0.0,
-            }),
-            "Imp Gate" => Self::ImpGate(Levels {
-                high_level: 3.0,
-                low_level: 0.0,
-            }),
+            "Gyroscope" => Self::Gyroscope(SensorSpec { ranges: 150.0, shifting: 2.5, response_factor: 0.0125, }),
+            "Half Adder" => Self::HalfAdder(Levels { high_level: 3.0, low_level: 0.0, }),
+            "Half Subtractor" => Self::HalfSubtractor(Levels { high_level: 3.0, low_level: 0.0, }),
+            "Imp Gate" => Self::ImpGate(Levels { high_level: 3.0, low_level: 0.0, }),
             "Incandescent Lamp" => Self::IncandescentLamp,
-            "JK Flipflop" => Self::JKFlipflop(Levels {
-                high_level: 3.0,
-                low_level: 0.0,
-            }),
+            "JK Flipflop" => Self::JKFlipflop(Levels { high_level: 3.0, low_level: 0.0, }),
             "Light-Emitting Diode" => Self::LightEmittingDiode,
-            "Linear Accelerometer" => Self::LinearAccelerometer(SensorSpec {
-                ranges: 2.0,
-                shifting: 0.75,
-                response_factor: 0.229,
-            }),
-            "Logic Input" => Self::LogicInput(ParamsHighLevelLowLevelOutputStatus {
-                output_status: false,
-                high_level: 3.0,
-                low_level: 0.0,
-            }),
-            "Logic Output" => Self::LogicOutput(Levels {
-                high_level: 3.0,
-                low_level: 0.0,
-            }),
-            "Magnetic Field Sensor" => Self::MagneticFieldSensor(SensorSpec {
-                ranges: 0.04,
-                shifting: 3.2,
-                response_factor: 80.0,
-            }),
+            "Linear Accelerometer" => Self::LinearAccelerometer(SensorSpec { ranges: 2.0, shifting: 0.75, response_factor: 0.229, }),
+            "Logic Input" => Self::LogicInput(ParamsHighLevelLowLevelOutputStatus { output_status: false, high_level: 3.0, low_level: 0.0, }),
+            "Logic Output" => Self::LogicOutput(Levels { high_level: 3.0, low_level: 0.0, }),
+            "Magnetic Field Sensor" => Self::MagneticFieldSensor(SensorSpec { ranges: 0.04, shifting: 3.2, response_factor: 80.0, }),
             "Microammeter" => Self::Microammeter,
             "Multimeter" => Self::Multimeter,
-            "Multiplier" => Self::Multiplier(Levels {
-                high_level: 3.0,
-                low_level: 0.0,
-            }),
+            "Multiplier" => Self::Multiplier(Levels { high_level: 3.0, low_level: 0.0, }),
             "Musical Box" => Self::MusicalBox,
             "Mutual Inductor" => Self::MutualInductor,
             "555 Timer" => Self::NE555,
-            "N-MOSFET" => Self::N_MOSFET(MosfetSpec {
-                beta: 0.027,
-                threshold: 1.5,
-                max_power: 1000.0,
-            }),
-            "Nand Gate" => Self::NandGate(Levels {
-                high_level: 3.0,
-                low_level: 0.0,
-            }),
-            "Nimp Gate" => Self::NimpGate(Levels {
-                high_level: 3.0,
-                low_level: 0.0,
-            }),
-            "No Gate" => Self::NoGate(Levels {
-                high_level: 3.0,
-                low_level: 0.0,
-            }),
-            "Nor Gate" => Self::NorGate(Levels {
-                high_level: 3.0,
-                low_level: 0.0,
-            }),
-            "Operational Amplifier" => Self::OperationalAmplifier(OpAmpSpec {
-                gain: 10000000.0,
-                max_voltage: 1000.0,
-                min_voltage: -1000.0,
-            }),
-            "Or Gate" => Self::OrGate(Levels {
-                high_level: 3.0,
-                low_level: 0.0,
-            }),
+            "N-MOSFET" => Self::N_MOSFET(MosfetSpec { beta: 0.027, threshold: 1.5, max_power: 1000.0, }),
+            "Nand Gate" => Self::NandGate(Levels { high_level: 3.0, low_level: 0.0, }),
+            "Nimp Gate" => Self::NimpGate(Levels { high_level: 3.0, low_level: 0.0, }),
+            "No Gate" => Self::NoGate(Levels { high_level: 3.0, low_level: 0.0, }),
+            "Nor Gate" => Self::NorGate(Levels { high_level: 3.0, low_level: 0.0, }),
+            "Operational Amplifier" => Self::OperationalAmplifier(OpAmpSpec { gain: 10000000.0, max_voltage: 1000.0, min_voltage: -1000.0, }),
+            "Or Gate" => Self::OrGate(Levels { high_level: 3.0, low_level: 0.0, }),
             "P-MOSFET" => Self::P_MOSFET,
             "Photodiode" => Self::Photodiode,
             "Photoresistor" => Self::Photoresistor,
             "Proximity Sensor" => Self::ProximitySensor,
             "Pulse Source" => Self::PulseSource,
             "Push Switch" => Self::PushSwitch,
-            "Random Generator" => Self::RandomGenerator(Levels {
-                high_level: 3.0,
-                low_level: 0.0,
-            }),
-            "Real-T Flipflop" => Self::RealTFlipflop(Levels {
-                high_level: 3.0,
-                low_level: 0.0,
-            }),
+            "Random Generator" => Self::RandomGenerator(Levels { high_level: 3.0, low_level: 0.0, }),
+            "Real-T Flipflop" => Self::RealTFlipflop(Levels { high_level: 3.0, low_level: 0.0, }),
             "Rectifier" => Self::Rectifier,
-            "Relay Component" => Self::RelayComponent(RelaySpec {
-                pull_in_current: 0.02,
-                rated_current: 10.0,
-                coil_inductance: 0.2,
-                coil_resistance: 20.0,
-            }),
-            "Resistance Box" => Self::ResistanceBox(ParamsResistance { resistance: 10.0 }),
+            "Relay Component" => Self::RelayComponent(RelaySpec { pull_in_current: 0.02, rated_current: 10.0, coil_inductance: 0.2, coil_resistance: 20.0, }),
+            "Resistance Box" => Self::ResistanceBox(ParamsResistance { resistance: 10.0, }),
             "Resistance Law" => Self::ResistanceLaw,
-            "Resistor" => Self::Resistor(ParamsResistance { resistance: 10.0 }),
-            "SPDT Switch" => Self::SPDTSwitch(ParamsSwitchStatePdtSwitchState {
-                switch_state: PdtSwitchState::Off,
-            }),
+            "Resistor" => Self::Resistor(ParamsResistance { resistance: 10.0, }),
+            "SPDT Switch" => Self::SPDTSwitch(ParamsSwitchStatePdtSwitchState { switch_state: PdtSwitchState::Off, }),
             "Sawtooth Source" => Self::SawtoothSource,
-            "Schmitt Trigger" => Self::SchmittTrigger(ParamsHighLevelInvertedLowLevel {
-                high_level: 5.0,
-                inverted: false,
-                low_level: 1.5,
-            }),
+            "Schmitt Trigger" => Self::SchmittTrigger(ParamsHighLevelInvertedLowLevel { high_level: 5.0, inverted: false, low_level: 1.5, }),
             "Simple Ammeter" => Self::SimpleAmmeter,
-            "Simple Switch" => Self::SimpleSwitch(ParamsSwitchState {
-                switch_state: SwitchState::Off,
-            }),
+            "Simple Instrument" => Self::SimpleInstrument(ParamsBpmInstrumentIsIdealIsPulseRatedOltage { rated_oltage: 3.0, bpm: 100.0, instrument: 0.0, is_ideal: false, is_pulse: true, }),
+            "Simple Switch" => Self::SimpleSwitch(ParamsSwitchState { switch_state: SwitchState::Off, }),
             "Simple Voltmeter" => Self::SimpleVoltmeter,
             "Sinewave Source" => Self::SinewaveSource,
             "Slide Rheostat" => Self::SlideRheostat,
@@ -2185,31 +1747,15 @@ impl ElementKind {
             "Spark Gap" => Self::SparkGap,
             "Square Source" => Self::SquareSource,
             "Student Source" => Self::StudentSource,
-            "T Flipflop" => Self::TFlipflop(Levels {
-                high_level: 3.0,
-                low_level: 0.0,
-            }),
+            "T Flipflop" => Self::TFlipflop(Levels { high_level: 3.0, low_level: 0.0, }),
             "Tapped Transformer" => Self::TappedTransformer,
             "Tesla Coil" => Self::TeslaCoil,
             "Transformer" => Self::Transformer,
-            "Transistor" => Self::Transistor(ParamsGainIsPnpMaxPower {
-                is_pnp: true,
-                gain: 100.0,
-                max_power: 1000.0,
-            }),
+            "Transistor" => Self::Transistor(ParamsGainIsPnpMaxPower { is_pnp: true, gain: 100.0, max_power: 1000.0, }),
             "Triangle Source" => Self::TriangleSource,
-            "Xnor Gate" => Self::XnorGate(Levels {
-                high_level: 3.0,
-                low_level: 0.0,
-            }),
-            "Xor Gate" => Self::XorGate(Levels {
-                high_level: 3.0,
-                low_level: 0.0,
-            }),
-            "Yes Gate" => Self::YesGate(Levels {
-                high_level: 3.0,
-                low_level: 0.0,
-            }),
+            "Xnor Gate" => Self::XnorGate(Levels { high_level: 3.0, low_level: 0.0, }),
+            "Xor Gate" => Self::XorGate(Levels { high_level: 3.0, low_level: 0.0, }),
+            "Yes Gate" => Self::YesGate(Levels { high_level: 3.0, low_level: 0.0, }),
             _ => return None,
         })
     }
@@ -2224,732 +1770,203 @@ impl ElementKind {
             props.iter().find(|(k, _)| *k == key).map(|(_, v)| v)
         }
         match self {
-            Self::Accelerometer(SensorSpec {
-                ranges,
-                shifting,
-                response_factor,
-            }) => {
-                if let Some(v) = find(props, "量程") {
-                    *ranges = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 量程: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "偏移") {
-                    *shifting = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 偏移: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "响应系数") {
-                    *response_factor = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 响应系数: {v:?}")))?;
-                }
+            Self::Accelerometer(SensorSpec { ranges, shifting, response_factor }) => {
+                if let Some(v) = find(props, "量程") { *ranges = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 量程: {v:?}")))?; }
+                if let Some(v) = find(props, "偏移") { *shifting = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 偏移: {v:?}")))?; }
+                if let Some(v) = find(props, "响应系数") { *response_factor = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 响应系数: {v:?}")))?; }
             }
             Self::AirSwitch(ParamsSwitchState { switch_state }) => {
-                if let Some(v) = find(props, "开关") {
-                    *switch_state = SwitchState::from_i64(
-                        v.as_i64()
-                            .ok_or_else(|| Error::InvalidSave(format!("bad 开关: {v:?}")))?,
-                    )
-                    .ok_or_else(|| Error::InvalidSave(format!("bad 开关: {v:?}")))?;
-                }
+                if let Some(v) = find(props, "开关") { *switch_state = SwitchState::from_i64(v.as_i64().ok_or_else(|| Error::InvalidSave(format!("bad 开关: {v:?}")))?).ok_or_else(|| Error::InvalidSave(format!("bad 开关: {v:?}")))?; }
             }
-            Self::AndGate(Levels {
-                high_level,
-                low_level,
-            }) => {
-                if let Some(v) = find(props, "高电平") {
-                    *high_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "低电平") {
-                    *low_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?;
-                }
+            Self::AndGate(Levels { high_level, low_level }) => {
+                if let Some(v) = find(props, "高电平") { *high_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?; }
+                if let Some(v) = find(props, "低电平") { *low_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?; }
             }
-            Self::AttitudeSensor(SensorSpec {
-                ranges,
-                shifting,
-                response_factor,
-            }) => {
-                if let Some(v) = find(props, "量程") {
-                    *ranges = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 量程: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "偏移") {
-                    *shifting = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 偏移: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "响应系数") {
-                    *response_factor = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 响应系数: {v:?}")))?;
-                }
+            Self::AttitudeSensor(SensorSpec { ranges, shifting, response_factor }) => {
+                if let Some(v) = find(props, "量程") { *ranges = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 量程: {v:?}")))?; }
+                if let Some(v) = find(props, "偏移") { *shifting = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 偏移: {v:?}")))?; }
+                if let Some(v) = find(props, "响应系数") { *response_factor = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 响应系数: {v:?}")))?; }
             }
-            Self::BasicCapacitor(CapacitorSpec {
-                peak_voltage,
-                capacitance,
-                internal_resistance,
-                is_ideal,
-            }) => {
-                if let Some(v) = find(props, "耐压") {
-                    *peak_voltage = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 耐压: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "电容") {
-                    *capacitance = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 电容: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "内阻") {
-                    *internal_resistance = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 内阻: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "理想模式") {
-                    *is_ideal = v
-                        .as_bool()
-                        .or_else(|| v.as_i64().map(|n| n != 0))
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 理想模式: {v:?}")))?;
-                }
+            Self::BasicCapacitor(CapacitorSpec { peak_voltage, capacitance, internal_resistance, is_ideal }) => {
+                if let Some(v) = find(props, "耐压") { *peak_voltage = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 耐压: {v:?}")))?; }
+                if let Some(v) = find(props, "电容") { *capacitance = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 电容: {v:?}")))?; }
+                if let Some(v) = find(props, "内阻") { *internal_resistance = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 内阻: {v:?}")))?; }
+                if let Some(v) = find(props, "理想模式") { *is_ideal = v.as_bool().or_else(|| v.as_i64().map(|n| n != 0)).ok_or_else(|| Error::InvalidSave(format!("bad 理想模式: {v:?}")))?; }
             }
-            Self::BasicInductor(InductorSpec {
-                rated_current,
-                inductance,
-                internal_resistance,
-                is_ideal,
-            }) => {
-                if let Some(v) = find(props, "额定电流") {
-                    *rated_current = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 额定电流: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "电感") {
-                    *inductance = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 电感: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "内阻") {
-                    *internal_resistance = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 内阻: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "理想模式") {
-                    *is_ideal = v
-                        .as_bool()
-                        .or_else(|| v.as_i64().map(|n| n != 0))
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 理想模式: {v:?}")))?;
-                }
+            Self::BasicInductor(InductorSpec { rated_current, inductance, internal_resistance, is_ideal }) => {
+                if let Some(v) = find(props, "额定电流") { *rated_current = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 额定电流: {v:?}")))?; }
+                if let Some(v) = find(props, "电感") { *inductance = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 电感: {v:?}")))?; }
+                if let Some(v) = find(props, "内阻") { *internal_resistance = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 内阻: {v:?}")))?; }
+                if let Some(v) = find(props, "理想模式") { *is_ideal = v.as_bool().or_else(|| v.as_i64().map(|n| n != 0)).ok_or_else(|| Error::InvalidSave(format!("bad 理想模式: {v:?}")))?; }
             }
-            Self::BatterySource(VoltageSourceSpec {
-                voltage,
-                internal_resistance,
-            }) => {
-                if let Some(v) = find(props, "电压") {
-                    *voltage = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 电压: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "内阻") {
-                    *internal_resistance = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 内阻: {v:?}")))?;
-                }
+            Self::BatterySource(VoltageSourceSpec { voltage, internal_resistance }) => {
+                if let Some(v) = find(props, "电压") { *voltage = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 电压: {v:?}")))?; }
+                if let Some(v) = find(props, "内阻") { *internal_resistance = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 内阻: {v:?}")))?; }
             }
-            Self::Counter(Levels {
-                high_level,
-                low_level,
-            }) => {
-                if let Some(v) = find(props, "高电平") {
-                    *high_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "低电平") {
-                    *low_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?;
-                }
+            Self::Counter(Levels { high_level, low_level }) => {
+                if let Some(v) = find(props, "高电平") { *high_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?; }
+                if let Some(v) = find(props, "低电平") { *low_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?; }
             }
-            Self::DFlipflop(Levels {
-                high_level,
-                low_level,
-            }) => {
-                if let Some(v) = find(props, "高电平") {
-                    *high_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "低电平") {
-                    *low_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?;
-                }
+            Self::DFlipflop(Levels { high_level, low_level }) => {
+                if let Some(v) = find(props, "高电平") { *high_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?; }
+                if let Some(v) = find(props, "低电平") { *low_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?; }
             }
             Self::DPDTSwitch(ParamsSwitchStatePdtSwitchState { switch_state }) => {
-                if let Some(v) = find(props, "开关") {
-                    *switch_state = PdtSwitchState::from_i64(
-                        v.as_i64()
-                            .ok_or_else(|| Error::InvalidSave(format!("bad 开关: {v:?}")))?,
-                    )
-                    .ok_or_else(|| Error::InvalidSave(format!("bad 开关: {v:?}")))?;
-                }
+                if let Some(v) = find(props, "开关") { *switch_state = PdtSwitchState::from_i64(v.as_i64().ok_or_else(|| Error::InvalidSave(format!("bad 开关: {v:?}")))?).ok_or_else(|| Error::InvalidSave(format!("bad 开关: {v:?}")))?; }
             }
-            Self::EightBitDisplay(Levels {
-                high_level,
-                low_level,
-            }) => {
-                if let Some(v) = find(props, "高电平") {
-                    *high_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "低电平") {
-                    *low_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?;
-                }
+            Self::EightBitDisplay(Levels { high_level, low_level }) => {
+                if let Some(v) = find(props, "高电平") { *high_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?; }
+                if let Some(v) = find(props, "低电平") { *low_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?; }
             }
-            Self::FullAdder(Levels {
-                high_level,
-                low_level,
-            }) => {
-                if let Some(v) = find(props, "高电平") {
-                    *high_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "低电平") {
-                    *low_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?;
-                }
+            Self::EightBitInput(Levels { high_level, low_level }) => {
+                if let Some(v) = find(props, "高电平") { *high_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?; }
+                if let Some(v) = find(props, "低电平") { *low_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?; }
             }
-            Self::FullSubtractor(Levels {
-                high_level,
-                low_level,
-            }) => {
-                if let Some(v) = find(props, "高电平") {
-                    *high_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "低电平") {
-                    *low_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?;
-                }
+            Self::FullAdder(Levels { high_level, low_level }) => {
+                if let Some(v) = find(props, "高电平") { *high_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?; }
+                if let Some(v) = find(props, "低电平") { *low_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?; }
             }
-            Self::GravitySensor(SensorSpec {
-                ranges,
-                shifting,
-                response_factor,
-            }) => {
-                if let Some(v) = find(props, "量程") {
-                    *ranges = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 量程: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "偏移") {
-                    *shifting = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 偏移: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "响应系数") {
-                    *response_factor = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 响应系数: {v:?}")))?;
-                }
+            Self::FullSubtractor(Levels { high_level, low_level }) => {
+                if let Some(v) = find(props, "高电平") { *high_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?; }
+                if let Some(v) = find(props, "低电平") { *low_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?; }
             }
-            Self::Gyroscope(SensorSpec {
-                ranges,
-                shifting,
-                response_factor,
-            }) => {
-                if let Some(v) = find(props, "量程") {
-                    *ranges = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 量程: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "偏移") {
-                    *shifting = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 偏移: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "响应系数") {
-                    *response_factor = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 响应系数: {v:?}")))?;
-                }
+            Self::GravitySensor(SensorSpec { ranges, shifting, response_factor }) => {
+                if let Some(v) = find(props, "量程") { *ranges = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 量程: {v:?}")))?; }
+                if let Some(v) = find(props, "偏移") { *shifting = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 偏移: {v:?}")))?; }
+                if let Some(v) = find(props, "响应系数") { *response_factor = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 响应系数: {v:?}")))?; }
             }
-            Self::HalfAdder(Levels {
-                high_level,
-                low_level,
-            }) => {
-                if let Some(v) = find(props, "高电平") {
-                    *high_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "低电平") {
-                    *low_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?;
-                }
+            Self::Gyroscope(SensorSpec { ranges, shifting, response_factor }) => {
+                if let Some(v) = find(props, "量程") { *ranges = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 量程: {v:?}")))?; }
+                if let Some(v) = find(props, "偏移") { *shifting = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 偏移: {v:?}")))?; }
+                if let Some(v) = find(props, "响应系数") { *response_factor = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 响应系数: {v:?}")))?; }
             }
-            Self::HalfSubtractor(Levels {
-                high_level,
-                low_level,
-            }) => {
-                if let Some(v) = find(props, "高电平") {
-                    *high_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "低电平") {
-                    *low_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?;
-                }
+            Self::HalfAdder(Levels { high_level, low_level }) => {
+                if let Some(v) = find(props, "高电平") { *high_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?; }
+                if let Some(v) = find(props, "低电平") { *low_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?; }
             }
-            Self::ImpGate(Levels {
-                high_level,
-                low_level,
-            }) => {
-                if let Some(v) = find(props, "高电平") {
-                    *high_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "低电平") {
-                    *low_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?;
-                }
+            Self::HalfSubtractor(Levels { high_level, low_level }) => {
+                if let Some(v) = find(props, "高电平") { *high_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?; }
+                if let Some(v) = find(props, "低电平") { *low_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?; }
             }
-            Self::JKFlipflop(Levels {
-                high_level,
-                low_level,
-            }) => {
-                if let Some(v) = find(props, "高电平") {
-                    *high_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "低电平") {
-                    *low_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?;
-                }
+            Self::ImpGate(Levels { high_level, low_level }) => {
+                if let Some(v) = find(props, "高电平") { *high_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?; }
+                if let Some(v) = find(props, "低电平") { *low_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?; }
             }
-            Self::LinearAccelerometer(SensorSpec {
-                ranges,
-                shifting,
-                response_factor,
-            }) => {
-                if let Some(v) = find(props, "量程") {
-                    *ranges = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 量程: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "偏移") {
-                    *shifting = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 偏移: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "响应系数") {
-                    *response_factor = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 响应系数: {v:?}")))?;
-                }
+            Self::JKFlipflop(Levels { high_level, low_level }) => {
+                if let Some(v) = find(props, "高电平") { *high_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?; }
+                if let Some(v) = find(props, "低电平") { *low_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?; }
             }
-            Self::LogicInput(ParamsHighLevelLowLevelOutputStatus {
-                output_status,
-                high_level,
-                low_level,
-            }) => {
-                if let Some(v) = find(props, "高电平") {
-                    *high_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "低电平") {
-                    *low_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "开关") {
-                    *output_status = v
-                        .as_bool()
-                        .or_else(|| v.as_i64().map(|n| n != 0))
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 开关: {v:?}")))?;
-                }
+            Self::LinearAccelerometer(SensorSpec { ranges, shifting, response_factor }) => {
+                if let Some(v) = find(props, "量程") { *ranges = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 量程: {v:?}")))?; }
+                if let Some(v) = find(props, "偏移") { *shifting = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 偏移: {v:?}")))?; }
+                if let Some(v) = find(props, "响应系数") { *response_factor = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 响应系数: {v:?}")))?; }
             }
-            Self::LogicOutput(Levels {
-                high_level,
-                low_level,
-            }) => {
-                if let Some(v) = find(props, "高电平") {
-                    *high_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "低电平") {
-                    *low_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?;
-                }
+            Self::LogicInput(ParamsHighLevelLowLevelOutputStatus { output_status, high_level, low_level }) => {
+                if let Some(v) = find(props, "高电平") { *high_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?; }
+                if let Some(v) = find(props, "低电平") { *low_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?; }
+                if let Some(v) = find(props, "开关") { *output_status = v.as_bool().or_else(|| v.as_i64().map(|n| n != 0)).ok_or_else(|| Error::InvalidSave(format!("bad 开关: {v:?}")))?; }
             }
-            Self::MagneticFieldSensor(SensorSpec {
-                ranges,
-                shifting,
-                response_factor,
-            }) => {
-                if let Some(v) = find(props, "量程") {
-                    *ranges = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 量程: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "偏移") {
-                    *shifting = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 偏移: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "响应系数") {
-                    *response_factor = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 响应系数: {v:?}")))?;
-                }
+            Self::LogicOutput(Levels { high_level, low_level }) => {
+                if let Some(v) = find(props, "高电平") { *high_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?; }
+                if let Some(v) = find(props, "低电平") { *low_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?; }
             }
-            Self::Multiplier(Levels {
-                high_level,
-                low_level,
-            }) => {
-                if let Some(v) = find(props, "高电平") {
-                    *high_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "低电平") {
-                    *low_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?;
-                }
+            Self::MagneticFieldSensor(SensorSpec { ranges, shifting, response_factor }) => {
+                if let Some(v) = find(props, "量程") { *ranges = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 量程: {v:?}")))?; }
+                if let Some(v) = find(props, "偏移") { *shifting = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 偏移: {v:?}")))?; }
+                if let Some(v) = find(props, "响应系数") { *response_factor = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 响应系数: {v:?}")))?; }
             }
-            Self::N_MOSFET(MosfetSpec {
-                beta,
-                threshold,
-                max_power,
-            }) => {
-                if let Some(v) = find(props, "放大系数") {
-                    *beta = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 放大系数: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "阈值电压") {
-                    *threshold = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 阈值电压: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "最大功率") {
-                    *max_power = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 最大功率: {v:?}")))?;
-                }
+            Self::Multiplier(Levels { high_level, low_level }) => {
+                if let Some(v) = find(props, "高电平") { *high_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?; }
+                if let Some(v) = find(props, "低电平") { *low_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?; }
             }
-            Self::NandGate(Levels {
-                high_level,
-                low_level,
-            }) => {
-                if let Some(v) = find(props, "高电平") {
-                    *high_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "低电平") {
-                    *low_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?;
-                }
+            Self::N_MOSFET(MosfetSpec { beta, threshold, max_power }) => {
+                if let Some(v) = find(props, "放大系数") { *beta = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 放大系数: {v:?}")))?; }
+                if let Some(v) = find(props, "阈值电压") { *threshold = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 阈值电压: {v:?}")))?; }
+                if let Some(v) = find(props, "最大功率") { *max_power = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 最大功率: {v:?}")))?; }
             }
-            Self::NimpGate(Levels {
-                high_level,
-                low_level,
-            }) => {
-                if let Some(v) = find(props, "高电平") {
-                    *high_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "低电平") {
-                    *low_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?;
-                }
+            Self::NandGate(Levels { high_level, low_level }) => {
+                if let Some(v) = find(props, "高电平") { *high_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?; }
+                if let Some(v) = find(props, "低电平") { *low_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?; }
             }
-            Self::NoGate(Levels {
-                high_level,
-                low_level,
-            }) => {
-                if let Some(v) = find(props, "高电平") {
-                    *high_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "低电平") {
-                    *low_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?;
-                }
+            Self::NimpGate(Levels { high_level, low_level }) => {
+                if let Some(v) = find(props, "高电平") { *high_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?; }
+                if let Some(v) = find(props, "低电平") { *low_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?; }
             }
-            Self::NorGate(Levels {
-                high_level,
-                low_level,
-            }) => {
-                if let Some(v) = find(props, "高电平") {
-                    *high_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "低电平") {
-                    *low_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?;
-                }
+            Self::NoGate(Levels { high_level, low_level }) => {
+                if let Some(v) = find(props, "高电平") { *high_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?; }
+                if let Some(v) = find(props, "低电平") { *low_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?; }
             }
-            Self::OperationalAmplifier(OpAmpSpec {
-                gain,
-                max_voltage,
-                min_voltage,
-            }) => {
-                if let Some(v) = find(props, "增益系数") {
-                    *gain = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 增益系数: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "最大电压") {
-                    *max_voltage = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 最大电压: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "最小电压") {
-                    *min_voltage = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 最小电压: {v:?}")))?;
-                }
+            Self::NorGate(Levels { high_level, low_level }) => {
+                if let Some(v) = find(props, "高电平") { *high_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?; }
+                if let Some(v) = find(props, "低电平") { *low_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?; }
             }
-            Self::OrGate(Levels {
-                high_level,
-                low_level,
-            }) => {
-                if let Some(v) = find(props, "高电平") {
-                    *high_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "低电平") {
-                    *low_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?;
-                }
+            Self::OperationalAmplifier(OpAmpSpec { gain, max_voltage, min_voltage }) => {
+                if let Some(v) = find(props, "增益系数") { *gain = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 增益系数: {v:?}")))?; }
+                if let Some(v) = find(props, "最大电压") { *max_voltage = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 最大电压: {v:?}")))?; }
+                if let Some(v) = find(props, "最小电压") { *min_voltage = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 最小电压: {v:?}")))?; }
             }
-            Self::RandomGenerator(Levels {
-                high_level,
-                low_level,
-            }) => {
-                if let Some(v) = find(props, "高电平") {
-                    *high_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "低电平") {
-                    *low_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?;
-                }
+            Self::OrGate(Levels { high_level, low_level }) => {
+                if let Some(v) = find(props, "高电平") { *high_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?; }
+                if let Some(v) = find(props, "低电平") { *low_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?; }
             }
-            Self::RealTFlipflop(Levels {
-                high_level,
-                low_level,
-            }) => {
-                if let Some(v) = find(props, "高电平") {
-                    *high_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "低电平") {
-                    *low_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?;
-                }
+            Self::RandomGenerator(Levels { high_level, low_level }) => {
+                if let Some(v) = find(props, "高电平") { *high_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?; }
+                if let Some(v) = find(props, "低电平") { *low_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?; }
             }
-            Self::RelayComponent(RelaySpec {
-                pull_in_current,
-                rated_current,
-                coil_inductance,
-                coil_resistance,
-            }) => {
-                if let Some(v) = find(props, "线圈电感") {
-                    *coil_inductance = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 线圈电感: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "线圈电阻") {
-                    *coil_resistance = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 线圈电阻: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "接通电流") {
-                    *pull_in_current = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 接通电流: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "额定电流") {
-                    *rated_current = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 额定电流: {v:?}")))?;
-                }
+            Self::RealTFlipflop(Levels { high_level, low_level }) => {
+                if let Some(v) = find(props, "高电平") { *high_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?; }
+                if let Some(v) = find(props, "低电平") { *low_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?; }
+            }
+            Self::RelayComponent(RelaySpec { pull_in_current, rated_current, coil_inductance, coil_resistance }) => {
+                if let Some(v) = find(props, "线圈电感") { *coil_inductance = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 线圈电感: {v:?}")))?; }
+                if let Some(v) = find(props, "线圈电阻") { *coil_resistance = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 线圈电阻: {v:?}")))?; }
+                if let Some(v) = find(props, "接通电流") { *pull_in_current = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 接通电流: {v:?}")))?; }
+                if let Some(v) = find(props, "额定电流") { *rated_current = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 额定电流: {v:?}")))?; }
             }
             Self::ResistanceBox(ParamsResistance { resistance }) => {
-                if let Some(v) = find(props, "电阻") {
-                    *resistance = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 电阻: {v:?}")))?;
-                }
+                if let Some(v) = find(props, "电阻") { *resistance = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 电阻: {v:?}")))?; }
             }
             Self::Resistor(ParamsResistance { resistance }) => {
-                if let Some(v) = find(props, "电阻") {
-                    *resistance = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 电阻: {v:?}")))?;
-                }
+                if let Some(v) = find(props, "电阻") { *resistance = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 电阻: {v:?}")))?; }
             }
             Self::SPDTSwitch(ParamsSwitchStatePdtSwitchState { switch_state }) => {
-                if let Some(v) = find(props, "开关") {
-                    *switch_state = PdtSwitchState::from_i64(
-                        v.as_i64()
-                            .ok_or_else(|| Error::InvalidSave(format!("bad 开关: {v:?}")))?,
-                    )
-                    .ok_or_else(|| Error::InvalidSave(format!("bad 开关: {v:?}")))?;
-                }
+                if let Some(v) = find(props, "开关") { *switch_state = PdtSwitchState::from_i64(v.as_i64().ok_or_else(|| Error::InvalidSave(format!("bad 开关: {v:?}")))?).ok_or_else(|| Error::InvalidSave(format!("bad 开关: {v:?}")))?; }
             }
-            Self::SchmittTrigger(ParamsHighLevelInvertedLowLevel {
-                high_level,
-                inverted,
-                low_level,
-            }) => {
-                if let Some(v) = find(props, "高电平") {
-                    *high_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "低电平") {
-                    *low_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "反相") {
-                    *inverted = v
-                        .as_bool()
-                        .or_else(|| v.as_i64().map(|n| n != 0))
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 反相: {v:?}")))?;
-                }
+            Self::SchmittTrigger(ParamsHighLevelInvertedLowLevel { high_level, inverted, low_level }) => {
+                if let Some(v) = find(props, "高电平") { *high_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?; }
+                if let Some(v) = find(props, "低电平") { *low_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?; }
+                if let Some(v) = find(props, "反相") { *inverted = v.as_bool().or_else(|| v.as_i64().map(|n| n != 0)).ok_or_else(|| Error::InvalidSave(format!("bad 反相: {v:?}")))?; }
+            }
+            Self::SimpleInstrument(ParamsBpmInstrumentIsIdealIsPulseRatedOltage { rated_oltage, bpm, instrument, is_ideal, is_pulse }) => {
+                if let Some(v) = find(props, "额定电压") { *rated_oltage = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 额定电压: {v:?}")))?; }
+                if let Some(v) = find(props, "节拍") { *bpm = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 节拍: {v:?}")))?; }
+                if let Some(v) = find(props, "乐器") { *instrument = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 乐器: {v:?}")))?; }
+                if let Some(v) = find(props, "理想模式") { *is_ideal = v.as_bool().or_else(|| v.as_i64().map(|n| n != 0)).ok_or_else(|| Error::InvalidSave(format!("bad 理想模式: {v:?}")))?; }
+                if let Some(v) = find(props, "脉冲") { *is_pulse = v.as_bool().or_else(|| v.as_i64().map(|n| n != 0)).ok_or_else(|| Error::InvalidSave(format!("bad 脉冲: {v:?}")))?; }
             }
             Self::SimpleSwitch(ParamsSwitchState { switch_state }) => {
-                if let Some(v) = find(props, "开关") {
-                    *switch_state = SwitchState::from_i64(
-                        v.as_i64()
-                            .ok_or_else(|| Error::InvalidSave(format!("bad 开关: {v:?}")))?,
-                    )
-                    .ok_or_else(|| Error::InvalidSave(format!("bad 开关: {v:?}")))?;
-                }
+                if let Some(v) = find(props, "开关") { *switch_state = SwitchState::from_i64(v.as_i64().ok_or_else(|| Error::InvalidSave(format!("bad 开关: {v:?}")))?).ok_or_else(|| Error::InvalidSave(format!("bad 开关: {v:?}")))?; }
             }
-            Self::TFlipflop(Levels {
-                high_level,
-                low_level,
-            }) => {
-                if let Some(v) = find(props, "高电平") {
-                    *high_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "低电平") {
-                    *low_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?;
-                }
+            Self::TFlipflop(Levels { high_level, low_level }) => {
+                if let Some(v) = find(props, "高电平") { *high_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?; }
+                if let Some(v) = find(props, "低电平") { *low_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?; }
             }
-            Self::Transistor(ParamsGainIsPnpMaxPower {
-                is_pnp,
-                gain,
-                max_power,
-            }) => {
-                if let Some(v) = find(props, "PNP") {
-                    *is_pnp = v
-                        .as_bool()
-                        .or_else(|| v.as_i64().map(|n| n != 0))
-                        .ok_or_else(|| Error::InvalidSave(format!("bad PNP: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "放大系数") {
-                    *gain = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 放大系数: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "最大功率") {
-                    *max_power = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 最大功率: {v:?}")))?;
-                }
+            Self::Transistor(ParamsGainIsPnpMaxPower { is_pnp, gain, max_power }) => {
+                if let Some(v) = find(props, "PNP") { *is_pnp = v.as_bool().or_else(|| v.as_i64().map(|n| n != 0)).ok_or_else(|| Error::InvalidSave(format!("bad PNP: {v:?}")))?; }
+                if let Some(v) = find(props, "放大系数") { *gain = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 放大系数: {v:?}")))?; }
+                if let Some(v) = find(props, "最大功率") { *max_power = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 最大功率: {v:?}")))?; }
             }
-            Self::XnorGate(Levels {
-                high_level,
-                low_level,
-            }) => {
-                if let Some(v) = find(props, "高电平") {
-                    *high_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "低电平") {
-                    *low_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?;
-                }
+            Self::XnorGate(Levels { high_level, low_level }) => {
+                if let Some(v) = find(props, "高电平") { *high_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?; }
+                if let Some(v) = find(props, "低电平") { *low_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?; }
             }
-            Self::XorGate(Levels {
-                high_level,
-                low_level,
-            }) => {
-                if let Some(v) = find(props, "高电平") {
-                    *high_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "低电平") {
-                    *low_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?;
-                }
+            Self::XorGate(Levels { high_level, low_level }) => {
+                if let Some(v) = find(props, "高电平") { *high_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?; }
+                if let Some(v) = find(props, "低电平") { *low_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?; }
             }
-            Self::YesGate(Levels {
-                high_level,
-                low_level,
-            }) => {
-                if let Some(v) = find(props, "高电平") {
-                    *high_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?;
-                }
-                if let Some(v) = find(props, "低电平") {
-                    *low_level = v
-                        .as_f64()
-                        .ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?;
-                }
+            Self::YesGate(Levels { high_level, low_level }) => {
+                if let Some(v) = find(props, "高电平") { *high_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 高电平: {v:?}")))?; }
+                if let Some(v) = find(props, "低电平") { *low_level = v.as_f64().ok_or_else(|| Error::InvalidSave(format!("bad 低电平: {v:?}")))?; }
             }
             // Elements whose properties are entirely constant.
             _ => {}
