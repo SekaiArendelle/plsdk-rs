@@ -313,9 +313,22 @@ Rules:
 
 ### Stage 3 — Python bindings
 
-`pyo3` bindings in a separate `pyo3` crate built with `maturin`, exposing a Pythonic
-surface (`CircuitExperiment`, element classes, `Client`) that mirrors the reference
-library closely enough to port user scripts, while keeping the Rust ownership model
-visible where it matters (experiments are values, wires are created through the
-experiment). The bindings must not embed credentials and must not add network calls at
-import time.
+CPython bindings are a `ctypes` wrapper over the Stage 2 C ABI (`python/plsdk/`), not a
+PyO3 extension. Rationale: the C ABI already exists for other consumers, so the Python
+layer adds one language instead of a third build chain, and it is testable with
+`cargo build --release` plus `pytest`. The performance cost is irrelevant for the
+serialisation-shaped calls this SDK exposes.
+
+Surface:
+
+- `Experiment` — handle wrapper with `add_element`, `add_wire`, `remove_element`,
+  `element_count`, `wire_count`, `subject`, `save`, `load`, and context-manager support;
+- `plsdk.elements` — generated factory functions (one per ModelID) returning the .plsav
+  element dictionaries, so Python callers never hand-write `Properties` keys;
+- `PlsdkError` — raised for any non-zero status, carrying the C ABI's thread-local message.
+
+Rules: no credentials embedded, no network calls at import time, and every handle is
+freed exactly once (`close`, context manager, or `__del__`).
+
+If GIL-bound call volume ever justifies it, a PyO3 crate can replace this layer without
+touching the Rust core; the C ABI is the stable boundary either way.

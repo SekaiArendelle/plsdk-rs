@@ -45,14 +45,23 @@ commit. Long gpt runs are tracked as background jobs and picked up from their no
 
 ## Phase 3 — C ABI
 
-- [ ] `capi` module: opaque handles, status codes, last-error, JSON element construction.
-- [ ] `cbindgen` header committed; `cdylib` + `staticlib` crate types.
-- [ ] C smoke test compiled from the committed header.
+- [x] `capi` module: opaque handles, status codes, thread-local last-error, JSON element
+      construction, wire creation, save/load, panic containment, and length-prefixed
+      owned strings so a caller cannot corrupt the free path.
+- [x] `include/plsdk.h` committed (hand-written, no cbindgen dependency); `cdylib` +
+      `staticlib` crate types verified by `cargo build --release`.
+- [x] Boundary tests in `tests/c_api.rs` (11 cases: null pointers, invalid UTF-8, malformed
+      JSON, unknown ModelID, invalid pin/colour, duplicates, I/O failure, error clearing,
+      subject outliving its handle).
+- [ ] A C smoke program compiled against the header (needs a C toolchain; not available in
+      this environment, so the header is validated by matching the Rust signatures).
 
 ## Phase 4 — Python bindings
 
-- [ ] `pyo3` + `maturin` bindings mirroring the reference API.
-- [ ] Python-level tests; no credentials embedded, no network at import time.
+- [ ] `ctypes` bindings over the C ABI (`python/plsdk`), with generated per-element factory
+      functions and a `PlsdkError` carrying the C ABI message.
+- [ ] Python-level pytest coverage; no credentials embedded, no network at import time.
+- [ ] PyO3 variant (deferred: the ctypes layer is sufficient and avoids a third build chain).
 
 ## Deferred (documented, not implemented)
 

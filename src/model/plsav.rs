@@ -273,55 +273,7 @@ fn current_time_millis() -> i64 {
 fn status_json(experiment: &CircuitExperiment) -> Json {
     let elements = experiment
         .elements()
-        .map(|(_, element)| {
-            let properties = property_object(element.properties());
-            let statistics = property_object(element.statistics());
-            Json::Object(vec![
-                (
-                    "ModelID".to_owned(),
-                    Json::Str(element.model_id().to_owned()),
-                ),
-                (
-                    "Identifier".to_owned(),
-                    Json::Str(element.meta.identifier.clone()),
-                ),
-                ("IsBroken".to_owned(), Json::Bool(false)),
-                ("IsLocked".to_owned(), Json::Bool(false)),
-                ("Properties".to_owned(), properties),
-                ("Statistics".to_owned(), statistics),
-                (
-                    "Position".to_owned(),
-                    Json::Str(element.meta.position.to_plsav_string()),
-                ),
-                (
-                    "Rotation".to_owned(),
-                    Json::Str(element.meta.rotation.to_plsav_string()),
-                ),
-                ("DiagramCached".to_owned(), Json::Bool(false)),
-                ("DiagramPosition".to_owned(), {
-                    // The Python element classes emit either three or four
-                    // components; only the switch models include "Z".
-                    let mut fields = vec![
-                        ("X".to_owned(), Json::Int(0)),
-                        ("Y".to_owned(), Json::Int(0)),
-                    ];
-                    if element.kind.diagram_has_z() {
-                        fields.push(("Z".to_owned(), Json::Int(0)));
-                    }
-                    fields.push(("Magnitude".to_owned(), Json::Int(0)));
-                    Json::Object(fields)
-                }),
-                ("DiagramRotation".to_owned(), Json::Int(0)),
-                (
-                    "Label".to_owned(),
-                    element
-                        .meta
-                        .label
-                        .as_ref()
-                        .map_or(Json::Null, |label| Json::Str(label.clone())),
-                ),
-            ])
-        })
+        .map(|(_, element)| element_to_json(element))
         .collect();
 
     let wires = experiment
@@ -352,6 +304,61 @@ fn status_json(experiment: &CircuitExperiment) -> Json {
         ("SimulationSpeed".to_owned(), Json::Float(1.0)),
         ("Elements".to_owned(), Json::Array(elements)),
         ("Wires".to_owned(), Json::Array(wires)),
+    ])
+}
+
+/// Converts an element to its ordered `.plsav` element JSON representation.
+///
+/// The returned value contains the same fields and Python-compatible JSON values
+/// used in `Experiment.StatusSave.Elements` by [`SaveFile::to_json`].
+#[must_use]
+pub fn element_to_json(element: &Element) -> Json {
+    let properties = property_object(element.properties());
+    let statistics = property_object(element.statistics());
+    Json::Object(vec![
+        (
+            "ModelID".to_owned(),
+            Json::Str(element.model_id().to_owned()),
+        ),
+        (
+            "Identifier".to_owned(),
+            Json::Str(element.meta.identifier.clone()),
+        ),
+        ("IsBroken".to_owned(), Json::Bool(false)),
+        ("IsLocked".to_owned(), Json::Bool(false)),
+        ("Properties".to_owned(), properties),
+        ("Statistics".to_owned(), statistics),
+        (
+            "Position".to_owned(),
+            Json::Str(element.meta.position.to_plsav_string()),
+        ),
+        (
+            "Rotation".to_owned(),
+            Json::Str(element.meta.rotation.to_plsav_string()),
+        ),
+        ("DiagramCached".to_owned(), Json::Bool(false)),
+        ("DiagramPosition".to_owned(), {
+            // The Python element classes emit either three or four
+            // components; only the switch models include "Z".
+            let mut fields = vec![
+                ("X".to_owned(), Json::Int(0)),
+                ("Y".to_owned(), Json::Int(0)),
+            ];
+            if element.kind.diagram_has_z() {
+                fields.push(("Z".to_owned(), Json::Int(0)));
+            }
+            fields.push(("Magnitude".to_owned(), Json::Int(0)));
+            Json::Object(fields)
+        }),
+        ("DiagramRotation".to_owned(), Json::Int(0)),
+        (
+            "Label".to_owned(),
+            element
+                .meta
+                .label
+                .as_ref()
+                .map_or(Json::Null, |label| Json::Str(label.clone())),
+        ),
     ])
 }
 
@@ -465,7 +472,7 @@ fn parse_status(value: &Json) -> Result<CircuitExperiment, Error> {
     let element_values = array(elements_value, "StatusSave.Elements")?;
     let mut experiment = CircuitExperiment::new();
     for element_value in element_values {
-        let element = parse_element(element_value)?;
+        let element = element_from_json(element_value)?;
         experiment.add_element(element)?;
     }
 
@@ -476,7 +483,11 @@ fn parse_status(value: &Json) -> Result<CircuitExperiment, Error> {
     Ok(experiment)
 }
 
-fn parse_element(value: &Json) -> Result<Element, Error> {
+/// Parses one `.plsav` element JSON value into a model element.
+///
+/// Unknown model identifiers and malformed element fields are returned as
+/// [`Error`] values rather than being silently ignored.
+pub fn element_from_json(value: &Json) -> Result<Element, Error> {
     let model_id = string(required(value, "ModelID", "element")?, "element.ModelID")?;
     let mut kind = ElementKind::default_for(model_id)
         .ok_or_else(|| Error::UnknownModelId(model_id.to_owned()))?;
