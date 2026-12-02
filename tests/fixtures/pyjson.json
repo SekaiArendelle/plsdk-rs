@@ -1,0 +1,54 @@
+[
+  {
+    "value": {},
+    "python_json": "{}"
+  },
+  {
+    "value": {
+      "a": 1,
+      "b": 1.0,
+      "c": -0.0,
+      "d": 1e-07,
+      "e": 1.2345678901234568e+16
+    },
+    "python_json": "{\"a\": 1, \"b\": 1.0, \"c\": -0.0, \"d\": 1e-07, \"e\": 1.2345678901234568e+16}"
+  },
+  {
+    "value": {
+      "\u4e2d\u6587": "\u503c",
+      "emoji": "\ud83d\ude00",
+      "esc": "line\n\ttab\"quote\\slash\u0001ctl"
+    },
+    "python_json": "{\"\\u4e2d\\u6587\": \"\\u503c\", \"emoji\": \"\\ud83d\\ude00\", \"esc\": \"line\\n\\ttab\\\"quote\\\\slash\\u0001ctl\"}"
+  },
+  {
+    "value": {
+      "nested": {
+        "arr": [
+          null,
+          true,
+          false,
+          1,
+          2.5,
+          "s"
+        ],
+        "empty": []
+      }
+    },
+    "python_json": "{\"nested\": {\"arr\": [null, true, false, 1, 2.5, \"s\"], \"empty\": []}}"
+  },
+  {
+    "value": "top-level string with \u4e2d\u6587 and \"quotes\"",
+    "python_json": "\"top-level string with \\u4e2d\\u6587 and \\\"quotes\\\"\""
+  },
+  {
+    "value": [
+      1,
+      2.5,
+      -0.0,
+      1e+16,
+      1e-05
+    ],
+    "python_json": "[1, 2.5, -0.0, 1e+16, 1e-05]"
+  }
+]

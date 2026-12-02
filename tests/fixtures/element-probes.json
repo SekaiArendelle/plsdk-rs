@@ -1,0 +1,4530 @@
+{
+  "elements": {
+    "Accelerometer": {
+      "model_id": "Accelerometer",
+      "baseline": {
+        "ModelID": "Accelerometer",
+        "Identifier": "485c2974-80d1-4911-bf70-af20c9e1413e",
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "量程": 2,
+          "输出阻抗": 10000,
+          "偏移": 0.75,
+          "响应系数": 0.2290000021457672,
+          "锁定": 1
+        },
+        "Statistics": {},
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0
+        },
+        "DiagramRotation": 0,
+        "Label": null
+      },
+      "params": {
+        "ranges": {
+          "default": "2",
+          "perturbed": "5",
+          "changes": {
+            "Properties.量程": [
+              "2",
+              "5"
+            ]
+          }
+        },
+        "shifting": {
+          "default": "0.75",
+          "perturbed": "1.525",
+          "changes": {
+            "Properties.偏移": [
+              "0.75",
+              "1.525"
+            ]
+          }
+        },
+        "response_factor": {
+          "default": "0.2290000021457672",
+          "perturbed": "0.6393",
+          "changes": {
+            "Properties.响应系数": [
+              "0.2290000021457672",
+              "0.6393"
+            ]
+          }
+        },
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "AirSwitch": {
+      "model_id": "Air Switch",
+      "baseline": {
+        "ModelID": "Air Switch",
+        "Identifier": "66bde4fc-e4b2-41be-94ab-97d7c30a0b98",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "开关": 0,
+          "额定电流": 10.0,
+          "锁定": 1
+        },
+        "Statistics": {},
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        },
+        "switch_state": {
+          "default": "<SwitchState.OFF: 0>",
+          "perturbed": "<SwitchState.ON: 1>",
+          "changes": {
+            "Properties.开关": [
+              "0",
+              "1"
+            ]
+          }
+        }
+      }
+    },
+    "AnalogJoystick": {
+      "model_id": "Analog Joystick",
+      "baseline": {
+        "ModelID": "Analog Joystick",
+        "Identifier": "66517202-48de-4ea7-b577-3726af8b03b0",
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "额定电阻": 10000,
+          "锁定": 1
+        },
+        "Statistics": {},
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0
+        },
+        "DiagramRotation": 0,
+        "Label": null
+      },
+      "params": {
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "AndGate": {
+      "model_id": "And Gate",
+      "baseline": {
+        "ModelID": "And Gate",
+        "Identifier": "150a62fa-f70c-451c-8aab-55fe20e405ac",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "高电平": 3,
+          "低电平": 0,
+          "最大电流": 0.1,
+          "锁定": 1
+        },
+        "Statistics": {},
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "high_level": {
+          "default": "3",
+          "perturbed": "6",
+          "changes": {
+            "Properties.高电平": [
+              "3",
+              "6"
+            ]
+          }
+        },
+        "low_level": {
+          "default": "0",
+          "perturbed": "3",
+          "changes": {
+            "Properties.低电平": [
+              "0",
+              "3"
+            ]
+          }
+        },
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "AttitudeSensor": {
+      "model_id": "Attitude Sensor",
+      "baseline": {
+        "ModelID": "Attitude Sensor",
+        "Identifier": "254b88c4-d0cc-4cd6-b193-9ca494131f4b",
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "量程": 180,
+          "输出阻抗": 10000,
+          "偏移": 2.5,
+          "响应系数": 0.0125,
+          "锁定": 1
+        },
+        "Statistics": {},
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0
+        },
+        "DiagramRotation": 0,
+        "Label": null
+      },
+      "params": {
+        "ranges": {
+          "default": "180",
+          "perturbed": "183",
+          "changes": {
+            "Properties.量程": [
+              "180",
+              "183"
+            ]
+          }
+        },
+        "shifting": {
+          "default": "2.5",
+          "perturbed": "4.5",
+          "changes": {
+            "Properties.偏移": [
+              "2.5",
+              "4.5"
+            ]
+          }
+        },
+        "response_factor": {
+          "default": "0.0125",
+          "perturbed": "0.27125",
+          "changes": {
+            "Properties.响应系数": [
+              "0.0125",
+              "0.27125"
+            ]
+          }
+        },
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "BasicCapacitor": {
+      "model_id": "Basic Capacitor",
+      "baseline": {
+        "ModelID": "Basic Capacitor",
+        "Identifier": "a0d18c4d-7226-462b-a500-b639e6019ee0",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "耐压": 16,
+          "电容": 1e-06,
+          "内阻": 5,
+          "理想模式": 0,
+          "锁定": 1
+        },
+        "Statistics": {},
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "peak_voltage": {
+          "default": "16",
+          "perturbed": "19",
+          "changes": {
+            "Properties.耐压": [
+              "16",
+              "19"
+            ]
+          }
+        },
+        "capacitance": {
+          "default": "1e-06",
+          "perturbed": "0.250002",
+          "changes": {
+            "Properties.电容": [
+              "1e-06",
+              "0.250002"
+            ]
+          }
+        },
+        "internal_resistance": {
+          "default": "5",
+          "perturbed": "8",
+          "changes": {
+            "Properties.内阻": [
+              "5",
+              "8"
+            ]
+          }
+        },
+        "is_ideal": {
+          "default": "False",
+          "perturbed": "True",
+          "changes": {
+            "Properties.理想模式": [
+              "0",
+              "1"
+            ]
+          }
+        },
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "BasicDiode": {
+      "model_id": "Basic Diode",
+      "baseline": {
+        "ModelID": "Basic Diode",
+        "Identifier": "eb45922d-e176-437a-8bf1-7febf2c89732",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "击穿电压": 0.0,
+          "前向压降": 0.6,
+          "额定电流": 1.0,
+          "工作电压": 3.0,
+          "锁定": 1
+        },
+        "Statistics": {
+          "电流": 0.0,
+          "电压": 0.0,
+          "功率": 0.0
+        },
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "BasicInductor": {
+      "model_id": "Basic Inductor",
+      "baseline": {
+        "ModelID": "Basic Inductor",
+        "Identifier": "c3794907-dd6b-4987-95bd-a2bb2f3a9f47",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "额定电流": 1,
+          "电感": 0.05,
+          "内阻": 1,
+          "锁定": 1,
+          "理想模式": 0
+        },
+        "Statistics": {
+          "电流": 0.0,
+          "功率": 0.0,
+          "电压": 0.0
+        },
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "rated_current": {
+          "default": "1",
+          "perturbed": "4",
+          "changes": {
+            "Properties.额定电流": [
+              "1",
+              "4"
+            ]
+          }
+        },
+        "inductance": {
+          "default": "0.05",
+          "perturbed": "0.335",
+          "changes": {
+            "Properties.电感": [
+              "0.05",
+              "0.335"
+            ]
+          }
+        },
+        "internal_resistance": {
+          "default": "1",
+          "perturbed": "4",
+          "changes": {
+            "Properties.内阻": [
+              "1",
+              "4"
+            ]
+          }
+        },
+        "is_ideal": {
+          "default": "False",
+          "perturbed": "True",
+          "changes": {
+            "Properties.理想模式": [
+              "0",
+              "1"
+            ]
+          }
+        },
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "BatterySource": {
+      "model_id": "Battery Source",
+      "baseline": {
+        "ModelID": "Battery Source",
+        "Identifier": "cd3f69aa-0657-4a6e-bf80-b6052f02a726",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "最大功率": 16.2,
+          "电压": 1.5,
+          "内阻": 0,
+          "锁定": 1
+        },
+        "Statistics": {
+          "电流": 0,
+          "功率": 0,
+          "电压": 0
+        },
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "voltage": {
+          "default": "1.5",
+          "perturbed": "2.8",
+          "changes": {
+            "Properties.电压": [
+              "1.5",
+              "2.8"
+            ]
+          }
+        },
+        "internal_resistance": {
+          "default": "0",
+          "perturbed": "3",
+          "changes": {
+            "Properties.内阻": [
+              "0",
+              "3"
+            ]
+          }
+        },
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "Buzzer": {
+      "model_id": "Buzzer",
+      "baseline": {
+        "ModelID": "Buzzer",
+        "Identifier": "5b2ff770-4cc1-4d2e-8394-1113c61a7d0e",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "额定电压": 3.0,
+          "额定功率": 0.3,
+          "锁定": 1
+        },
+        "Statistics": {
+          "瞬间功率": 0.0,
+          "瞬间电流": 0.0,
+          "瞬间电压": 0.0,
+          "功率": 0.0,
+          "电压": 0.0,
+          "电流": 0.0
+        },
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "ColorLightEmittingDiode": {
+      "model_id": "Color Light-Emitting Diode",
+      "baseline": {
+        "ModelID": "Color Light-Emitting Diode",
+        "Identifier": "d1774ced-4916-4440-b739-780ed5ec0cc4",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "反向耐压": 6.0,
+          "击穿电压": 0.0,
+          "前向压降": 2.1024259,
+          "工作电流": 0.01,
+          "工作电压": 3.0,
+          "锁定": 1
+        },
+        "Statistics": {
+          "电流1": 0.0,
+          "电压1": 0.0,
+          "功率1": 0.0,
+          "亮度1": 0.0,
+          "电流2": 0.0,
+          "电压2": 0.0,
+          "功率2": 0.0,
+          "亮度2": 0.0,
+          "电流3": 0.0,
+          "电压3": 0.0,
+          "功率3": 0.0,
+          "亮度3": 0.0
+        },
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "Comparator": {
+      "model_id": "Comparator",
+      "baseline": {
+        "ModelID": "Comparator",
+        "Identifier": "d7531ae9-fb75-463e-9103-eccce45cce78",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "高电平": 3.0,
+          "低电平": 0.0,
+          "锁定": 1
+        },
+        "Statistics": {},
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "Counter": {
+      "model_id": "Counter",
+      "baseline": {
+        "ModelID": "Counter",
+        "Identifier": "e8a3af72-5d6c-4448-af9b-794d3acc200d",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "高电平": 3,
+          "低电平": 0,
+          "锁定": 1
+        },
+        "Statistics": {},
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "high_level": {
+          "default": "3",
+          "perturbed": "6",
+          "changes": {
+            "Properties.高电平": [
+              "3",
+              "6"
+            ]
+          }
+        },
+        "low_level": {
+          "default": "0",
+          "perturbed": "3",
+          "changes": {
+            "Properties.低电平": [
+              "0",
+              "3"
+            ]
+          }
+        },
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "CurrentSource": {
+      "model_id": "Current Source",
+      "baseline": {
+        "ModelID": "Current Source",
+        "Identifier": "90a75eef-0b9a-4334-884a-40c63206b845",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "电流": 0.009999999776482582,
+          "内阻": 1000000000.0,
+          "锁定": 1
+        },
+        "Statistics": {},
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "DFlipflop": {
+      "model_id": "D Flipflop",
+      "baseline": {
+        "ModelID": "D Flipflop",
+        "Identifier": "69e6c1c1-123f-43ed-b641-fece3886f6d5",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "高电平": 3,
+          "低电平": 0,
+          "锁定": 1
+        },
+        "Statistics": {},
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "high_level": {
+          "default": "3",
+          "perturbed": "6",
+          "changes": {
+            "Properties.高电平": [
+              "3",
+              "6"
+            ]
+          }
+        },
+        "low_level": {
+          "default": "0",
+          "perturbed": "3",
+          "changes": {
+            "Properties.低电平": [
+              "0",
+              "3"
+            ]
+          }
+        },
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "DPDTSwitch": {
+      "model_id": "DPDT Switch",
+      "baseline": {
+        "ModelID": "DPDT Switch",
+        "Identifier": "ecb2fe20-185d-4e07-a74f-21c0390f79a7",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "开关": 0,
+          "锁定": 1
+        },
+        "Statistics": {},
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "switch_state": {
+          "default": "<PDTSwitchState.OFF: 0>",
+          "perturbed": "<PDTSwitchState.LEFT: 1>",
+          "changes": {
+            "Properties.开关": [
+              "0",
+              "1"
+            ]
+          }
+        },
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "DualLightEmittingDiode": {
+      "model_id": "Dual Light-Emitting Diode",
+      "baseline": {
+        "ModelID": "Dual Light-Emitting Diode",
+        "Identifier": "5352b560-6507-4cd7-9d38-3cb95cd8169c",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "反向耐压": 6.0,
+          "击穿电压": 0.0,
+          "前向压降": 2.1024259,
+          "工作电流": 0.01,
+          "工作电压": 3.0,
+          "锁定": 1
+        },
+        "Statistics": {
+          "电流1": 0.0,
+          "电压1": 0.0,
+          "功率1": 0.0,
+          "亮度1": 0.0,
+          "电流2": 0.0,
+          "电压2": 0.0,
+          "功率2": 0.0,
+          "亮度2": 0.0
+        },
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "EightBitDisplay": {
+      "model_id": "Eight Bit Display",
+      "baseline": {
+        "ModelID": "Eight Bit Display",
+        "Identifier": "0967ed01-279a-4234-960a-d68414abde7c",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "高电平": 3,
+          "低电平": 0,
+          "锁定": 1
+        },
+        "Statistics": {},
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "high_level": {
+          "default": "3",
+          "perturbed": "6",
+          "changes": {
+            "Properties.高电平": [
+              "3",
+              "6"
+            ]
+          }
+        },
+        "low_level": {
+          "default": "0",
+          "perturbed": "3",
+          "changes": {
+            "Properties.低电平": [
+              "0",
+              "3"
+            ]
+          }
+        },
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "ElectricBell": {
+      "model_id": "Electric Bell",
+      "baseline": {
+        "ModelID": "Electric Bell",
+        "Identifier": "ba549dc1-0dde-47e4-b654-5351a21ff558",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "额定电压": 3.0,
+          "额定功率": 0.3,
+          "锁定": 1
+        },
+        "Statistics": {
+          "瞬间功率": 0.0,
+          "瞬间电流": 0.0,
+          "瞬间电压": 0.0,
+          "功率": 0.0,
+          "电压": 0.0,
+          "电流": 0.0
+        },
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "ElectricFan": {
+      "model_id": "Electric Fan",
+      "baseline": {
+        "ModelID": "Electric Fan",
+        "Identifier": "8d109f94-c9d0-4d1b-8459-67502f648a22",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "额定电阻": 1.0,
+          "马达常数": 0.1,
+          "转动惯量": 0.01,
+          "电感": 5e-05,
+          "负荷扭矩": 0.01,
+          "反电动势系数": 0.001,
+          "粘性摩擦系数": 0.01,
+          "角速度": 0,
+          "锁定": 1
+        },
+        "Statistics": {
+          "瞬间功率": 0,
+          "瞬间电流": 0,
+          "瞬间电压": 0,
+          "功率": 0,
+          "电压": 0,
+          "电流": 0,
+          "摩擦扭矩": 0,
+          "角速度": 0,
+          "反电动势": 0,
+          "转速": 0,
+          "输入功率": 0,
+          "输出功率": 0
+        },
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "ElectricityMeter": {
+      "model_id": "Electricity Meter",
+      "baseline": {
+        "ModelID": "Electricity Meter",
+        "Identifier": "78cdd1e6-002f-4232-811e-fba15d3fedbf",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "示数": 0.0,
+          "额定电流": 6.0,
+          "锁定": 1
+        },
+        "Statistics": {
+          "电流": 0.0,
+          "电压": 0.0,
+          "功率": 0.0
+        },
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "FullAdder": {
+      "model_id": "Full Adder",
+      "baseline": {
+        "ModelID": "Full Adder",
+        "Identifier": "b65b9bfd-b354-462b-b5a9-a0730b99cce2",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "高电平": 3,
+          "低电平": 0,
+          "锁定": 1
+        },
+        "Statistics": {},
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "high_level": {
+          "default": "3",
+          "perturbed": "6",
+          "changes": {
+            "Properties.高电平": [
+              "3",
+              "6"
+            ]
+          }
+        },
+        "low_level": {
+          "default": "0",
+          "perturbed": "3",
+          "changes": {
+            "Properties.低电平": [
+              "0",
+              "3"
+            ]
+          }
+        },
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "FullSubtractor": {
+      "model_id": "Full Subtractor",
+      "baseline": {
+        "ModelID": "Full Subtractor",
+        "Identifier": "6f58b8c1-94ae-4e01-99d8-e6f19020de97",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "高电平": 3,
+          "低电平": 0,
+          "锁定": 1
+        },
+        "Statistics": {},
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "high_level": {
+          "default": "3",
+          "perturbed": "6",
+          "changes": {
+            "Properties.高电平": [
+              "3",
+              "6"
+            ]
+          }
+        },
+        "low_level": {
+          "default": "0",
+          "perturbed": "3",
+          "changes": {
+            "Properties.低电平": [
+              "0",
+              "3"
+            ]
+          }
+        },
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "FuseComponent": {
+      "model_id": "Fuse Component",
+      "baseline": {
+        "ModelID": "Fuse Component",
+        "Identifier": "dd23901e-4db9-456f-a02e-7a9d647d881d",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "开关": 1.0,
+          "额定电流": 0.3,
+          "熔断电流": 0.5,
+          "锁定": 1
+        },
+        "Statistics": {
+          "瞬间功率": 0.0,
+          "瞬间电流": 0.0,
+          "瞬间电压": 0.0,
+          "功率": 0.0,
+          "电压": 0.0,
+          "电流": 0.0
+        },
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "Galvanometer": {
+      "model_id": "Galvanometer",
+      "baseline": {
+        "ModelID": "Galvanometer",
+        "Identifier": "0948c892-3026-4eb1-b001-d21878903fb8",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "量程": 3.0,
+          "锁定": 1
+        },
+        "Statistics": {
+          "电流": 0.0,
+          "功率": 0.0,
+          "电压": 0.0,
+          "刻度": 0.0
+        },
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "GravitySensor": {
+      "model_id": "Gravity Sensor",
+      "baseline": {
+        "ModelID": "Gravity Sensor",
+        "Identifier": "9bec67b2-1086-413a-9dcd-58abbb72a594",
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "量程": 2,
+          "输出阻抗": 10000,
+          "偏移": 0.75,
+          "响应系数": 0.229,
+          "锁定": 1
+        },
+        "Statistics": {},
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0
+        },
+        "DiagramRotation": 0,
+        "Label": null
+      },
+      "params": {
+        "ranges": {
+          "default": "2",
+          "perturbed": "5",
+          "changes": {
+            "Properties.量程": [
+              "2",
+              "5"
+            ]
+          }
+        },
+        "shifting": {
+          "default": "0.75",
+          "perturbed": "1.525",
+          "changes": {
+            "Properties.偏移": [
+              "0.75",
+              "1.525"
+            ]
+          }
+        },
+        "response_factor": {
+          "default": "0.229",
+          "perturbed": "0.6393",
+          "changes": {
+            "Properties.响应系数": [
+              "0.229",
+              "0.6393"
+            ]
+          }
+        },
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "GroundComponent": {
+      "model_id": "Ground Component",
+      "baseline": {
+        "ModelID": "Ground Component",
+        "Identifier": "4219d309-57d0-4929-8bdd-da72e5e2fe13",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "锁定": 1
+        },
+        "Statistics": {
+          "电流": 0
+        },
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "Gyroscope": {
+      "model_id": "Gyroscope",
+      "baseline": {
+        "ModelID": "Gyroscope",
+        "Identifier": "43ad74a1-18a2-410c-ad9f-ae74d9e0d179",
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "量程": 150,
+          "输出阻抗": 10000,
+          "偏移": 2.5,
+          "响应系数": 0.0125,
+          "锁定": 1
+        },
+        "Statistics": {},
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0
+        },
+        "DiagramRotation": 0,
+        "Label": null
+      },
+      "params": {
+        "ranges": {
+          "default": "150",
+          "perturbed": "153",
+          "changes": {
+            "Properties.量程": [
+              "150",
+              "153"
+            ]
+          }
+        },
+        "shifting": {
+          "default": "2.5",
+          "perturbed": "4.5",
+          "changes": {
+            "Properties.偏移": [
+              "2.5",
+              "4.5"
+            ]
+          }
+        },
+        "response_factor": {
+          "default": "0.0125",
+          "perturbed": "0.27125",
+          "changes": {
+            "Properties.响应系数": [
+              "0.0125",
+              "0.27125"
+            ]
+          }
+        },
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "HalfAdder": {
+      "model_id": "Half Adder",
+      "baseline": {
+        "ModelID": "Half Adder",
+        "Identifier": "58cc2c98-78bf-434e-87f9-785b5e5b2653",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "高电平": 3,
+          "低电平": 0,
+          "锁定": 1
+        },
+        "Statistics": {},
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "high_level": {
+          "default": "3",
+          "perturbed": "6",
+          "changes": {
+            "Properties.高电平": [
+              "3",
+              "6"
+            ]
+          }
+        },
+        "low_level": {
+          "default": "0",
+          "perturbed": "3",
+          "changes": {
+            "Properties.低电平": [
+              "0",
+              "3"
+            ]
+          }
+        },
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "HalfSubtractor": {
+      "model_id": "Half Subtractor",
+      "baseline": {
+        "ModelID": "Half Subtractor",
+        "Identifier": "d0834d17-fcbf-43d8-8690-b7a22533c337",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "高电平": 3,
+          "低电平": 0,
+          "锁定": 1
+        },
+        "Statistics": {},
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "high_level": {
+          "default": "3",
+          "perturbed": "6",
+          "changes": {
+            "Properties.高电平": [
+              "3",
+              "6"
+            ]
+          }
+        },
+        "low_level": {
+          "default": "0",
+          "perturbed": "3",
+          "changes": {
+            "Properties.低电平": [
+              "0",
+              "3"
+            ]
+          }
+        },
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "ImpGate": {
+      "model_id": "Imp Gate",
+      "baseline": {
+        "ModelID": "Imp Gate",
+        "Identifier": "d99485bd-50c8-4bba-919f-8286457c5335",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "高电平": 3,
+          "低电平": 0,
+          "最大电流": 0.1,
+          "锁定": 1
+        },
+        "Statistics": {},
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "high_level": {
+          "default": "3",
+          "perturbed": "6",
+          "changes": {
+            "Properties.高电平": [
+              "3",
+              "6"
+            ]
+          }
+        },
+        "low_level": {
+          "default": "0",
+          "perturbed": "3",
+          "changes": {
+            "Properties.低电平": [
+              "0",
+              "3"
+            ]
+          }
+        },
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "IncandescentLamp": {
+      "model_id": "Incandescent Lamp",
+      "baseline": {
+        "ModelID": "Incandescent Lamp",
+        "Identifier": "7b4a8754-13f5-4dcc-967a-359929ca9066",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "额定电压": 3.0,
+          "额定功率": 0.85,
+          "锁定": 1
+        },
+        "Statistics": {
+          "瞬间功率": 0.0,
+          "瞬间电流": 0.0,
+          "瞬间电压": 0.0,
+          "功率": 0.0,
+          "电压": 0.0,
+          "电流": 0.0,
+          "灯泡温度": 300.0,
+          "电阻": 0.5
+        },
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "JKFlipflop": {
+      "model_id": "JK Flipflop",
+      "baseline": {
+        "ModelID": "JK Flipflop",
+        "Identifier": "d407e618-1669-4057-adc8-07e6880cfcea",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "高电平": 3,
+          "低电平": 0,
+          "锁定": 1
+        },
+        "Statistics": {},
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "high_level": {
+          "default": "3",
+          "perturbed": "6",
+          "changes": {
+            "Properties.高电平": [
+              "3",
+              "6"
+            ]
+          }
+        },
+        "low_level": {
+          "default": "0",
+          "perturbed": "3",
+          "changes": {
+            "Properties.低电平": [
+              "0",
+              "3"
+            ]
+          }
+        },
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "LightEmittingDiode": {
+      "model_id": "Light-Emitting Diode",
+      "baseline": {
+        "ModelID": "Light-Emitting Diode",
+        "Identifier": "a800848b-c979-4fea-9e01-ca13516a195b",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "反向耐压": 6.0,
+          "击穿电压": 0.0,
+          "前向压降": 2.1024259,
+          "工作电流": 0.01,
+          "工作电压": 3.0,
+          "锁定": 1
+        },
+        "Statistics": {
+          "电流1": 0.0,
+          "电压1": 0.0,
+          "功率1": 0.0,
+          "亮度1": 0.0
+        },
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "LinearAccelerometer": {
+      "model_id": "Linear Accelerometer",
+      "baseline": {
+        "ModelID": "Linear Accelerometer",
+        "Identifier": "c2a23690-cfbb-461d-8ecf-b8976b5c756c",
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "量程": 2,
+          "输出阻抗": 10000,
+          "偏移": 0.75,
+          "响应系数": 0.229,
+          "锁定": 1
+        },
+        "Statistics": {},
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0
+        },
+        "DiagramRotation": 0,
+        "Label": null
+      },
+      "params": {
+        "ranges": {
+          "default": "2",
+          "perturbed": "5",
+          "changes": {
+            "Properties.量程": [
+              "2",
+              "5"
+            ]
+          }
+        },
+        "shifting": {
+          "default": "0.75",
+          "perturbed": "1.525",
+          "changes": {
+            "Properties.偏移": [
+              "0.75",
+              "1.525"
+            ]
+          }
+        },
+        "response_factor": {
+          "default": "0.229",
+          "perturbed": "0.6393",
+          "changes": {
+            "Properties.响应系数": [
+              "0.229",
+              "0.6393"
+            ]
+          }
+        },
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "LogicInput": {
+      "model_id": "Logic Input",
+      "baseline": {
+        "ModelID": "Logic Input",
+        "Identifier": "0d15c0cc-155d-44d5-a524-ae24791ee1f4",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "高电平": 3,
+          "低电平": 0,
+          "锁定": 1,
+          "开关": 0
+        },
+        "Statistics": {
+          "电流": 0.0,
+          "电压": 0.0,
+          "功率": 0.0
+        },
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "output_status": {
+          "default": "False",
+          "perturbed": "True",
+          "changes": {
+            "Properties.开关": [
+              "0",
+              "1"
+            ]
+          }
+        },
+        "high_level": {
+          "default": "3",
+          "perturbed": "6",
+          "changes": {
+            "Properties.高电平": [
+              "3",
+              "6"
+            ]
+          }
+        },
+        "low_level": {
+          "default": "0",
+          "perturbed": "3",
+          "changes": {
+            "Properties.低电平": [
+              "0",
+              "3"
+            ]
+          }
+        },
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "LogicOutput": {
+      "model_id": "Logic Output",
+      "baseline": {
+        "ModelID": "Logic Output",
+        "Identifier": "e0d5465c-2332-4868-9241-f840fb478691",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "状态": 0.0,
+          "高电平": 3,
+          "低电平": 0,
+          "锁定": 1
+        },
+        "Statistics": {},
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "high_level": {
+          "default": "3",
+          "perturbed": "6",
+          "changes": {
+            "Properties.高电平": [
+              "3",
+              "6"
+            ]
+          }
+        },
+        "low_level": {
+          "default": "0",
+          "perturbed": "3",
+          "changes": {
+            "Properties.低电平": [
+              "0",
+              "3"
+            ]
+          }
+        },
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "MagneticFieldSensor": {
+      "model_id": "Magnetic Field Sensor",
+      "baseline": {
+        "ModelID": "Magnetic Field Sensor",
+        "Identifier": "1d1660dd-f295-4e93-a3f2-66bfe01de494",
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "量程": 0.04,
+          "输出阻抗": 10000,
+          "偏移": 3.2,
+          "响应系数": 80,
+          "锁定": 1
+        },
+        "Statistics": {},
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0
+        },
+        "DiagramRotation": 0,
+        "Label": null
+      },
+      "params": {
+        "ranges": {
+          "default": "0.04",
+          "perturbed": "0.318",
+          "changes": {
+            "Properties.量程": [
+              "0.04",
+              "0.318"
+            ]
+          }
+        },
+        "shifting": {
+          "default": "3.2",
+          "perturbed": "5.69",
+          "changes": {
+            "Properties.偏移": [
+              "3.2",
+              "5.69"
+            ]
+          }
+        },
+        "response_factor": {
+          "default": "80",
+          "perturbed": "83",
+          "changes": {
+            "Properties.响应系数": [
+              "80",
+              "83"
+            ]
+          }
+        },
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "Microammeter": {
+      "model_id": "Microammeter",
+      "baseline": {
+        "ModelID": "Microammeter",
+        "Identifier": "7af53796-e057-4173-ad4e-c331918ffa0a",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "量程": 0.1,
+          "锁定": 1
+        },
+        "Statistics": {
+          "电流": 0.0,
+          "功率": 0.0,
+          "电压": 0.0,
+          "刻度": 0.0
+        },
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "Multimeter": {
+      "model_id": "Multimeter",
+      "baseline": {
+        "ModelID": "Multimeter",
+        "Identifier": "54ddb62d-edb5-426c-89f5-46f822f30369",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "状态": 0.0,
+          "锁定": 1
+        },
+        "Statistics": {
+          "瞬间功率": 0.0,
+          "瞬间电流": 0.0,
+          "瞬间电压": 0.0,
+          "功率": 0.0,
+          "电压": 0.0,
+          "电流": 0.0
+        },
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "Multiplier": {
+      "model_id": "Multiplier",
+      "baseline": {
+        "ModelID": "Multiplier",
+        "Identifier": "34776c50-a0cb-401e-b2ae-1c8915076211",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "高电平": 3,
+          "低电平": 0,
+          "锁定": 1
+        },
+        "Statistics": {},
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "high_level": {
+          "default": "3",
+          "perturbed": "6",
+          "changes": {
+            "Properties.高电平": [
+              "3",
+              "6"
+            ]
+          }
+        },
+        "low_level": {
+          "default": "0",
+          "perturbed": "3",
+          "changes": {
+            "Properties.低电平": [
+              "0",
+              "3"
+            ]
+          }
+        },
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "MusicalBox": {
+      "model_id": "Musical Box",
+      "baseline": {
+        "ModelID": "Musical Box",
+        "Identifier": "fdfadb96-1bdb-4d77-bad5-7b0b9c1b06c9",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "额定电压": 3.0,
+          "额定功率": 0.3,
+          "锁定": 1
+        },
+        "Statistics": {
+          "瞬间功率": 0.0,
+          "瞬间电流": 0.0,
+          "瞬间电压": 0.0,
+          "功率": 0.0,
+          "电压": 0.0,
+          "电流": 0.0
+        },
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "MutualInductor": {
+      "model_id": "Mutual Inductor",
+      "baseline": {
+        "ModelID": "Mutual Inductor",
+        "Identifier": "3fad133c-57c6-4128-937b-87a53d0d8d1a",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "电感1": 4.0,
+          "电感2": 1.0,
+          "耦合系数": 1.0,
+          "锁定": 1
+        },
+        "Statistics": {
+          "电流1": 0.0,
+          "电压1": 0.0,
+          "功率1": 0.0,
+          "电流2": 0.0,
+          "电压2": 0.0,
+          "功率2": 0.0
+        },
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "N_MOSFET": {
+      "model_id": "N-MOSFET",
+      "baseline": {
+        "ModelID": "N-MOSFET",
+        "Identifier": "562ffc5b-259b-4856-903c-80b9265030b5",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "PNP": 1.0,
+          "放大系数": 0.027,
+          "阈值电压": 1.5,
+          "最大功率": 1000,
+          "锁定": 1
+        },
+        "Statistics": {
+          "电压GS": 0.0,
+          "电压": 0.0,
+          "电流": 0.0,
+          "功率": 0.0,
+          "状态": 0.0
+        },
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "beta": {
+          "default": "0.027",
+          "perturbed": "0.2959",
+          "changes": {
+            "Properties.放大系数": [
+              "0.027",
+              "0.2959"
+            ]
+          }
+        },
+        "threshold": {
+          "default": "1.5",
+          "perturbed": "2.8",
+          "changes": {
+            "Properties.阈值电压": [
+              "1.5",
+              "2.8"
+            ]
+          }
+        },
+        "max_power": {
+          "default": "1000",
+          "perturbed": "1003",
+          "changes": {
+            "Properties.最大功率": [
+              "1000",
+              "1003"
+            ]
+          }
+        },
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "NandGate": {
+      "model_id": "Nand Gate",
+      "baseline": {
+        "ModelID": "Nand Gate",
+        "Identifier": "13cd9573-ce59-463d-b5ea-6e6a1ba4f606",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "高电平": 3,
+          "低电平": 0,
+          "最大电流": 0.1,
+          "锁定": 1
+        },
+        "Statistics": {},
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "high_level": {
+          "default": "3",
+          "perturbed": "6",
+          "changes": {
+            "Properties.高电平": [
+              "3",
+              "6"
+            ]
+          }
+        },
+        "low_level": {
+          "default": "0",
+          "perturbed": "3",
+          "changes": {
+            "Properties.低电平": [
+              "0",
+              "3"
+            ]
+          }
+        },
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "NE555": {
+      "model_id": "555 Timer",
+      "baseline": {
+        "ModelID": "555 Timer",
+        "Identifier": "db5e8638-6a0e-4b4e-ad43-5f68a7a7d968",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "高电平": 3.0,
+          "低电平": 0.0,
+          "锁定": 1
+        },
+        "Statistics": {
+          "供电": 10,
+          "放电": 0.0,
+          "阈值": 4,
+          "控制": 6.666666666666667,
+          "触发": 4,
+          "输出": 0,
+          "重设": 10,
+          "接地": 0
+        },
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "NimpGate": {
+      "model_id": "Nimp Gate",
+      "baseline": {
+        "ModelID": "Nimp Gate",
+        "Identifier": "ccdafd9c-f36b-4226-bdc2-3a66780c02f0",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "高电平": 3,
+          "低电平": 0,
+          "最大电流": 0.1,
+          "锁定": 1
+        },
+        "Statistics": {},
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "high_level": {
+          "default": "3",
+          "perturbed": "6",
+          "changes": {
+            "Properties.高电平": [
+              "3",
+              "6"
+            ]
+          }
+        },
+        "low_level": {
+          "default": "0",
+          "perturbed": "3",
+          "changes": {
+            "Properties.低电平": [
+              "0",
+              "3"
+            ]
+          }
+        },
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "NoGate": {
+      "model_id": "No Gate",
+      "baseline": {
+        "ModelID": "No Gate",
+        "Identifier": "e790b854-2bf1-4751-9df5-91f40f471eb0",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "高电平": 3,
+          "低电平": 0,
+          "最大电流": 0.1,
+          "锁定": 1
+        },
+        "Statistics": {},
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "high_level": {
+          "default": "3",
+          "perturbed": "6",
+          "changes": {
+            "Properties.高电平": [
+              "3",
+              "6"
+            ]
+          }
+        },
+        "low_level": {
+          "default": "0",
+          "perturbed": "3",
+          "changes": {
+            "Properties.低电平": [
+              "0",
+              "3"
+            ]
+          }
+        },
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "NorGate": {
+      "model_id": "Nor Gate",
+      "baseline": {
+        "ModelID": "Nor Gate",
+        "Identifier": "c6e1124b-966d-44ba-8ab6-f64152c31b10",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "高电平": 3,
+          "低电平": 0,
+          "最大电流": 0.1,
+          "锁定": 1
+        },
+        "Statistics": {},
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "high_level": {
+          "default": "3",
+          "perturbed": "6",
+          "changes": {
+            "Properties.高电平": [
+              "3",
+              "6"
+            ]
+          }
+        },
+        "low_level": {
+          "default": "0",
+          "perturbed": "3",
+          "changes": {
+            "Properties.低电平": [
+              "0",
+              "3"
+            ]
+          }
+        },
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "OperationalAmplifier": {
+      "model_id": "Operational Amplifier",
+      "baseline": {
+        "ModelID": "Operational Amplifier",
+        "Identifier": "05f3af29-1250-4482-b306-34cd2cfcc5d7",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "增益系数": 10000000,
+          "最大电压": 1000,
+          "最小电压": -1000,
+          "锁定": 1
+        },
+        "Statistics": {
+          "电压-": 0,
+          "电压+": 0,
+          "输出电压": 0,
+          "输出电流": 0,
+          "输出功率": 0
+        },
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "gain": {
+          "default": "10000000",
+          "perturbed": "10000003",
+          "changes": {
+            "Properties.增益系数": [
+              "10000000",
+              "10000003"
+            ]
+          }
+        },
+        "max_voltage": {
+          "default": "1000",
+          "perturbed": "1003",
+          "changes": {
+            "Properties.最大电压": [
+              "1000",
+              "1003"
+            ]
+          }
+        },
+        "min_voltage": {
+          "default": "-1000",
+          "perturbed": "-997",
+          "changes": {
+            "Properties.最小电压": [
+              "-1000",
+              "-997"
+            ]
+          }
+        },
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "OrGate": {
+      "model_id": "Or Gate",
+      "baseline": {
+        "ModelID": "Or Gate",
+        "Identifier": "fa429e17-5763-4292-88ae-ee9f2298bf95",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "高电平": 3,
+          "低电平": 0,
+          "最大电流": 0.1,
+          "锁定": 1
+        },
+        "Statistics": {},
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "high_level": {
+          "default": "3",
+          "perturbed": "6",
+          "changes": {
+            "Properties.高电平": [
+              "3",
+              "6"
+            ]
+          }
+        },
+        "low_level": {
+          "default": "0",
+          "perturbed": "3",
+          "changes": {
+            "Properties.低电平": [
+              "0",
+              "3"
+            ]
+          }
+        },
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "P_MOSFET": {
+      "model_id": "P-MOSFET",
+      "baseline": {
+        "ModelID": "P-MOSFET",
+        "Identifier": "1004d67c-ac57-4ebd-9d87-10ff2c5e98cb",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "PNP": 1.0,
+          "放大系数": 0.027,
+          "阈值电压": 1.5,
+          "最大功率": 100.0,
+          "锁定": 1
+        },
+        "Statistics": {
+          "电压GS": 0.0,
+          "电压": 0.0,
+          "电流": 0.0,
+          "功率": 0.0,
+          "状态": 1.0
+        },
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "Photodiode": {
+      "model_id": "Photodiode",
+      "baseline": {
+        "ModelID": "Photodiode",
+        "Identifier": "571da869-ea17-41d1-b4c8-024ae7311097",
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "前向压降": 0.6,
+          "击穿电压": 0,
+          "额定电流": 1,
+          "响应系数": 0.1,
+          "响应时间": 0.03,
+          "锁定": 1
+        },
+        "Statistics": {},
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0
+        },
+        "DiagramRotation": 0,
+        "Label": null
+      },
+      "params": {
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "Photoresistor": {
+      "model_id": "Photoresistor",
+      "baseline": {
+        "ModelID": "Photoresistor",
+        "Identifier": "3b03b82b-ecb5-49db-9527-c16be28a9ed5",
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "亮电阻": 10000,
+          "暗电阻": 1000000,
+          "响应时间": 0.03,
+          "最大电压": 150,
+          "响应系数": 0.6,
+          "锁定": 1
+        },
+        "Statistics": {},
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0
+        },
+        "DiagramRotation": 0,
+        "Label": null
+      },
+      "params": {
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "ProximitySensor": {
+      "model_id": "Proximity Sensor",
+      "baseline": {
+        "ModelID": "Proximity Sensor",
+        "Identifier": "2bcaf374-5efb-4ff2-b915-d8e3d4bb32c1",
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "高电平": 3,
+          "低电平": 0,
+          "输出阻抗": 10000,
+          "锁定": 1
+        },
+        "Statistics": {},
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0
+        },
+        "DiagramRotation": 0,
+        "Label": null
+      },
+      "params": {
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "PulseSource": {
+      "model_id": "Pulse Source",
+      "baseline": {
+        "ModelID": "Pulse Source",
+        "Identifier": "86761e2d-d91b-4bc2-9117-172586404572",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "电压": 3.0,
+          "内阻": 0.5,
+          "频率": 20000.0,
+          "偏移": 0.0,
+          "占空比": 0.5,
+          "锁定": 1
+        },
+        "Statistics": {
+          "电流": 0.0,
+          "功率": 0.0,
+          "电压": -3.0
+        },
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "PushSwitch": {
+      "model_id": "Push Switch",
+      "baseline": {
+        "ModelID": "Push Switch",
+        "Identifier": "f68b8a9d-9126-413c-8ca5-cde372a8b8c8",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "开关": 0.0,
+          "默认开关": 0.0,
+          "锁定": 1
+        },
+        "Statistics": {
+          "电流": 0.0
+        },
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "RandomGenerator": {
+      "model_id": "Random Generator",
+      "baseline": {
+        "ModelID": "Random Generator",
+        "Identifier": "4ab0e24f-3c7a-4645-bb40-29a7ac165b07",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "高电平": 3,
+          "低电平": 0,
+          "锁定": 1
+        },
+        "Statistics": {},
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "high_level": {
+          "default": "3",
+          "perturbed": "6",
+          "changes": {
+            "Properties.高电平": [
+              "3",
+              "6"
+            ]
+          }
+        },
+        "low_level": {
+          "default": "0",
+          "perturbed": "3",
+          "changes": {
+            "Properties.低电平": [
+              "0",
+              "3"
+            ]
+          }
+        },
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "RealTFlipflop": {
+      "model_id": "Real-T Flipflop",
+      "baseline": {
+        "ModelID": "Real-T Flipflop",
+        "Identifier": "447e0525-c122-4e73-b610-fc4f0b27caf0",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "高电平": 3,
+          "低电平": 0,
+          "锁定": 1
+        },
+        "Statistics": {},
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "high_level": {
+          "default": "3",
+          "perturbed": "6",
+          "changes": {
+            "Properties.高电平": [
+              "3",
+              "6"
+            ]
+          }
+        },
+        "low_level": {
+          "default": "0",
+          "perturbed": "3",
+          "changes": {
+            "Properties.低电平": [
+              "0",
+              "3"
+            ]
+          }
+        },
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "Rectifier": {
+      "model_id": "Rectifier",
+      "baseline": {
+        "ModelID": "Rectifier",
+        "Identifier": "a251989e-e247-4540-97e7-d9c9ec3a90c7",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "前向压降": 0.8,
+          "额定电流": 1.0,
+          "锁定": 1
+        },
+        "Statistics": {
+          "电流": 0.0
+        },
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "RelayComponent": {
+      "model_id": "Relay Component",
+      "baseline": {
+        "ModelID": "Relay Component",
+        "Identifier": "23cb969d-cf1b-48d1-8346-0fbdf8dd0ec2",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "开关": 0.0,
+          "线圈电感": 0.2,
+          "线圈电阻": 20,
+          "接通电流": 0.02,
+          "额定电流": 10,
+          "锁定": 1
+        },
+        "Statistics": {},
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "pull_in_current": {
+          "default": "0.02",
+          "perturbed": "0.284",
+          "changes": {
+            "Properties.接通电流": [
+              "0.02",
+              "0.284"
+            ]
+          }
+        },
+        "rated_current": {
+          "default": "10",
+          "perturbed": "13",
+          "changes": {
+            "Properties.额定电流": [
+              "10",
+              "13"
+            ]
+          }
+        },
+        "coil_inductance": {
+          "default": "0.2",
+          "perturbed": "0.59",
+          "changes": {
+            "Properties.线圈电感": [
+              "0.2",
+              "0.59"
+            ]
+          }
+        },
+        "coil_resistance": {
+          "default": "20",
+          "perturbed": "23",
+          "changes": {
+            "Properties.线圈电阻": [
+              "20",
+              "23"
+            ]
+          }
+        },
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "ResistanceBox": {
+      "model_id": "Resistance Box",
+      "baseline": {
+        "ModelID": "Resistance Box",
+        "Identifier": "6243be3e-3772-4aa0-a6cd-0bd470915a94",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "最大电阻": 10000.0,
+          "最小电阻": 0.1,
+          "电阻": 10,
+          "锁定": 1
+        },
+        "Statistics": {
+          "瞬间功率": 0.0,
+          "瞬间电流": 0.0,
+          "瞬间电压": 0.0,
+          "功率": 0.0,
+          "电压": 0.0,
+          "电流": 0.0
+        },
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "resistance": {
+          "default": "10",
+          "perturbed": "13",
+          "changes": {
+            "Properties.电阻": [
+              "10",
+              "13"
+            ]
+          }
+        },
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "ResistanceLaw": {
+      "model_id": "Resistance Law",
+      "baseline": {
+        "ModelID": "Resistance Law",
+        "Identifier": "cdf2595a-e150-45ef-b9eb-d8b622894a47",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "电阻率": 1.0,
+          "电阻率2": 4.0,
+          "电阻率3": 1.0,
+          "最大长度": 2.0,
+          "最小长度": 0.1,
+          "长度": 1.0,
+          "最大半径": 0.01,
+          "最小半径": 0.0001,
+          "半径": 0.0005,
+          "电阻": 1.4,
+          "电阻2": 0.56,
+          "电阻3": 0.02,
+          "锁定": 1
+        },
+        "Statistics": {
+          "瞬间功率": 0.0,
+          "瞬间电流": 0.0,
+          "瞬间电压": 0.0,
+          "功率": 0.0,
+          "电压": 0.0,
+          "电流": 0.0,
+          "瞬间功率1": 0.0,
+          "瞬间电流1": 0.0,
+          "瞬间电压1": 0.0,
+          "功率1": 0.0,
+          "电压1": 0.0,
+          "电流1": 0.0,
+          "瞬间功率2": 0.0,
+          "瞬间电流2": 0.0,
+          "瞬间电压2": 0.0,
+          "功率2": 0.0,
+          "电压2": 0.0,
+          "电流2": 0.0,
+          "瞬间功率3": 0.0,
+          "瞬间电流3": 0.0,
+          "瞬间电压3": 0.0,
+          "功率3": 0.0,
+          "电压3": 0.0,
+          "电流3": 0.0
+        },
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "Resistor": {
+      "model_id": "Resistor",
+      "baseline": {
+        "ModelID": "Resistor",
+        "Identifier": "d515b557-0563-40f2-ad2d-d6205ef36f0c",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "最大电阻": 10000000.0,
+          "最小电阻": 0.1,
+          "电阻": 10,
+          "锁定": 1
+        },
+        "Statistics": {
+          "瞬间功率": 0,
+          "瞬间电流": 0,
+          "瞬间电压": 0,
+          "功率": 0,
+          "电压": 0,
+          "电流": 0
+        },
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "resistance": {
+          "default": "10",
+          "perturbed": "13",
+          "changes": {
+            "Properties.电阻": [
+              "10",
+              "13"
+            ]
+          }
+        },
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "SawtoothSource": {
+      "model_id": "Sawtooth Source",
+      "baseline": {
+        "ModelID": "Sawtooth Source",
+        "Identifier": "e231a61c-34eb-4245-a26f-f7781c4c97d6",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "电压": 3.0,
+          "内阻": 0.5,
+          "频率": 20000.0,
+          "偏移": 0.0,
+          "占空比": 0.5,
+          "锁定": 1
+        },
+        "Statistics": {
+          "电流": 0.0,
+          "功率": 0.0,
+          "电压": -3.0
+        },
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "SchmittTrigger": {
+      "model_id": "Schmitt Trigger",
+      "baseline": {
+        "ModelID": "Schmitt Trigger",
+        "Identifier": "f11ca49f-8df5-48f3-b7b9-1c1d34424b5e",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "高电平": 5.0,
+          "低电平": 1.5,
+          "反相": 0,
+          "锁定": 1
+        },
+        "Statistics": {},
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "high_level": {
+          "default": "5.0",
+          "perturbed": "8.75",
+          "changes": {
+            "Properties.低电平": [
+              "1.5",
+              "2.625"
+            ],
+            "Properties.高电平": [
+              "5.0",
+              "8.75"
+            ]
+          }
+        },
+        "inverted": {
+          "default": "False",
+          "perturbed": "True",
+          "changes": {
+            "Properties.反相": [
+              "0",
+              "1"
+            ]
+          }
+        },
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "SimpleAmmeter": {
+      "model_id": "Simple Ammeter",
+      "baseline": {
+        "ModelID": "Simple Ammeter",
+        "Identifier": "6781a27b-0c20-4ded-bf14-d6fa51baa833",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "量程": 0.007,
+          "内阻": 0.007,
+          "名义量程": 3.0,
+          "锁定": 1
+        },
+        "Statistics": {
+          "电流": 0.0,
+          "功率": 0.0,
+          "电压": 0.0,
+          "刻度": 0.0
+        },
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "SimpleSwitch": {
+      "model_id": "Simple Switch",
+      "baseline": {
+        "ModelID": "Simple Switch",
+        "Identifier": "fcf552cb-be60-4a92-9127-c645e38facb3",
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "开关": 0,
+          "锁定": 1
+        },
+        "Statistics": {},
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0,
+          "Magnitude": 0
+        },
+        "DiagramRotation": 0,
+        "Label": null
+      },
+      "params": {
+        "switch_state": {
+          "default": "<SwitchState.OFF: 0>",
+          "perturbed": "<SwitchState.ON: 1>",
+          "changes": {
+            "Properties.开关": [
+              "0",
+              "1"
+            ]
+          }
+        },
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "SimpleVoltmeter": {
+      "model_id": "Simple Voltmeter",
+      "baseline": {
+        "ModelID": "Simple Voltmeter",
+        "Identifier": "4849b5e2-e6ae-490c-bf70-877e885a3331",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "量程": 0.001,
+          "名义量程": 15.0,
+          "锁定": 1
+        },
+        "Statistics": {
+          "电流": 0.0,
+          "功率": 0.0,
+          "电压": 0.0,
+          "刻度": 0.0
+        },
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "SinewaveSource": {
+      "model_id": "Sinewave Source",
+      "baseline": {
+        "ModelID": "Sinewave Source",
+        "Identifier": "da984323-4db1-4018-b7ef-0056087ed3d9",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "电压": 3.0,
+          "内阻": 0.5,
+          "频率": 20000.0,
+          "偏移": 0.0,
+          "占空比": 0.5,
+          "锁定": 1
+        },
+        "Statistics": {
+          "电流": 0.0,
+          "功率": 0.0,
+          "电压": -3.0
+        },
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "SlideRheostat": {
+      "model_id": "Slide Rheostat",
+      "baseline": {
+        "ModelID": "Slide Rheostat",
+        "Identifier": "49d2301c-1d48-485e-aa98-5b174e61b68b",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "额定电阻": 10.0,
+          "滑块位置": 0.0,
+          "电阻1": 10,
+          "电阻2": 10.0,
+          "锁定": 1
+        },
+        "Statistics": {
+          "瞬间功率": 0.0,
+          "瞬间电流": 0.0,
+          "瞬间电压": 0.0,
+          "功率": 0.0,
+          "电压": 0.0,
+          "电流": 0.0,
+          "瞬间功率1": 0.0,
+          "瞬间电流1": 0.0,
+          "瞬间电压1": 0.0,
+          "功率1": 0.0,
+          "电压1": 0.0,
+          "电流1": 0.0
+        },
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "Solenoid": {
+      "model_id": "Solenoid",
+      "baseline": {
+        "ModelID": "Solenoid",
+        "Identifier": "60a3de91-9810-4cfe-bb70-d71d9784721d",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "插入铁芯": 1.0,
+          "内圈状态": 0.0,
+          "切割速度": 1.0,
+          "锁定": 1,
+          "线圈匝数": 100.0,
+          "线圈位置": 0.0,
+          "内线圈半径": 0.1,
+          "磁通量": 0.0
+        },
+        "Statistics": {
+          "电流-内线圈": 0.0,
+          "功率-内线圈": 0.0,
+          "电压-内线圈": 0.0,
+          "磁感应强度": 0.0,
+          "磁通量": 0.0,
+          "电压-外线圈": 0.0
+        },
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "SparkGap": {
+      "model_id": "Spark Gap",
+      "baseline": {
+        "ModelID": "Spark Gap",
+        "Identifier": "adf89cde-1ae5-41a1-9e2f-567fee4d72a9",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "击穿电压": 1000.0,
+          "击穿电阻": 1.0,
+          "维持电流": 0.001,
+          "锁定": 1
+        },
+        "Statistics": {
+          "瞬间功率": 0.0,
+          "瞬间电流": 0.0,
+          "瞬间电压": 0.0
+        },
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "SPDTSwitch": {
+      "model_id": "SPDT Switch",
+      "baseline": {
+        "ModelID": "SPDT Switch",
+        "Identifier": "951d518f-2d22-4abb-b1d5-fb49797779b4",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "开关": 0,
+          "锁定": 1
+        },
+        "Statistics": {},
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0,
+          "Magnitude": 0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "switch_state": {
+          "default": "<PDTSwitchState.OFF: 0>",
+          "perturbed": "<PDTSwitchState.LEFT: 1>",
+          "changes": {
+            "Properties.开关": [
+              "0",
+              "1"
+            ]
+          }
+        },
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "SquareSource": {
+      "model_id": "Square Source",
+      "baseline": {
+        "ModelID": "Square Source",
+        "Identifier": "cc662b4a-12c9-4867-8a63-02fc55a8c97f",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "电压": 3.0,
+          "内阻": 0.5,
+          "频率": 20000.0,
+          "偏移": 0.0,
+          "占空比": 0.5,
+          "锁定": 1
+        },
+        "Statistics": {
+          "电流": 0.0,
+          "功率": 0.0,
+          "电压": -3.0
+        },
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "StudentSource": {
+      "model_id": "Student Source",
+      "baseline": {
+        "ModelID": "Student Source",
+        "Identifier": "2dae4ca2-02cd-47a0-965c-6d1985079823",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "交流电压": 3.0,
+          "直流电压": 3.0,
+          "开关": 0.0,
+          "频率": 50.0,
+          "锁定": 1
+        },
+        "Statistics": {
+          "瞬间功率": 0.0,
+          "瞬间电压": 0.0,
+          "瞬间电流": 0.0,
+          "瞬间电阻": 0.0,
+          "功率": 0.0,
+          "电阻": 0.0,
+          "电流": 0.0,
+          "瞬间功率1": 0.0,
+          "瞬间电压1": 0.0,
+          "瞬间电流1": 0.0,
+          "瞬间电阻1": 0.0,
+          "功率1": 0.0,
+          "电阻1": 0.0,
+          "电流1": 0.0
+        },
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "TappedTransformer": {
+      "model_id": "Tapped Transformer",
+      "baseline": {
+        "ModelID": "Tapped Transformer",
+        "Identifier": "c7af2e8f-104c-46b1-9bac-fe8eac8189d3",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "输入电压": 3.0,
+          "输出电压": 36.0,
+          "额定功率": 20.0,
+          "耦合系数": 1.0,
+          "锁定": 1
+        },
+        "Statistics": {
+          "电流1": 0.0,
+          "电压1": 0.0,
+          "功率1": 0.0,
+          "电流2": 0.0,
+          "电压2": 0.0
+        },
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "TeslaCoil": {
+      "model_id": "Tesla Coil",
+      "baseline": {
+        "ModelID": "Tesla Coil",
+        "Identifier": "aeed9687-e084-4bd9-97e3-a413041fb834",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "击穿电压": 30000.0,
+          "次级电容": 2.5e-11,
+          "次级电阻": 1.0,
+          "电感1": 0.1,
+          "电感2": 90.0,
+          "锁定": 1
+        },
+        "Statistics": {
+          "瞬间功率": 0.0,
+          "瞬间电流": 0.0,
+          "瞬间电压": 0.0
+        },
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "TFlipflop": {
+      "model_id": "T Flipflop",
+      "baseline": {
+        "ModelID": "T Flipflop",
+        "Identifier": "29882107-0005-43b7-b30f-9493bdd47285",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "高电平": 3,
+          "低电平": 0,
+          "锁定": 1
+        },
+        "Statistics": {},
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "high_level": {
+          "default": "3",
+          "perturbed": "6",
+          "changes": {
+            "Properties.高电平": [
+              "3",
+              "6"
+            ]
+          }
+        },
+        "low_level": {
+          "default": "0",
+          "perturbed": "3",
+          "changes": {
+            "Properties.低电平": [
+              "0",
+              "3"
+            ]
+          }
+        },
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "Transformer": {
+      "model_id": "Transformer",
+      "baseline": {
+        "ModelID": "Transformer",
+        "Identifier": "3a9c6208-dfe5-4845-a1c8-4dedca7a3123",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "输入电压": 3.0,
+          "输出电压": 36.0,
+          "额定功率": 20.0,
+          "耦合系数": 1.0,
+          "锁定": 1
+        },
+        "Statistics": {
+          "电流1": 0.0,
+          "电压1": 0.0,
+          "功率1": 0.0,
+          "电流2": 0.0,
+          "电压2": 0.0,
+          "功率2": 0.0
+        },
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "Transistor": {
+      "model_id": "Transistor",
+      "baseline": {
+        "ModelID": "Transistor",
+        "Identifier": "41e0df35-3ba4-4a25-849c-3780da5a3968",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "PNP": 1,
+          "放大系数": 100,
+          "最大功率": 1000,
+          "锁定": 1
+        },
+        "Statistics": {
+          "电压BC": 0.0,
+          "电压BE": 0.0,
+          "电压CE": 0.0,
+          "功率": 0.0
+        },
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "is_PNP": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.PNP": [
+              "1",
+              "0"
+            ]
+          }
+        },
+        "gain": {
+          "default": "100",
+          "perturbed": "103",
+          "changes": {
+            "Properties.放大系数": [
+              "100",
+              "103"
+            ]
+          }
+        },
+        "max_power": {
+          "default": "1000",
+          "perturbed": "1003",
+          "changes": {
+            "Properties.最大功率": [
+              "1000",
+              "1003"
+            ]
+          }
+        },
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "TriangleSource": {
+      "model_id": "Triangle Source",
+      "baseline": {
+        "ModelID": "Triangle Source",
+        "Identifier": "0daf126f-6b83-44d3-b080-81f9ebbd6d37",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "电压": 3.0,
+          "内阻": 0.5,
+          "频率": 20000.0,
+          "偏移": 0.0,
+          "占空比": 0.5,
+          "锁定": 1
+        },
+        "Statistics": {
+          "电流": 0.0,
+          "功率": 0.0,
+          "电压": -3.0
+        },
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "XnorGate": {
+      "model_id": "Xnor Gate",
+      "baseline": {
+        "ModelID": "Xnor Gate",
+        "Identifier": "7fae6ea9-d4c8-4ba8-be54-d5ac4c08c5c8",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "高电平": 3,
+          "低电平": 0,
+          "最大电流": 0.1,
+          "锁定": 1
+        },
+        "Statistics": {},
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "high_level": {
+          "default": "3",
+          "perturbed": "6",
+          "changes": {
+            "Properties.高电平": [
+              "3",
+              "6"
+            ]
+          }
+        },
+        "low_level": {
+          "default": "0",
+          "perturbed": "3",
+          "changes": {
+            "Properties.低电平": [
+              "0",
+              "3"
+            ]
+          }
+        },
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "XorGate": {
+      "model_id": "Xor Gate",
+      "baseline": {
+        "ModelID": "Xor Gate",
+        "Identifier": "f236bbb5-6efa-48ca-9b47-a1bce6ead7ee",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "高电平": 3,
+          "低电平": 0,
+          "最大电流": 0.1,
+          "锁定": 1
+        },
+        "Statistics": {},
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "high_level": {
+          "default": "3",
+          "perturbed": "6",
+          "changes": {
+            "Properties.高电平": [
+              "3",
+              "6"
+            ]
+          }
+        },
+        "low_level": {
+          "default": "0",
+          "perturbed": "3",
+          "changes": {
+            "Properties.低电平": [
+              "0",
+              "3"
+            ]
+          }
+        },
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    },
+    "YesGate": {
+      "model_id": "Yes Gate",
+      "baseline": {
+        "ModelID": "Yes Gate",
+        "Identifier": "7f808fb8-7061-484a-b2a2-4f4acd75159a",
+        "Label": null,
+        "IsBroken": false,
+        "IsLocked": false,
+        "Properties": {
+          "高电平": 3,
+          "低电平": 0,
+          "最大电流": 0.1,
+          "锁定": 1
+        },
+        "Statistics": {},
+        "Position": "1.0,3.0,2.0",
+        "Rotation": "0,180,0",
+        "DiagramCached": false,
+        "DiagramPosition": {
+          "X": 0,
+          "Y": 0,
+          "Magnitude": 0.0
+        },
+        "DiagramRotation": 0
+      },
+      "params": {
+        "high_level": {
+          "default": "3",
+          "perturbed": "6",
+          "changes": {
+            "Properties.高电平": [
+              "3",
+              "6"
+            ]
+          }
+        },
+        "low_level": {
+          "default": "0",
+          "perturbed": "3",
+          "changes": {
+            "Properties.低电平": [
+              "0",
+              "3"
+            ]
+          }
+        },
+        "lock_status": {
+          "default": "True",
+          "perturbed": "False",
+          "changes": {
+            "Properties.锁定": [
+              "1",
+              "0"
+            ]
+          }
+        }
+      }
+    }
+  },
+  "failures": [
+    "_2PinGate: unspecified required parameter high_level",
+    "_3PinGate: unspecified required parameter high_level",
+    "_BigElement: unspecified required parameter high_level",
+    "_MemsBase: unspecified required parameter ranges",
+    "_SourceElectricity: unspecified required parameter lock_status",
+    "_SwitchBase: baseline NotImplementedError: Subclasses of CircuitBase must implement the as_dict method",
+    "EightBitInput: unspecified required parameter input_num",
+    "SimpleInstrument: unspecified required parameter pitches"
+  ]
+}

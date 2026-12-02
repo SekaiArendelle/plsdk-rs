@@ -1,1 +1,11 @@
+// Build artifacts
 /target
+**/*.rs.bk
+Cargo.lock.bak
+
+# Local integration-test credentials: never commit.
+secrets.toml
+
+# Scratch space for probes and generated reference files
+/tmp/
+/tests/out/
