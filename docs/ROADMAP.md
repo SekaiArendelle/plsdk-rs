@@ -41,7 +41,8 @@ commit. Long gpt runs are tracked as background jobs and picked up from their no
 - [x] Credential-gated live integration test (`tests/live_api.rs`), skipped when
       `secrets.toml` is absent; the default case performs read-only calls only, and the
       upload path is gated behind `PLSDK_LIVE_UPLOAD=1`.
-- [ ] `plsdk` binary as an end-to-end smoke tool.
+- [x] `plsdk` binary as an end-to-end smoke tool: `plsdk demo <out.plsav>` builds a
+      small circuit through the public API, `plsdk show <file.plsav>` summarises a save.
 
 ## Phase 3 — C ABI
 
@@ -58,9 +59,10 @@ commit. Long gpt runs are tracked as background jobs and picked up from their no
 
 ## Phase 4 — Python bindings
 
-- [ ] `ctypes` bindings over the C ABI (`python/plsdk`), with generated per-element factory
+- [x] `ctypes` bindings over the C ABI (`python/plsdk`), with generated per-element factory
       functions and a `PlsdkError` carrying the C ABI message.
-- [ ] Python-level pytest coverage; no credentials embedded, no network at import time.
+- [x] Python-level pytest coverage (11 cases: round-trip, golden load, error paths, handle
+      release on exceptions, factory shape); no credentials embedded, no network at import.
 - [ ] PyO3 variant (deferred: the ctypes layer is sufficient and avoids a third build chain).
 
 ## Deferred (documented, not implemented)

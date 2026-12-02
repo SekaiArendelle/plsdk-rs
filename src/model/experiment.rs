@@ -20,6 +20,14 @@ use crate::model::error::Error;
 #[derive(Clone, Copy, Debug, Eq, Hash, PartialEq)]
 pub struct ElementIdx(u32);
 
+impl ElementIdx {
+    /// Returns the raw index, for display and for bridging to C.
+    #[must_use]
+    pub const fn get(self) -> u32 {
+        self.0
+    }
+}
+
 /// A pin identified by its element index and numeric pin label.
 #[derive(Clone, Copy, Debug, Eq, Hash, PartialEq)]
 pub struct PinId {
