@@ -165,6 +165,7 @@ def build_entries() -> list[dict]:
                 "key_to_param": key_to_param,
                 "statistics": list((baseline.get("Statistics") or {}).items()),
                 "has_label": "Label" in baseline,
+                "diagram_has_z": "Z" in (baseline.get("DiagramPosition") or {}),
             }
         )
     return entries
@@ -297,6 +298,21 @@ def render(entries: list[dict], structs: list[tuple[str, list[tuple[str, str]]]]
     for e in sorted(entries, key=lambda x: x["variant"]):
         pat = f"Self::{e['variant']}(_)" if struct_for(e, structs) else f"Self::{e['variant']}"
         w(f"            {pat} => &{pins_const(e)},")
+    w("        }")
+    w("    }")
+    w("")
+
+    # diagram_has_z
+    w("    /// Whether the reference serialiser includes a `Z` component in")
+    w("    /// `DiagramPosition`.")
+    w("    ///")
+    w("    /// The Python element classes emit either three or four components; the wire")
+    w("    /// format tolerates both, but parity tests compare structure.")
+    w("    pub const fn diagram_has_z(&self) -> bool {")
+    w("        match self {")
+    for e in sorted(entries, key=lambda x: x["variant"]):
+        pat = f"Self::{e['variant']}(_)" if struct_for(e, structs) else f"Self::{e['variant']}"
+        w(f"            {pat} => {str(e['diagram_has_z']).lower()},")
     w("        }")
     w("    }")
     w("")

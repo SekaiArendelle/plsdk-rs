@@ -86,37 +86,10 @@ impl CircuitExperiment {
             }
         }
 
-        let pin_ids = element
-            .pins()
-            .iter()
-            .map(|pin| PinId {
-                element: idx,
-                label: pin.label,
-            })
-            .collect::<Vec<_>>();
-        let mut inserted_nodes = Vec::with_capacity(pin_ids.len());
-        for pin in pin_ids {
-            if self.wires.contains_node(&pin) {
-                for inserted in inserted_nodes {
-                    let _ = self.wires.remove_node(&inserted);
-                }
-                return Err(Error::InvalidPin {
-                    element: idx.0,
-                    label: pin.label,
-                });
-            }
-            if self.wires.add_node(pin).is_err() {
-                for inserted in inserted_nodes {
-                    let _ = self.wires.remove_node(&inserted);
-                }
-                return Err(Error::InvalidPin {
-                    element: idx.0,
-                    label: pin.label,
-                });
-            }
-            inserted_nodes.push(pin);
-        }
-
+        // Pins are registered in the wire graph lazily, when a wire first references
+        // them, exactly like the reference implementation. Registering every pin here
+        // would make wire iteration order depend on element order instead of on the
+        // order wires were created, which changes the bytes of saved files.
         let identifier = element.meta.identifier.clone();
         let position = element.meta.position;
         self.slots.push(Some(element));

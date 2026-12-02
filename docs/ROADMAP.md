@@ -25,15 +25,22 @@ commit. Long gpt runs are tracked as background jobs and picked up from their no
       Known gaps: `EightBitInput.input_num` and `SimpleInstrument.pitches` are required
       constructor arguments that the differential probe cannot vary, so their derived
       properties (`十进制`, `音高*`, `和弦`) are written as constants.
-- [x] `model::experiment`: arena, lookups, wire graph, merge.
-- [ ] `model::plsav`: envelope, `Summary`, `CameraSave`, status-save assembly.
-- [ ] Golden parity tests for whole files (`tests/golden_plsav.rs`).
+- [x] `model::experiment`: arena, lookups, wire graph, merge. Pins are registered in the
+      wire graph lazily, when a wire first references them, so wire iteration order matches
+      the reference implementation instead of following element order.
+- [x] `model::plsav`: envelope, `Summary`, `CameraSave`, status-save assembly, element and
+      wire encoding/decoding, gzip-free nested JSON strings, `.plsav` read/write.
+- [x] Golden parity tests for whole files: every `tests/golden/*.plsav` is loaded,
+      re-saved and compared with a tolerant comparator that ignores timestamps and
+      compares numbers numerically and coordinate strings by value.
 
 ## Phase 2 — Network
 
-- [ ] `net::Client`: token/email/anonymous login, profile, save upload/download.
-- [ ] Credential-gated live integration test (`tests/live_api.rs`), skipped when
-      `secrets.toml` is absent.
+- [x] `net::Client`: token/email login, profile refresh, experiment fetch, gzipped
+      experiment submission, bounded retry policy, typed errors.
+- [x] Credential-gated live integration test (`tests/live_api.rs`), skipped when
+      `secrets.toml` is absent; the default case performs read-only calls only, and the
+      upload path is gated behind `PLSDK_LIVE_UPLOAD=1`.
 - [ ] `plsdk` binary as an end-to-end smoke tool.
 
 ## Phase 3 — C ABI
