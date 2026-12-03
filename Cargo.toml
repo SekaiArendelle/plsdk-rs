@@ -2,5 +2,33 @@
 name = "plsdk-rs"
 version = "0.1.0"
 edition = "2024"
+rust-version = "1.85"
+license = "MIT"
+
+[lib]
+name = "plsdk"
+path = "src/lib.rs"
+crate-type = ["lib", "cdylib", "staticlib"]
+
+[[bin]]
+name = "plsdk"
+path = "src/main.rs"
 
 [dependencies]
+indexmap = "2"
+serde_json = { version = "1", features = ["preserve_order"] }
+thiserror = "2"
+ureq = "3"
+uuid = { version = "1", features = ["v4"] }
+
+[dev-dependencies]
+toml = "0.9"
+
+[lints.rust]
+# `forbid` cannot be overridden by the narrow allowance on the FFI module.
+unsafe_code = "deny"
+
+[lints.clippy]
+clone_on_copy = "warn"
+clone_on_ref_ptr = "warn"
+redundant_clone = "warn"
